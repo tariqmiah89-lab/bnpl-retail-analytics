@@ -1,0 +1,2501 @@
+transaction_id,store_branch,product_category,order_value_gbp,payment_method,credit_tier,care_plan_attached,bnpl_default_90d
+TXN-10000,Stratford,Vision/TV,900.78,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10001,Oxford Street,Mobile & Audio,348.48,BNPL (Creation Finance),Prime,1,0
+TXN-10002,Stratford,Home Appliances,477.31,Debit/Credit Card,Near-Prime,1,0
+TXN-10003,Stratford,Vision/TV,400.9,BNPL (Creation Finance),Prime,1,0
+TXN-10004,Stratford,Computing,736.59,BNPL (Creation Finance),Prime,0,0
+TXN-10005,Oxford Street,Computing,746.72,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10006,Old Kent Road,Computing,737.12,Debit/Credit Card,Near-Prime,0,0
+TXN-10007,Oxford Street,Mobile & Audio,309.63,Debit/Credit Card,Prime,0,0
+TXN-10008,Old Kent Road,Home Appliances,300.76,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10009,Stratford,Home Appliances,442.78,Debit/Credit Card,Thin-File,1,0
+TXN-10010,Stratford,Computing,924.3,Debit/Credit Card,Prime,1,0
+TXN-10011,Oxford Street,Mobile & Audio,264.15,Debit/Credit Card,Thin-File,1,0
+TXN-10012,Oxford Street,Mobile & Audio,99.0,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10013,Oxford Street,Computing,694.53,Debit/Credit Card,Near-Prime,1,0
+TXN-10014,Oxford Street,Computing,1027.3,Store Finance 0%,Prime,1,0
+TXN-10015,Stratford,Computing,988.46,BNPL (Creation Finance),Prime,0,0
+TXN-10016,Stratford,Computing,609.97,BNPL (Creation Finance),Thin-File,0,0
+TXN-10017,Mile End,Vision/TV,953.47,BNPL (Creation Finance),Prime,0,0
+TXN-10018,Oxford Street,Vision/TV,391.37,BNPL (Creation Finance),Prime,1,0
+TXN-10019,Oxford Street,Computing,476.48,Debit/Credit Card,Near-Prime,0,0
+TXN-10020,Old Kent Road,Home Appliances,411.24,Debit/Credit Card,Prime,0,0
+TXN-10021,Old Kent Road,Computing,969.73,Store Finance 0%,Near-Prime,1,0
+TXN-10022,Stratford,Computing,989.69,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10023,Mile End,Vision/TV,291.31,Debit/Credit Card,Thin-File,0,0
+TXN-10024,Oxford Street,Vision/TV,795.17,Debit/Credit Card,Near-Prime,1,0
+TXN-10025,Mile End,Home Appliances,742.75,Debit/Credit Card,Prime,0,0
+TXN-10026,Mile End,Computing,638.87,Debit/Credit Card,Prime,0,0
+TXN-10027,Stratford,Vision/TV,690.33,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10028,Mile End,Vision/TV,788.86,Debit/Credit Card,Prime,0,0
+TXN-10029,Oxford Street,Computing,945.94,Debit/Credit Card,Thin-File,1,0
+TXN-10030,Stratford,Home Appliances,582.42,Debit/Credit Card,Near-Prime,0,0
+TXN-10031,Mile End,Computing,935.83,Debit/Credit Card,Prime,0,0
+TXN-10032,Stratford,Computing,857.32,BNPL (Creation Finance),Thin-File,0,0
+TXN-10033,Stratford,Mobile & Audio,186.96,BNPL (Creation Finance),Prime,1,0
+TXN-10034,Old Kent Road,Mobile & Audio,456.71,Store Finance 0%,Prime,1,0
+TXN-10035,Stratford,Mobile & Audio,399.99,Debit/Credit Card,Near-Prime,1,0
+TXN-10036,Mile End,Computing,744.13,Store Finance 0%,Thin-File,1,0
+TXN-10037,Old Kent Road,Computing,616.12,BNPL (Creation Finance),Prime,1,0
+TXN-10038,Oxford Street,Home Appliances,559.93,Debit/Credit Card,Prime,0,0
+TXN-10039,Oxford Street,Vision/TV,351.87,Debit/Credit Card,Prime,0,0
+TXN-10040,Oxford Street,Computing,605.67,Store Finance 0%,Prime,0,0
+TXN-10041,Oxford Street,Vision/TV,793.25,BNPL (Creation Finance),Prime,1,0
+TXN-10042,Oxford Street,Computing,363.4,BNPL (Creation Finance),Prime,0,0
+TXN-10043,Mile End,Mobile & Audio,428.98,Debit/Credit Card,Near-Prime,0,0
+TXN-10044,Stratford,Computing,780.27,Store Finance 0%,Thin-File,1,0
+TXN-10045,Old Kent Road,Home Appliances,639.48,Store Finance 0%,Prime,0,0
+TXN-10046,Stratford,Computing,925.03,Store Finance 0%,Prime,0,0
+TXN-10047,Stratford,Vision/TV,672.62,Store Finance 0%,Near-Prime,0,0
+TXN-10048,Mile End,Vision/TV,393.25,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10049,Mile End,Computing,612.2,BNPL (Creation Finance),Thin-File,1,0
+TXN-10050,Mile End,Mobile & Audio,427.72,BNPL (Creation Finance),Prime,1,0
+TXN-10051,Old Kent Road,Home Appliances,552.49,Debit/Credit Card,Prime,1,0
+TXN-10052,Mile End,Mobile & Audio,342.83,Debit/Credit Card,Prime,0,0
+TXN-10053,Stratford,Mobile & Audio,171.85,Store Finance 0%,Near-Prime,0,0
+TXN-10054,Old Kent Road,Vision/TV,585.64,BNPL (Creation Finance),Prime,0,0
+TXN-10055,Mile End,Mobile & Audio,450.96,Debit/Credit Card,Near-Prime,1,0
+TXN-10056,Mile End,Computing,919.79,Store Finance 0%,Prime,0,0
+TXN-10057,Mile End,Computing,507.36,Debit/Credit Card,Prime,0,0
+TXN-10058,Stratford,Computing,793.19,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10059,Mile End,Computing,841.02,Debit/Credit Card,Prime,1,0
+TXN-10060,Stratford,Vision/TV,814.1,Debit/Credit Card,Near-Prime,1,0
+TXN-10061,Old Kent Road,Computing,492.06,Debit/Credit Card,Prime,0,0
+TXN-10062,Mile End,Mobile & Audio,218.54,Debit/Credit Card,Prime,0,0
+TXN-10063,Oxford Street,Vision/TV,976.07,BNPL (Creation Finance),Prime,1,0
+TXN-10064,Oxford Street,Computing,1176.11,Store Finance 0%,Prime,1,0
+TXN-10065,Stratford,Vision/TV,880.97,Debit/Credit Card,Prime,0,0
+TXN-10066,Mile End,Computing,826.13,Debit/Credit Card,Near-Prime,0,0
+TXN-10067,Mile End,Mobile & Audio,303.29,Store Finance 0%,Near-Prime,0,0
+TXN-10068,Oxford Street,Computing,957.57,BNPL (Creation Finance),Prime,0,0
+TXN-10069,Old Kent Road,Mobile & Audio,455.56,BNPL (Creation Finance),Prime,1,0
+TXN-10070,Old Kent Road,Home Appliances,520.13,Debit/Credit Card,Thin-File,0,0
+TXN-10071,Stratford,Computing,891.2,BNPL (Creation Finance),Prime,1,0
+TXN-10072,Oxford Street,Computing,1013.25,Debit/Credit Card,Prime,0,0
+TXN-10073,Stratford,Mobile & Audio,268.55,BNPL (Creation Finance),Prime,1,0
+TXN-10074,Stratford,Home Appliances,230.0,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10075,Old Kent Road,Home Appliances,319.47,Debit/Credit Card,Prime,0,0
+TXN-10076,Oxford Street,Home Appliances,129.99,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10077,Stratford,Computing,390.8,Debit/Credit Card,Prime,1,0
+TXN-10078,Old Kent Road,Vision/TV,429.95,Debit/Credit Card,Prime,0,0
+TXN-10079,Old Kent Road,Computing,689.96,Store Finance 0%,Prime,0,0
+TXN-10080,Mile End,Mobile & Audio,406.15,Debit/Credit Card,Near-Prime,1,0
+TXN-10081,Oxford Street,Home Appliances,236.87,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10082,Oxford Street,Computing,599.07,Debit/Credit Card,Prime,0,0
+TXN-10083,Mile End,Computing,1026.63,Debit/Credit Card,Prime,0,0
+TXN-10084,Stratford,Computing,780.05,Debit/Credit Card,Near-Prime,0,0
+TXN-10085,Old Kent Road,Computing,777.95,Debit/Credit Card,Near-Prime,0,0
+TXN-10086,Old Kent Road,Home Appliances,271.98,Debit/Credit Card,Prime,0,0
+TXN-10087,Old Kent Road,Home Appliances,288.57,Debit/Credit Card,Near-Prime,0,0
+TXN-10088,Mile End,Mobile & Audio,359.68,Debit/Credit Card,Prime,1,0
+TXN-10089,Old Kent Road,Vision/TV,899.84,BNPL (Creation Finance),Prime,1,0
+TXN-10090,Stratford,Computing,635.21,BNPL (Creation Finance),Prime,0,1
+TXN-10091,Stratford,Home Appliances,495.45,Debit/Credit Card,Near-Prime,0,0
+TXN-10092,Mile End,Home Appliances,470.02,BNPL (Creation Finance),Prime,0,0
+TXN-10093,Stratford,Vision/TV,614.88,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10094,Oxford Street,Home Appliances,412.15,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10095,Oxford Street,Vision/TV,780.04,Debit/Credit Card,Near-Prime,0,0
+TXN-10096,Old Kent Road,Vision/TV,555.59,Debit/Credit Card,Prime,0,0
+TXN-10097,Old Kent Road,Vision/TV,853.85,Debit/Credit Card,Prime,0,0
+TXN-10098,Oxford Street,Computing,967.2,Debit/Credit Card,Thin-File,0,0
+TXN-10099,Stratford,Computing,749.78,Debit/Credit Card,Near-Prime,1,0
+TXN-10100,Mile End,Computing,865.9,Debit/Credit Card,Near-Prime,1,0
+TXN-10101,Old Kent Road,Home Appliances,466.4,Debit/Credit Card,Prime,1,0
+TXN-10102,Old Kent Road,Computing,838.38,Debit/Credit Card,Prime,0,0
+TXN-10103,Oxford Street,Vision/TV,547.34,Store Finance 0%,Near-Prime,1,0
+TXN-10104,Oxford Street,Mobile & Audio,211.49,Store Finance 0%,Prime,1,0
+TXN-10105,Mile End,Computing,750.46,Debit/Credit Card,Near-Prime,0,0
+TXN-10106,Old Kent Road,Vision/TV,1053.03,Store Finance 0%,Prime,0,0
+TXN-10107,Stratford,Home Appliances,158.7,Debit/Credit Card,Prime,1,0
+TXN-10108,Stratford,Computing,992.39,Debit/Credit Card,Prime,1,0
+TXN-10109,Oxford Street,Computing,1051.95,Debit/Credit Card,Prime,0,0
+TXN-10110,Mile End,Computing,799.5,Debit/Credit Card,Prime,0,0
+TXN-10111,Oxford Street,Computing,823.41,Store Finance 0%,Near-Prime,1,0
+TXN-10112,Mile End,Mobile & Audio,364.55,Debit/Credit Card,Prime,0,0
+TXN-10113,Stratford,Mobile & Audio,226.99,Store Finance 0%,Prime,0,0
+TXN-10114,Mile End,Home Appliances,562.1,Debit/Credit Card,Thin-File,0,0
+TXN-10115,Stratford,Mobile & Audio,402.85,Debit/Credit Card,Prime,0,0
+TXN-10116,Mile End,Mobile & Audio,200.98,Debit/Credit Card,Prime,0,0
+TXN-10117,Oxford Street,Computing,680.96,Debit/Credit Card,Near-Prime,0,0
+TXN-10118,Stratford,Mobile & Audio,481.31,BNPL (Creation Finance),Thin-File,1,0
+TXN-10119,Old Kent Road,Vision/TV,443.87,Debit/Credit Card,Prime,1,0
+TXN-10120,Old Kent Road,Mobile & Audio,151.41,Store Finance 0%,Prime,0,0
+TXN-10121,Stratford,Mobile & Audio,349.62,BNPL (Creation Finance),Near-Prime,0,1
+TXN-10122,Old Kent Road,Computing,658.88,Debit/Credit Card,Prime,0,0
+TXN-10123,Stratford,Computing,511.44,Debit/Credit Card,Near-Prime,1,0
+TXN-10124,Oxford Street,Computing,668.21,Store Finance 0%,Thin-File,0,1
+TXN-10125,Oxford Street,Vision/TV,919.73,Debit/Credit Card,Thin-File,1,0
+TXN-10126,Mile End,Mobile & Audio,99.0,BNPL (Creation Finance),Prime,0,0
+TXN-10127,Old Kent Road,Mobile & Audio,407.84,Debit/Credit Card,Prime,1,0
+TXN-10128,Old Kent Road,Computing,851.88,Debit/Credit Card,Thin-File,0,0
+TXN-10129,Old Kent Road,Vision/TV,739.06,BNPL (Creation Finance),Prime,0,0
+TXN-10130,Stratford,Vision/TV,826.45,Debit/Credit Card,Prime,0,0
+TXN-10131,Oxford Street,Computing,529.46,Store Finance 0%,Near-Prime,1,0
+TXN-10132,Old Kent Road,Computing,1008.6,Store Finance 0%,Prime,0,0
+TXN-10133,Mile End,Computing,763.33,BNPL (Creation Finance),Prime,0,0
+TXN-10134,Old Kent Road,Mobile & Audio,212.99,Store Finance 0%,Thin-File,1,0
+TXN-10135,Mile End,Computing,544.19,Debit/Credit Card,Prime,1,0
+TXN-10136,Old Kent Road,Vision/TV,795.45,BNPL (Creation Finance),Prime,1,0
+TXN-10137,Old Kent Road,Home Appliances,253.01,BNPL (Creation Finance),Prime,0,0
+TXN-10138,Oxford Street,Vision/TV,636.01,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10139,Mile End,Mobile & Audio,459.56,Debit/Credit Card,Prime,1,0
+TXN-10140,Old Kent Road,Mobile & Audio,340.92,BNPL (Creation Finance),Prime,0,0
+TXN-10141,Mile End,Computing,1027.6,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10142,Mile End,Vision/TV,416.96,Debit/Credit Card,Near-Prime,1,0
+TXN-10143,Oxford Street,Computing,1141.39,Debit/Credit Card,Prime,0,0
+TXN-10144,Oxford Street,Computing,581.86,Debit/Credit Card,Near-Prime,0,0
+TXN-10145,Mile End,Computing,920.45,Debit/Credit Card,Prime,0,0
+TXN-10146,Oxford Street,Home Appliances,118.55,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10147,Old Kent Road,Vision/TV,480.28,Store Finance 0%,Prime,0,0
+TXN-10148,Old Kent Road,Computing,660.29,BNPL (Creation Finance),Prime,1,0
+TXN-10149,Oxford Street,Computing,744.19,Debit/Credit Card,Near-Prime,1,0
+TXN-10150,Mile End,Mobile & Audio,265.08,Debit/Credit Card,Prime,1,0
+TXN-10151,Old Kent Road,Computing,559.52,BNPL (Creation Finance),Prime,0,0
+TXN-10152,Stratford,Computing,942.98,Store Finance 0%,Prime,0,0
+TXN-10153,Mile End,Vision/TV,612.59,Debit/Credit Card,Near-Prime,0,0
+TXN-10154,Mile End,Mobile & Audio,431.69,BNPL (Creation Finance),Prime,1,0
+TXN-10155,Stratford,Computing,561.24,Store Finance 0%,Prime,0,0
+TXN-10156,Stratford,Home Appliances,332.33,Debit/Credit Card,Prime,0,0
+TXN-10157,Mile End,Home Appliances,546.21,Debit/Credit Card,Prime,0,0
+TXN-10158,Stratford,Computing,1310.78,Debit/Credit Card,Prime,0,0
+TXN-10159,Oxford Street,Home Appliances,332.2,Debit/Credit Card,Prime,0,0
+TXN-10160,Oxford Street,Vision/TV,468.17,BNPL (Creation Finance),Prime,0,0
+TXN-10161,Mile End,Home Appliances,443.76,BNPL (Creation Finance),Prime,1,0
+TXN-10162,Oxford Street,Home Appliances,637.91,Debit/Credit Card,Near-Prime,0,0
+TXN-10163,Old Kent Road,Vision/TV,1005.38,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10164,Oxford Street,Computing,520.22,Debit/Credit Card,Thin-File,0,0
+TXN-10165,Oxford Street,Mobile & Audio,584.17,Debit/Credit Card,Prime,1,0
+TXN-10166,Stratford,Computing,937.38,BNPL (Creation Finance),Thin-File,0,0
+TXN-10167,Oxford Street,Computing,938.0,BNPL (Creation Finance),Prime,1,0
+TXN-10168,Mile End,Computing,876.46,Debit/Credit Card,Thin-File,0,0
+TXN-10169,Oxford Street,Vision/TV,555.17,Debit/Credit Card,Prime,0,0
+TXN-10170,Oxford Street,Home Appliances,532.93,Debit/Credit Card,Prime,0,0
+TXN-10171,Mile End,Computing,910.2,Debit/Credit Card,Prime,1,0
+TXN-10172,Mile End,Vision/TV,520.19,BNPL (Creation Finance),Prime,0,0
+TXN-10173,Stratford,Computing,653.81,Debit/Credit Card,Near-Prime,0,0
+TXN-10174,Old Kent Road,Home Appliances,358.65,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10175,Oxford Street,Computing,1120.78,Debit/Credit Card,Thin-File,0,0
+TXN-10176,Old Kent Road,Home Appliances,376.08,Debit/Credit Card,Near-Prime,1,0
+TXN-10177,Stratford,Vision/TV,99.0,Store Finance 0%,Prime,0,0
+TXN-10178,Mile End,Mobile & Audio,132.87,Debit/Credit Card,Prime,0,0
+TXN-10179,Mile End,Computing,791.2,Debit/Credit Card,Thin-File,0,0
+TXN-10180,Mile End,Computing,818.14,Debit/Credit Card,Near-Prime,0,0
+TXN-10181,Stratford,Computing,833.67,Store Finance 0%,Near-Prime,0,0
+TXN-10182,Oxford Street,Mobile & Audio,296.15,Debit/Credit Card,Prime,0,0
+TXN-10183,Stratford,Mobile & Audio,287.8,BNPL (Creation Finance),Prime,1,0
+TXN-10184,Mile End,Computing,427.8,Store Finance 0%,Thin-File,0,0
+TXN-10185,Oxford Street,Home Appliances,99.0,BNPL (Creation Finance),Prime,1,0
+TXN-10186,Mile End,Mobile & Audio,354.65,BNPL (Creation Finance),Prime,1,0
+TXN-10187,Mile End,Vision/TV,632.65,BNPL (Creation Finance),Prime,0,0
+TXN-10188,Stratford,Vision/TV,627.85,Debit/Credit Card,Near-Prime,1,0
+TXN-10189,Stratford,Computing,1145.52,BNPL (Creation Finance),Prime,0,0
+TXN-10190,Old Kent Road,Computing,784.6,Store Finance 0%,Prime,0,0
+TXN-10191,Mile End,Mobile & Audio,487.03,Debit/Credit Card,Prime,0,0
+TXN-10192,Oxford Street,Mobile & Audio,366.23,BNPL (Creation Finance),Prime,1,0
+TXN-10193,Mile End,Home Appliances,160.01,Debit/Credit Card,Prime,0,0
+TXN-10194,Oxford Street,Computing,697.46,BNPL (Creation Finance),Prime,1,0
+TXN-10195,Old Kent Road,Computing,710.1,Debit/Credit Card,Thin-File,0,0
+TXN-10196,Mile End,Home Appliances,330.37,Debit/Credit Card,Thin-File,0,0
+TXN-10197,Oxford Street,Mobile & Audio,334.87,Debit/Credit Card,Prime,0,0
+TXN-10198,Oxford Street,Mobile & Audio,314.28,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10199,Old Kent Road,Home Appliances,441.98,Debit/Credit Card,Near-Prime,0,0
+TXN-10200,Stratford,Home Appliances,526.73,Debit/Credit Card,Prime,0,0
+TXN-10201,Old Kent Road,Computing,1030.83,Debit/Credit Card,Prime,0,0
+TXN-10202,Oxford Street,Computing,1127.72,Debit/Credit Card,Prime,1,0
+TXN-10203,Old Kent Road,Mobile & Audio,460.17,BNPL (Creation Finance),Prime,0,0
+TXN-10204,Stratford,Home Appliances,715.7,Store Finance 0%,Prime,0,0
+TXN-10205,Mile End,Computing,503.33,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10206,Old Kent Road,Computing,728.52,BNPL (Creation Finance),Prime,1,0
+TXN-10207,Old Kent Road,Home Appliances,455.4,Debit/Credit Card,Near-Prime,0,0
+TXN-10208,Mile End,Computing,997.21,Store Finance 0%,Prime,0,0
+TXN-10209,Old Kent Road,Computing,763.29,Debit/Credit Card,Prime,1,0
+TXN-10210,Stratford,Vision/TV,810.07,BNPL (Creation Finance),Prime,0,0
+TXN-10211,Oxford Street,Home Appliances,534.51,BNPL (Creation Finance),Prime,0,0
+TXN-10212,Old Kent Road,Home Appliances,642.45,Debit/Credit Card,Near-Prime,0,0
+TXN-10213,Mile End,Computing,1239.7,Store Finance 0%,Near-Prime,1,0
+TXN-10214,Mile End,Home Appliances,616.19,BNPL (Creation Finance),Prime,1,0
+TXN-10215,Old Kent Road,Computing,820.64,Debit/Credit Card,Near-Prime,1,0
+TXN-10216,Mile End,Computing,1225.19,BNPL (Creation Finance),Thin-File,1,0
+TXN-10217,Oxford Street,Home Appliances,348.6,Debit/Credit Card,Near-Prime,0,0
+TXN-10218,Oxford Street,Home Appliances,494.02,Store Finance 0%,Prime,1,0
+TXN-10219,Mile End,Mobile & Audio,167.7,Debit/Credit Card,Near-Prime,0,0
+TXN-10220,Old Kent Road,Home Appliances,552.17,Debit/Credit Card,Prime,1,0
+TXN-10221,Old Kent Road,Vision/TV,515.13,Debit/Credit Card,Thin-File,0,0
+TXN-10222,Mile End,Computing,293.39,Debit/Credit Card,Prime,0,0
+TXN-10223,Oxford Street,Vision/TV,856.34,Debit/Credit Card,Prime,0,0
+TXN-10224,Oxford Street,Computing,466.73,Debit/Credit Card,Prime,0,0
+TXN-10225,Old Kent Road,Computing,721.34,BNPL (Creation Finance),Prime,1,0
+TXN-10226,Oxford Street,Mobile & Audio,318.01,Debit/Credit Card,Thin-File,0,0
+TXN-10227,Stratford,Vision/TV,569.27,BNPL (Creation Finance),Prime,0,0
+TXN-10228,Oxford Street,Mobile & Audio,373.32,Store Finance 0%,Prime,0,0
+TXN-10229,Old Kent Road,Home Appliances,454.68,BNPL (Creation Finance),Thin-File,1,0
+TXN-10230,Oxford Street,Home Appliances,438.53,Debit/Credit Card,Prime,0,0
+TXN-10231,Oxford Street,Vision/TV,821.72,BNPL (Creation Finance),Prime,0,0
+TXN-10232,Mile End,Vision/TV,642.28,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10233,Stratford,Vision/TV,640.45,BNPL (Creation Finance),Prime,1,0
+TXN-10234,Mile End,Computing,873.7,Debit/Credit Card,Prime,1,0
+TXN-10235,Oxford Street,Home Appliances,435.39,Debit/Credit Card,Prime,0,0
+TXN-10236,Oxford Street,Computing,638.87,Store Finance 0%,Near-Prime,0,0
+TXN-10237,Mile End,Computing,887.33,BNPL (Creation Finance),Thin-File,0,0
+TXN-10238,Stratford,Home Appliances,469.55,Debit/Credit Card,Prime,0,0
+TXN-10239,Old Kent Road,Computing,738.0,Debit/Credit Card,Prime,1,0
+TXN-10240,Mile End,Mobile & Audio,384.58,BNPL (Creation Finance),Prime,0,0
+TXN-10241,Oxford Street,Mobile & Audio,320.72,Debit/Credit Card,Near-Prime,0,0
+TXN-10242,Oxford Street,Mobile & Audio,379.67,Debit/Credit Card,Prime,0,0
+TXN-10243,Old Kent Road,Vision/TV,657.84,Debit/Credit Card,Thin-File,1,0
+TXN-10244,Oxford Street,Computing,1106.51,BNPL (Creation Finance),Prime,1,0
+TXN-10245,Oxford Street,Mobile & Audio,429.19,Debit/Credit Card,Thin-File,0,0
+TXN-10246,Old Kent Road,Vision/TV,928.82,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10247,Oxford Street,Mobile & Audio,201.74,Debit/Credit Card,Near-Prime,0,0
+TXN-10248,Oxford Street,Mobile & Audio,204.84,Store Finance 0%,Prime,0,0
+TXN-10249,Stratford,Mobile & Audio,394.58,Debit/Credit Card,Near-Prime,0,0
+TXN-10250,Mile End,Computing,974.11,Debit/Credit Card,Prime,0,0
+TXN-10251,Stratford,Vision/TV,779.24,BNPL (Creation Finance),Prime,1,0
+TXN-10252,Stratford,Mobile & Audio,370.02,Store Finance 0%,Prime,1,0
+TXN-10253,Oxford Street,Computing,838.49,BNPL (Creation Finance),Thin-File,1,0
+TXN-10254,Mile End,Computing,683.92,Debit/Credit Card,Near-Prime,0,0
+TXN-10255,Mile End,Vision/TV,986.06,Store Finance 0%,Prime,1,0
+TXN-10256,Oxford Street,Mobile & Audio,385.43,Debit/Credit Card,Near-Prime,0,0
+TXN-10257,Stratford,Home Appliances,206.51,Debit/Credit Card,Prime,0,0
+TXN-10258,Stratford,Vision/TV,941.79,Debit/Credit Card,Near-Prime,0,0
+TXN-10259,Stratford,Computing,637.54,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10260,Mile End,Home Appliances,421.42,Debit/Credit Card,Near-Prime,1,0
+TXN-10261,Oxford Street,Mobile & Audio,322.64,BNPL (Creation Finance),Prime,0,0
+TXN-10262,Mile End,Computing,637.14,Debit/Credit Card,Thin-File,1,0
+TXN-10263,Stratford,Vision/TV,99.0,BNPL (Creation Finance),Thin-File,1,0
+TXN-10264,Mile End,Mobile & Audio,320.24,Store Finance 0%,Near-Prime,1,0
+TXN-10265,Mile End,Home Appliances,442.89,BNPL (Creation Finance),Prime,1,0
+TXN-10266,Oxford Street,Home Appliances,472.49,Debit/Credit Card,Near-Prime,1,0
+TXN-10267,Oxford Street,Home Appliances,542.72,Debit/Credit Card,Near-Prime,0,0
+TXN-10268,Mile End,Vision/TV,392.76,Debit/Credit Card,Prime,1,0
+TXN-10269,Old Kent Road,Computing,953.94,Debit/Credit Card,Prime,0,0
+TXN-10270,Oxford Street,Mobile & Audio,459.66,Debit/Credit Card,Prime,1,0
+TXN-10271,Old Kent Road,Mobile & Audio,183.03,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10272,Oxford Street,Mobile & Audio,469.34,Debit/Credit Card,Prime,0,0
+TXN-10273,Stratford,Mobile & Audio,304.21,Debit/Credit Card,Prime,0,0
+TXN-10274,Old Kent Road,Vision/TV,492.28,Debit/Credit Card,Near-Prime,0,0
+TXN-10275,Stratford,Vision/TV,698.5,BNPL (Creation Finance),Prime,0,0
+TXN-10276,Stratford,Home Appliances,319.37,Store Finance 0%,Prime,0,0
+TXN-10277,Mile End,Home Appliances,310.43,Debit/Credit Card,Prime,0,0
+TXN-10278,Stratford,Home Appliances,546.35,BNPL (Creation Finance),Thin-File,0,0
+TXN-10279,Stratford,Home Appliances,387.9,Debit/Credit Card,Near-Prime,0,0
+TXN-10280,Stratford,Mobile & Audio,159.37,Store Finance 0%,Prime,1,0
+TXN-10281,Stratford,Computing,435.87,BNPL (Creation Finance),Thin-File,0,0
+TXN-10282,Mile End,Vision/TV,1091.08,Debit/Credit Card,Prime,0,0
+TXN-10283,Mile End,Computing,802.96,Debit/Credit Card,Thin-File,0,0
+TXN-10284,Stratford,Vision/TV,724.66,BNPL (Creation Finance),Prime,0,0
+TXN-10285,Old Kent Road,Computing,487.33,Debit/Credit Card,Prime,1,0
+TXN-10286,Oxford Street,Vision/TV,472.93,Debit/Credit Card,Prime,0,0
+TXN-10287,Old Kent Road,Vision/TV,714.45,BNPL (Creation Finance),Prime,1,0
+TXN-10288,Stratford,Computing,751.94,Debit/Credit Card,Prime,0,0
+TXN-10289,Mile End,Vision/TV,625.93,Debit/Credit Card,Near-Prime,1,0
+TXN-10290,Stratford,Computing,460.74,Store Finance 0%,Near-Prime,1,0
+TXN-10291,Stratford,Computing,777.34,Debit/Credit Card,Prime,0,0
+TXN-10292,Mile End,Mobile & Audio,269.65,Debit/Credit Card,Prime,0,0
+TXN-10293,Old Kent Road,Vision/TV,763.74,Debit/Credit Card,Prime,1,0
+TXN-10294,Oxford Street,Computing,975.12,BNPL (Creation Finance),Prime,1,0
+TXN-10295,Stratford,Vision/TV,1010.23,Debit/Credit Card,Near-Prime,1,0
+TXN-10296,Mile End,Home Appliances,368.18,Debit/Credit Card,Prime,1,0
+TXN-10297,Oxford Street,Computing,823.77,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10298,Oxford Street,Home Appliances,727.71,Debit/Credit Card,Prime,0,0
+TXN-10299,Oxford Street,Computing,868.94,BNPL (Creation Finance),Prime,0,0
+TXN-10300,Mile End,Computing,1051.87,Debit/Credit Card,Prime,0,0
+TXN-10301,Stratford,Vision/TV,786.05,Debit/Credit Card,Prime,0,0
+TXN-10302,Mile End,Vision/TV,441.39,Store Finance 0%,Prime,1,0
+TXN-10303,Stratford,Home Appliances,358.07,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10304,Old Kent Road,Home Appliances,572.36,Debit/Credit Card,Prime,0,0
+TXN-10305,Oxford Street,Mobile & Audio,326.99,BNPL (Creation Finance),Prime,1,0
+TXN-10306,Stratford,Vision/TV,947.35,Debit/Credit Card,Near-Prime,0,0
+TXN-10307,Old Kent Road,Computing,762.07,Debit/Credit Card,Prime,0,0
+TXN-10308,Mile End,Home Appliances,209.53,Debit/Credit Card,Near-Prime,0,0
+TXN-10309,Oxford Street,Computing,672.81,Debit/Credit Card,Prime,1,0
+TXN-10310,Stratford,Vision/TV,851.4,Store Finance 0%,Prime,1,0
+TXN-10311,Oxford Street,Computing,787.51,BNPL (Creation Finance),Thin-File,0,1
+TXN-10312,Oxford Street,Computing,540.81,Debit/Credit Card,Near-Prime,0,0
+TXN-10313,Oxford Street,Mobile & Audio,494.61,Debit/Credit Card,Prime,1,0
+TXN-10314,Mile End,Mobile & Audio,364.0,Debit/Credit Card,Prime,0,0
+TXN-10315,Oxford Street,Home Appliances,440.59,BNPL (Creation Finance),Thin-File,1,0
+TXN-10316,Stratford,Vision/TV,416.18,Debit/Credit Card,Prime,1,0
+TXN-10317,Mile End,Computing,881.77,Debit/Credit Card,Prime,0,0
+TXN-10318,Old Kent Road,Computing,400.32,Debit/Credit Card,Near-Prime,0,0
+TXN-10319,Stratford,Computing,630.94,Debit/Credit Card,Near-Prime,0,0
+TXN-10320,Mile End,Vision/TV,267.33,Debit/Credit Card,Near-Prime,0,0
+TXN-10321,Stratford,Home Appliances,444.52,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10322,Stratford,Home Appliances,624.96,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10323,Old Kent Road,Computing,881.65,Store Finance 0%,Near-Prime,1,0
+TXN-10324,Mile End,Mobile & Audio,341.23,Store Finance 0%,Near-Prime,0,0
+TXN-10325,Oxford Street,Home Appliances,596.62,Debit/Credit Card,Prime,0,0
+TXN-10326,Stratford,Vision/TV,167.42,Debit/Credit Card,Prime,1,0
+TXN-10327,Stratford,Home Appliances,447.82,Store Finance 0%,Near-Prime,0,0
+TXN-10328,Stratford,Vision/TV,623.6,Debit/Credit Card,Thin-File,0,0
+TXN-10329,Stratford,Computing,995.35,Debit/Credit Card,Prime,0,0
+TXN-10330,Stratford,Vision/TV,661.34,Debit/Credit Card,Prime,0,0
+TXN-10331,Mile End,Home Appliances,313.04,Debit/Credit Card,Thin-File,1,0
+TXN-10332,Stratford,Computing,597.3,Debit/Credit Card,Near-Prime,1,0
+TXN-10333,Stratford,Computing,894.95,BNPL (Creation Finance),Prime,1,0
+TXN-10334,Stratford,Computing,872.05,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10335,Oxford Street,Computing,1088.35,Debit/Credit Card,Thin-File,0,0
+TXN-10336,Oxford Street,Mobile & Audio,307.33,Store Finance 0%,Near-Prime,0,0
+TXN-10337,Mile End,Home Appliances,607.01,Debit/Credit Card,Near-Prime,0,0
+TXN-10338,Stratford,Vision/TV,816.76,Debit/Credit Card,Prime,0,0
+TXN-10339,Stratford,Computing,560.43,BNPL (Creation Finance),Thin-File,1,0
+TXN-10340,Old Kent Road,Vision/TV,341.14,BNPL (Creation Finance),Prime,1,0
+TXN-10341,Oxford Street,Vision/TV,513.02,Debit/Credit Card,Thin-File,0,0
+TXN-10342,Old Kent Road,Computing,1219.05,Debit/Credit Card,Prime,0,0
+TXN-10343,Stratford,Vision/TV,291.03,Debit/Credit Card,Prime,0,0
+TXN-10344,Stratford,Vision/TV,505.24,BNPL (Creation Finance),Prime,1,0
+TXN-10345,Old Kent Road,Home Appliances,651.09,Store Finance 0%,Prime,0,0
+TXN-10346,Mile End,Home Appliances,302.97,Debit/Credit Card,Near-Prime,1,0
+TXN-10347,Mile End,Computing,975.28,Debit/Credit Card,Thin-File,0,0
+TXN-10348,Old Kent Road,Vision/TV,879.12,Debit/Credit Card,Near-Prime,0,0
+TXN-10349,Stratford,Home Appliances,344.16,BNPL (Creation Finance),Thin-File,1,0
+TXN-10350,Old Kent Road,Vision/TV,854.86,Debit/Credit Card,Prime,0,0
+TXN-10351,Oxford Street,Mobile & Audio,443.28,Debit/Credit Card,Near-Prime,0,0
+TXN-10352,Mile End,Home Appliances,293.49,Debit/Credit Card,Near-Prime,0,0
+TXN-10353,Old Kent Road,Computing,872.75,Debit/Credit Card,Near-Prime,0,0
+TXN-10354,Mile End,Computing,964.57,BNPL (Creation Finance),Prime,1,0
+TXN-10355,Oxford Street,Home Appliances,624.08,Debit/Credit Card,Near-Prime,0,0
+TXN-10356,Stratford,Computing,657.17,Store Finance 0%,Near-Prime,0,0
+TXN-10357,Stratford,Vision/TV,620.12,BNPL (Creation Finance),Prime,1,0
+TXN-10358,Stratford,Mobile & Audio,352.47,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10359,Mile End,Vision/TV,644.04,Store Finance 0%,Thin-File,0,0
+TXN-10360,Oxford Street,Vision/TV,478.58,BNPL (Creation Finance),Prime,1,0
+TXN-10361,Old Kent Road,Home Appliances,484.29,Debit/Credit Card,Near-Prime,1,0
+TXN-10362,Stratford,Vision/TV,674.34,Debit/Credit Card,Near-Prime,1,0
+TXN-10363,Mile End,Vision/TV,750.31,Debit/Credit Card,Near-Prime,0,0
+TXN-10364,Stratford,Mobile & Audio,134.32,Debit/Credit Card,Prime,0,0
+TXN-10365,Oxford Street,Vision/TV,889.5,BNPL (Creation Finance),Thin-File,1,0
+TXN-10366,Old Kent Road,Mobile & Audio,377.48,BNPL (Creation Finance),Prime,0,0
+TXN-10367,Stratford,Mobile & Audio,248.15,Debit/Credit Card,Prime,1,0
+TXN-10368,Oxford Street,Computing,715.33,Debit/Credit Card,Near-Prime,0,0
+TXN-10369,Mile End,Computing,764.25,Debit/Credit Card,Near-Prime,0,0
+TXN-10370,Oxford Street,Computing,446.07,Debit/Credit Card,Near-Prime,0,0
+TXN-10371,Mile End,Computing,701.45,BNPL (Creation Finance),Prime,1,0
+TXN-10372,Stratford,Computing,975.88,BNPL (Creation Finance),Prime,0,0
+TXN-10373,Stratford,Home Appliances,492.2,Debit/Credit Card,Thin-File,0,0
+TXN-10374,Oxford Street,Computing,890.15,Debit/Credit Card,Prime,0,0
+TXN-10375,Mile End,Computing,790.95,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10376,Oxford Street,Mobile & Audio,210.13,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10377,Oxford Street,Computing,634.73,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10378,Stratford,Mobile & Audio,198.24,Debit/Credit Card,Prime,0,0
+TXN-10379,Stratford,Computing,872.61,Debit/Credit Card,Near-Prime,0,0
+TXN-10380,Stratford,Computing,888.24,Store Finance 0%,Thin-File,1,0
+TXN-10381,Oxford Street,Home Appliances,322.64,Store Finance 0%,Prime,0,0
+TXN-10382,Oxford Street,Home Appliances,386.82,Store Finance 0%,Prime,1,0
+TXN-10383,Old Kent Road,Mobile & Audio,293.75,Store Finance 0%,Prime,1,0
+TXN-10384,Old Kent Road,Home Appliances,334.9,Debit/Credit Card,Prime,1,0
+TXN-10385,Oxford Street,Mobile & Audio,347.6,BNPL (Creation Finance),Thin-File,1,0
+TXN-10386,Old Kent Road,Computing,932.57,Debit/Credit Card,Thin-File,0,0
+TXN-10387,Oxford Street,Computing,693.76,BNPL (Creation Finance),Thin-File,0,0
+TXN-10388,Stratford,Home Appliances,321.83,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10389,Mile End,Mobile & Audio,302.81,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10390,Stratford,Mobile & Audio,395.55,Debit/Credit Card,Prime,0,0
+TXN-10391,Oxford Street,Vision/TV,727.22,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10392,Stratford,Vision/TV,985.39,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10393,Oxford Street,Home Appliances,570.97,Debit/Credit Card,Thin-File,1,0
+TXN-10394,Oxford Street,Computing,698.76,Store Finance 0%,Near-Prime,0,0
+TXN-10395,Old Kent Road,Mobile & Audio,277.67,Debit/Credit Card,Thin-File,1,0
+TXN-10396,Oxford Street,Mobile & Audio,381.13,Store Finance 0%,Thin-File,1,0
+TXN-10397,Mile End,Vision/TV,654.62,BNPL (Creation Finance),Thin-File,0,0
+TXN-10398,Old Kent Road,Home Appliances,343.65,BNPL (Creation Finance),Prime,0,0
+TXN-10399,Mile End,Home Appliances,542.91,Debit/Credit Card,Near-Prime,0,0
+TXN-10400,Oxford Street,Computing,445.08,Debit/Credit Card,Near-Prime,0,0
+TXN-10401,Stratford,Mobile & Audio,201.95,Debit/Credit Card,Prime,0,0
+TXN-10402,Oxford Street,Vision/TV,671.03,Debit/Credit Card,Prime,0,0
+TXN-10403,Oxford Street,Mobile & Audio,316.73,Debit/Credit Card,Near-Prime,0,0
+TXN-10404,Stratford,Computing,662.12,Store Finance 0%,Prime,0,0
+TXN-10405,Stratford,Mobile & Audio,332.82,Debit/Credit Card,Prime,1,0
+TXN-10406,Mile End,Vision/TV,726.73,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10407,Old Kent Road,Computing,1051.88,Debit/Credit Card,Thin-File,1,0
+TXN-10408,Old Kent Road,Mobile & Audio,326.45,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10409,Old Kent Road,Computing,659.38,BNPL (Creation Finance),Prime,0,0
+TXN-10410,Mile End,Computing,815.2,BNPL (Creation Finance),Prime,1,0
+TXN-10411,Mile End,Mobile & Audio,472.99,Debit/Credit Card,Prime,0,0
+TXN-10412,Stratford,Mobile & Audio,355.07,BNPL (Creation Finance),Prime,0,0
+TXN-10413,Old Kent Road,Vision/TV,436.38,BNPL (Creation Finance),Prime,0,0
+TXN-10414,Oxford Street,Home Appliances,515.0,Debit/Credit Card,Thin-File,0,0
+TXN-10415,Mile End,Vision/TV,798.05,Debit/Credit Card,Near-Prime,0,0
+TXN-10416,Oxford Street,Computing,689.04,Debit/Credit Card,Prime,0,0
+TXN-10417,Old Kent Road,Computing,837.26,Debit/Credit Card,Prime,0,0
+TXN-10418,Old Kent Road,Home Appliances,580.43,BNPL (Creation Finance),Prime,1,0
+TXN-10419,Mile End,Home Appliances,505.35,BNPL (Creation Finance),Prime,1,0
+TXN-10420,Mile End,Home Appliances,406.23,BNPL (Creation Finance),Prime,1,0
+TXN-10421,Stratford,Home Appliances,338.56,Debit/Credit Card,Thin-File,0,0
+TXN-10422,Oxford Street,Computing,787.22,Debit/Credit Card,Prime,0,0
+TXN-10423,Stratford,Vision/TV,571.46,BNPL (Creation Finance),Prime,0,0
+TXN-10424,Stratford,Computing,729.31,Debit/Credit Card,Prime,0,0
+TXN-10425,Oxford Street,Vision/TV,1092.38,Store Finance 0%,Near-Prime,1,0
+TXN-10426,Old Kent Road,Vision/TV,746.87,Debit/Credit Card,Prime,0,0
+TXN-10427,Oxford Street,Mobile & Audio,196.88,Debit/Credit Card,Prime,0,0
+TXN-10428,Old Kent Road,Vision/TV,484.48,BNPL (Creation Finance),Prime,1,0
+TXN-10429,Stratford,Computing,575.51,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10430,Old Kent Road,Computing,450.76,Debit/Credit Card,Prime,1,0
+TXN-10431,Old Kent Road,Home Appliances,401.69,Debit/Credit Card,Prime,1,0
+TXN-10432,Old Kent Road,Home Appliances,456.17,Debit/Credit Card,Prime,0,0
+TXN-10433,Oxford Street,Computing,461.08,Debit/Credit Card,Prime,0,0
+TXN-10434,Old Kent Road,Computing,577.19,Debit/Credit Card,Prime,0,0
+TXN-10435,Oxford Street,Home Appliances,469.93,Debit/Credit Card,Prime,0,0
+TXN-10436,Mile End,Computing,825.6,BNPL (Creation Finance),Prime,0,0
+TXN-10437,Mile End,Mobile & Audio,424.13,Debit/Credit Card,Prime,0,0
+TXN-10438,Stratford,Home Appliances,361.78,Store Finance 0%,Prime,1,0
+TXN-10439,Stratford,Computing,818.9,BNPL (Creation Finance),Prime,1,0
+TXN-10440,Oxford Street,Computing,659.73,Debit/Credit Card,Prime,1,0
+TXN-10441,Old Kent Road,Mobile & Audio,315.44,Debit/Credit Card,Thin-File,0,0
+TXN-10442,Old Kent Road,Vision/TV,851.13,Store Finance 0%,Near-Prime,0,0
+TXN-10443,Mile End,Vision/TV,922.06,Debit/Credit Card,Near-Prime,0,0
+TXN-10444,Oxford Street,Mobile & Audio,390.02,Debit/Credit Card,Thin-File,0,0
+TXN-10445,Old Kent Road,Mobile & Audio,575.49,Debit/Credit Card,Thin-File,0,0
+TXN-10446,Old Kent Road,Mobile & Audio,436.8,Debit/Credit Card,Near-Prime,0,0
+TXN-10447,Oxford Street,Home Appliances,615.2,Debit/Credit Card,Near-Prime,0,0
+TXN-10448,Stratford,Vision/TV,560.44,Debit/Credit Card,Prime,0,0
+TXN-10449,Oxford Street,Computing,1118.35,BNPL (Creation Finance),Prime,1,0
+TXN-10450,Oxford Street,Home Appliances,418.23,Debit/Credit Card,Near-Prime,0,0
+TXN-10451,Old Kent Road,Vision/TV,729.49,Store Finance 0%,Thin-File,0,0
+TXN-10452,Mile End,Vision/TV,372.02,Store Finance 0%,Prime,0,0
+TXN-10453,Old Kent Road,Mobile & Audio,351.89,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10454,Old Kent Road,Computing,901.32,Debit/Credit Card,Prime,0,0
+TXN-10455,Old Kent Road,Vision/TV,596.09,Debit/Credit Card,Prime,0,0
+TXN-10456,Oxford Street,Computing,865.95,Store Finance 0%,Prime,0,0
+TXN-10457,Oxford Street,Vision/TV,1013.19,Debit/Credit Card,Prime,0,0
+TXN-10458,Old Kent Road,Computing,1010.41,Debit/Credit Card,Prime,1,0
+TXN-10459,Old Kent Road,Computing,1037.31,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10460,Mile End,Computing,729.53,Debit/Credit Card,Thin-File,0,0
+TXN-10461,Stratford,Home Appliances,594.09,BNPL (Creation Finance),Thin-File,1,0
+TXN-10462,Old Kent Road,Home Appliances,198.82,Debit/Credit Card,Prime,0,0
+TXN-10463,Oxford Street,Vision/TV,564.69,Debit/Credit Card,Thin-File,1,0
+TXN-10464,Stratford,Mobile & Audio,228.22,Debit/Credit Card,Prime,1,0
+TXN-10465,Stratford,Vision/TV,749.64,Debit/Credit Card,Prime,0,0
+TXN-10466,Mile End,Computing,1027.36,Store Finance 0%,Near-Prime,1,0
+TXN-10467,Stratford,Mobile & Audio,380.25,BNPL (Creation Finance),Prime,1,0
+TXN-10468,Old Kent Road,Computing,904.21,BNPL (Creation Finance),Prime,1,0
+TXN-10469,Old Kent Road,Mobile & Audio,226.94,Store Finance 0%,Prime,0,0
+TXN-10470,Oxford Street,Computing,774.82,Debit/Credit Card,Near-Prime,1,0
+TXN-10471,Old Kent Road,Mobile & Audio,240.54,Debit/Credit Card,Prime,1,0
+TXN-10472,Old Kent Road,Computing,829.57,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10473,Mile End,Mobile & Audio,333.61,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10474,Stratford,Vision/TV,690.79,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10475,Mile End,Mobile & Audio,414.41,BNPL (Creation Finance),Thin-File,0,0
+TXN-10476,Stratford,Computing,683.91,Debit/Credit Card,Prime,0,0
+TXN-10477,Mile End,Vision/TV,339.98,BNPL (Creation Finance),Prime,1,0
+TXN-10478,Oxford Street,Mobile & Audio,257.58,Debit/Credit Card,Prime,0,0
+TXN-10479,Mile End,Vision/TV,638.59,BNPL (Creation Finance),Prime,0,0
+TXN-10480,Mile End,Home Appliances,462.76,Debit/Credit Card,Near-Prime,1,0
+TXN-10481,Oxford Street,Home Appliances,560.35,Store Finance 0%,Prime,0,0
+TXN-10482,Old Kent Road,Vision/TV,1127.03,BNPL (Creation Finance),Prime,1,0
+TXN-10483,Old Kent Road,Home Appliances,660.38,Debit/Credit Card,Near-Prime,1,0
+TXN-10484,Oxford Street,Vision/TV,505.06,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10485,Oxford Street,Mobile & Audio,252.46,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10486,Mile End,Computing,607.57,Debit/Credit Card,Near-Prime,1,0
+TXN-10487,Oxford Street,Computing,628.08,Debit/Credit Card,Near-Prime,1,0
+TXN-10488,Oxford Street,Mobile & Audio,415.46,Debit/Credit Card,Near-Prime,0,0
+TXN-10489,Stratford,Mobile & Audio,345.01,Debit/Credit Card,Prime,0,0
+TXN-10490,Stratford,Vision/TV,887.48,Debit/Credit Card,Thin-File,0,0
+TXN-10491,Old Kent Road,Home Appliances,593.03,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10492,Oxford Street,Computing,930.05,Debit/Credit Card,Prime,0,0
+TXN-10493,Mile End,Computing,1107.19,BNPL (Creation Finance),Prime,1,0
+TXN-10494,Old Kent Road,Vision/TV,641.08,Debit/Credit Card,Near-Prime,1,0
+TXN-10495,Old Kent Road,Vision/TV,955.02,Debit/Credit Card,Thin-File,0,0
+TXN-10496,Old Kent Road,Vision/TV,677.12,BNPL (Creation Finance),Prime,0,0
+TXN-10497,Oxford Street,Computing,883.84,Debit/Credit Card,Prime,1,0
+TXN-10498,Oxford Street,Mobile & Audio,202.23,Store Finance 0%,Thin-File,0,0
+TXN-10499,Mile End,Mobile & Audio,233.72,Debit/Credit Card,Thin-File,1,0
+TXN-10500,Mile End,Home Appliances,284.66,BNPL (Creation Finance),Prime,1,0
+TXN-10501,Old Kent Road,Vision/TV,767.26,Debit/Credit Card,Prime,1,0
+TXN-10502,Oxford Street,Computing,971.21,Store Finance 0%,Near-Prime,1,0
+TXN-10503,Mile End,Mobile & Audio,375.12,BNPL (Creation Finance),Prime,1,0
+TXN-10504,Stratford,Home Appliances,404.77,Debit/Credit Card,Thin-File,1,0
+TXN-10505,Stratford,Computing,788.35,BNPL (Creation Finance),Prime,1,0
+TXN-10506,Old Kent Road,Mobile & Audio,326.97,BNPL (Creation Finance),Prime,0,0
+TXN-10507,Stratford,Mobile & Audio,239.88,Debit/Credit Card,Prime,0,0
+TXN-10508,Old Kent Road,Mobile & Audio,219.62,Debit/Credit Card,Prime,1,0
+TXN-10509,Oxford Street,Home Appliances,407.17,Debit/Credit Card,Prime,0,0
+TXN-10510,Old Kent Road,Home Appliances,276.89,Store Finance 0%,Prime,0,0
+TXN-10511,Old Kent Road,Vision/TV,168.53,BNPL (Creation Finance),Near-Prime,1,1
+TXN-10512,Oxford Street,Mobile & Audio,486.68,BNPL (Creation Finance),Prime,0,0
+TXN-10513,Mile End,Mobile & Audio,260.4,Store Finance 0%,Thin-File,0,0
+TXN-10514,Mile End,Computing,729.21,BNPL (Creation Finance),Prime,1,0
+TXN-10515,Mile End,Computing,1099.72,Debit/Credit Card,Near-Prime,0,0
+TXN-10516,Mile End,Vision/TV,787.4,Debit/Credit Card,Prime,0,0
+TXN-10517,Old Kent Road,Mobile & Audio,126.4,BNPL (Creation Finance),Prime,0,0
+TXN-10518,Mile End,Mobile & Audio,270.96,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10519,Stratford,Computing,1158.26,Debit/Credit Card,Near-Prime,0,0
+TXN-10520,Stratford,Vision/TV,761.69,Store Finance 0%,Near-Prime,1,0
+TXN-10521,Mile End,Vision/TV,653.2,Debit/Credit Card,Near-Prime,0,0
+TXN-10522,Stratford,Mobile & Audio,188.77,Debit/Credit Card,Near-Prime,0,0
+TXN-10523,Stratford,Mobile & Audio,276.8,Debit/Credit Card,Prime,0,0
+TXN-10524,Oxford Street,Mobile & Audio,279.14,BNPL (Creation Finance),Thin-File,0,0
+TXN-10525,Oxford Street,Vision/TV,707.34,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10526,Mile End,Vision/TV,738.15,Debit/Credit Card,Thin-File,0,0
+TXN-10527,Old Kent Road,Computing,357.67,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10528,Old Kent Road,Computing,776.96,BNPL (Creation Finance),Prime,0,0
+TXN-10529,Oxford Street,Mobile & Audio,341.06,Debit/Credit Card,Prime,0,0
+TXN-10530,Oxford Street,Mobile & Audio,392.84,Debit/Credit Card,Near-Prime,0,0
+TXN-10531,Old Kent Road,Mobile & Audio,155.15,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10532,Mile End,Mobile & Audio,451.36,Debit/Credit Card,Near-Prime,0,0
+TXN-10533,Old Kent Road,Vision/TV,677.76,Debit/Credit Card,Near-Prime,0,0
+TXN-10534,Old Kent Road,Home Appliances,377.74,BNPL (Creation Finance),Prime,0,0
+TXN-10535,Stratford,Mobile & Audio,242.42,Store Finance 0%,Prime,1,0
+TXN-10536,Old Kent Road,Mobile & Audio,374.53,BNPL (Creation Finance),Prime,1,0
+TXN-10537,Oxford Street,Computing,854.81,Store Finance 0%,Near-Prime,0,0
+TXN-10538,Mile End,Vision/TV,584.06,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10539,Old Kent Road,Computing,993.0,Store Finance 0%,Prime,0,0
+TXN-10540,Stratford,Mobile & Audio,254.29,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10541,Oxford Street,Home Appliances,463.98,Debit/Credit Card,Prime,0,0
+TXN-10542,Oxford Street,Computing,541.27,Debit/Credit Card,Prime,0,0
+TXN-10543,Stratford,Home Appliances,136.13,Debit/Credit Card,Near-Prime,0,0
+TXN-10544,Oxford Street,Home Appliances,478.76,Debit/Credit Card,Prime,0,0
+TXN-10545,Stratford,Vision/TV,811.94,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10546,Oxford Street,Computing,482.76,Debit/Credit Card,Near-Prime,0,0
+TXN-10547,Oxford Street,Home Appliances,380.14,BNPL (Creation Finance),Thin-File,1,0
+TXN-10548,Oxford Street,Vision/TV,1089.58,Store Finance 0%,Prime,1,0
+TXN-10549,Oxford Street,Home Appliances,786.68,BNPL (Creation Finance),Prime,0,0
+TXN-10550,Stratford,Vision/TV,692.2,Debit/Credit Card,Near-Prime,0,0
+TXN-10551,Old Kent Road,Mobile & Audio,268.75,Debit/Credit Card,Near-Prime,1,0
+TXN-10552,Oxford Street,Vision/TV,709.15,Debit/Credit Card,Near-Prime,0,0
+TXN-10553,Stratford,Vision/TV,562.06,BNPL (Creation Finance),Prime,0,0
+TXN-10554,Stratford,Mobile & Audio,201.89,Debit/Credit Card,Prime,0,0
+TXN-10555,Stratford,Vision/TV,1200.54,Debit/Credit Card,Near-Prime,0,0
+TXN-10556,Old Kent Road,Computing,729.44,Store Finance 0%,Near-Prime,0,0
+TXN-10557,Mile End,Computing,592.69,Debit/Credit Card,Prime,0,0
+TXN-10558,Stratford,Home Appliances,587.96,Debit/Credit Card,Prime,1,0
+TXN-10559,Stratford,Home Appliances,227.98,Debit/Credit Card,Near-Prime,0,0
+TXN-10560,Stratford,Home Appliances,474.71,BNPL (Creation Finance),Prime,0,0
+TXN-10561,Old Kent Road,Computing,711.02,Debit/Credit Card,Prime,1,0
+TXN-10562,Oxford Street,Computing,982.8,BNPL (Creation Finance),Prime,1,0
+TXN-10563,Old Kent Road,Computing,886.19,Debit/Credit Card,Prime,1,0
+TXN-10564,Stratford,Vision/TV,432.01,Debit/Credit Card,Near-Prime,0,0
+TXN-10565,Mile End,Vision/TV,579.94,Debit/Credit Card,Prime,0,0
+TXN-10566,Stratford,Vision/TV,1012.02,Store Finance 0%,Prime,0,0
+TXN-10567,Oxford Street,Vision/TV,693.63,Debit/Credit Card,Prime,0,0
+TXN-10568,Mile End,Mobile & Audio,410.58,Debit/Credit Card,Prime,0,0
+TXN-10569,Mile End,Computing,576.2,Debit/Credit Card,Near-Prime,0,0
+TXN-10570,Old Kent Road,Vision/TV,872.75,Debit/Credit Card,Prime,1,0
+TXN-10571,Old Kent Road,Home Appliances,388.36,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10572,Oxford Street,Vision/TV,868.93,BNPL (Creation Finance),Prime,1,0
+TXN-10573,Old Kent Road,Home Appliances,299.4,BNPL (Creation Finance),Prime,0,0
+TXN-10574,Oxford Street,Mobile & Audio,286.52,Debit/Credit Card,Prime,0,0
+TXN-10575,Mile End,Mobile & Audio,285.58,Debit/Credit Card,Prime,0,0
+TXN-10576,Mile End,Computing,505.94,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10577,Mile End,Mobile & Audio,538.42,Debit/Credit Card,Prime,0,0
+TXN-10578,Oxford Street,Vision/TV,814.77,Store Finance 0%,Near-Prime,0,0
+TXN-10579,Old Kent Road,Computing,503.13,Debit/Credit Card,Prime,1,0
+TXN-10580,Old Kent Road,Vision/TV,647.4,Debit/Credit Card,Prime,0,0
+TXN-10581,Old Kent Road,Mobile & Audio,333.68,BNPL (Creation Finance),Prime,0,0
+TXN-10582,Stratford,Vision/TV,897.01,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10583,Mile End,Computing,875.25,BNPL (Creation Finance),Prime,0,0
+TXN-10584,Mile End,Home Appliances,451.66,BNPL (Creation Finance),Prime,1,0
+TXN-10585,Stratford,Computing,655.75,BNPL (Creation Finance),Prime,1,0
+TXN-10586,Mile End,Computing,1004.7,Debit/Credit Card,Prime,0,0
+TXN-10587,Mile End,Computing,1239.46,BNPL (Creation Finance),Thin-File,0,0
+TXN-10588,Stratford,Computing,431.08,BNPL (Creation Finance),Prime,1,0
+TXN-10589,Mile End,Computing,366.42,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10590,Old Kent Road,Computing,1191.61,Debit/Credit Card,Near-Prime,0,0
+TXN-10591,Stratford,Home Appliances,288.42,Debit/Credit Card,Prime,0,0
+TXN-10592,Mile End,Computing,588.98,Debit/Credit Card,Prime,0,0
+TXN-10593,Old Kent Road,Computing,897.62,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10594,Oxford Street,Mobile & Audio,295.52,Debit/Credit Card,Prime,1,0
+TXN-10595,Mile End,Vision/TV,694.86,BNPL (Creation Finance),Prime,1,0
+TXN-10596,Stratford,Home Appliances,328.48,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10597,Old Kent Road,Computing,983.34,Store Finance 0%,Near-Prime,1,0
+TXN-10598,Oxford Street,Computing,556.94,Store Finance 0%,Near-Prime,0,0
+TXN-10599,Oxford Street,Computing,798.85,Debit/Credit Card,Near-Prime,0,0
+TXN-10600,Mile End,Computing,576.41,Store Finance 0%,Prime,1,0
+TXN-10601,Oxford Street,Computing,836.18,Debit/Credit Card,Prime,0,0
+TXN-10602,Stratford,Computing,583.02,BNPL (Creation Finance),Prime,0,0
+TXN-10603,Oxford Street,Computing,690.22,Store Finance 0%,Near-Prime,0,0
+TXN-10604,Mile End,Computing,560.92,BNPL (Creation Finance),Thin-File,0,0
+TXN-10605,Oxford Street,Vision/TV,1091.89,Debit/Credit Card,Prime,1,0
+TXN-10606,Mile End,Computing,968.86,BNPL (Creation Finance),Prime,1,0
+TXN-10607,Oxford Street,Vision/TV,762.3,Debit/Credit Card,Prime,0,0
+TXN-10608,Old Kent Road,Vision/TV,395.27,Debit/Credit Card,Thin-File,0,0
+TXN-10609,Mile End,Home Appliances,454.17,Debit/Credit Card,Near-Prime,1,0
+TXN-10610,Stratford,Computing,714.07,BNPL (Creation Finance),Prime,0,0
+TXN-10611,Stratford,Home Appliances,657.72,BNPL (Creation Finance),Thin-File,0,0
+TXN-10612,Oxford Street,Home Appliances,347.13,Debit/Credit Card,Near-Prime,1,0
+TXN-10613,Old Kent Road,Computing,535.37,Store Finance 0%,Prime,0,0
+TXN-10614,Oxford Street,Mobile & Audio,247.75,Debit/Credit Card,Thin-File,1,0
+TXN-10615,Oxford Street,Mobile & Audio,201.39,Debit/Credit Card,Prime,0,0
+TXN-10616,Old Kent Road,Computing,841.74,BNPL (Creation Finance),Prime,0,0
+TXN-10617,Mile End,Computing,1166.9,Debit/Credit Card,Prime,1,0
+TXN-10618,Stratford,Mobile & Audio,523.35,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10619,Old Kent Road,Home Appliances,543.41,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10620,Oxford Street,Computing,768.31,Debit/Credit Card,Prime,0,0
+TXN-10621,Mile End,Computing,1049.19,Store Finance 0%,Thin-File,1,1
+TXN-10622,Oxford Street,Vision/TV,929.07,BNPL (Creation Finance),Prime,0,0
+TXN-10623,Mile End,Vision/TV,1271.17,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10624,Stratford,Home Appliances,304.51,Debit/Credit Card,Near-Prime,0,0
+TXN-10625,Stratford,Vision/TV,816.26,BNPL (Creation Finance),Prime,0,0
+TXN-10626,Mile End,Vision/TV,711.13,Debit/Credit Card,Prime,1,0
+TXN-10627,Stratford,Home Appliances,473.76,Debit/Credit Card,Thin-File,1,0
+TXN-10628,Oxford Street,Computing,1052.24,Debit/Credit Card,Prime,0,0
+TXN-10629,Mile End,Computing,679.39,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10630,Oxford Street,Home Appliances,344.23,BNPL (Creation Finance),Prime,0,0
+TXN-10631,Mile End,Mobile & Audio,212.12,Debit/Credit Card,Near-Prime,0,0
+TXN-10632,Oxford Street,Vision/TV,661.22,Store Finance 0%,Prime,0,0
+TXN-10633,Stratford,Vision/TV,603.52,BNPL (Creation Finance),Prime,0,0
+TXN-10634,Old Kent Road,Computing,646.53,BNPL (Creation Finance),Prime,0,0
+TXN-10635,Oxford Street,Vision/TV,409.56,BNPL (Creation Finance),Thin-File,0,0
+TXN-10636,Mile End,Vision/TV,498.28,Debit/Credit Card,Prime,1,0
+TXN-10637,Stratford,Computing,671.78,Debit/Credit Card,Prime,0,0
+TXN-10638,Mile End,Computing,367.16,Debit/Credit Card,Thin-File,1,0
+TXN-10639,Oxford Street,Vision/TV,815.42,Debit/Credit Card,Near-Prime,0,0
+TXN-10640,Mile End,Computing,640.22,Debit/Credit Card,Prime,0,0
+TXN-10641,Mile End,Computing,518.27,Store Finance 0%,Thin-File,1,0
+TXN-10642,Oxford Street,Computing,642.64,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10643,Stratford,Computing,739.4,BNPL (Creation Finance),Prime,1,0
+TXN-10644,Stratford,Computing,646.96,BNPL (Creation Finance),Prime,0,0
+TXN-10645,Oxford Street,Mobile & Audio,308.18,Store Finance 0%,Near-Prime,1,0
+TXN-10646,Stratford,Vision/TV,421.58,Debit/Credit Card,Near-Prime,0,0
+TXN-10647,Old Kent Road,Home Appliances,443.16,Debit/Credit Card,Prime,0,0
+TXN-10648,Mile End,Home Appliances,482.96,BNPL (Creation Finance),Prime,0,0
+TXN-10649,Oxford Street,Vision/TV,1324.85,BNPL (Creation Finance),Prime,1,0
+TXN-10650,Old Kent Road,Computing,735.67,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10651,Mile End,Vision/TV,338.94,Debit/Credit Card,Prime,1,0
+TXN-10652,Oxford Street,Vision/TV,656.45,BNPL (Creation Finance),Prime,0,0
+TXN-10653,Stratford,Home Appliances,298.8,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10654,Oxford Street,Vision/TV,1108.34,Debit/Credit Card,Near-Prime,0,0
+TXN-10655,Oxford Street,Computing,798.04,BNPL (Creation Finance),Prime,0,0
+TXN-10656,Mile End,Computing,880.6,Debit/Credit Card,Prime,0,0
+TXN-10657,Mile End,Vision/TV,894.21,BNPL (Creation Finance),Prime,0,0
+TXN-10658,Mile End,Home Appliances,337.68,Debit/Credit Card,Prime,1,0
+TXN-10659,Old Kent Road,Vision/TV,580.96,Debit/Credit Card,Thin-File,0,0
+TXN-10660,Stratford,Vision/TV,625.59,Store Finance 0%,Near-Prime,1,0
+TXN-10661,Oxford Street,Mobile & Audio,143.16,Debit/Credit Card,Prime,0,0
+TXN-10662,Oxford Street,Home Appliances,831.07,Store Finance 0%,Prime,0,0
+TXN-10663,Stratford,Computing,590.56,Store Finance 0%,Prime,0,0
+TXN-10664,Oxford Street,Computing,1088.74,Debit/Credit Card,Near-Prime,1,0
+TXN-10665,Mile End,Computing,933.54,Store Finance 0%,Prime,0,0
+TXN-10666,Oxford Street,Computing,682.53,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10667,Stratford,Computing,674.51,Debit/Credit Card,Near-Prime,0,0
+TXN-10668,Old Kent Road,Computing,845.25,BNPL (Creation Finance),Prime,0,0
+TXN-10669,Old Kent Road,Computing,881.9,Debit/Credit Card,Thin-File,0,0
+TXN-10670,Stratford,Computing,823.4,Debit/Credit Card,Near-Prime,0,0
+TXN-10671,Oxford Street,Mobile & Audio,289.9,Debit/Credit Card,Near-Prime,1,0
+TXN-10672,Oxford Street,Computing,1153.99,BNPL (Creation Finance),Thin-File,0,0
+TXN-10673,Old Kent Road,Vision/TV,702.56,Debit/Credit Card,Prime,1,0
+TXN-10674,Oxford Street,Vision/TV,809.88,BNPL (Creation Finance),Prime,1,0
+TXN-10675,Old Kent Road,Mobile & Audio,118.35,Debit/Credit Card,Thin-File,0,0
+TXN-10676,Stratford,Computing,552.84,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10677,Stratford,Vision/TV,525.24,Store Finance 0%,Thin-File,0,0
+TXN-10678,Oxford Street,Mobile & Audio,300.35,BNPL (Creation Finance),Prime,0,0
+TXN-10679,Mile End,Mobile & Audio,402.82,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10680,Mile End,Mobile & Audio,252.36,Store Finance 0%,Prime,0,1
+TXN-10681,Old Kent Road,Computing,636.54,Debit/Credit Card,Prime,0,0
+TXN-10682,Stratford,Computing,540.28,BNPL (Creation Finance),Prime,0,0
+TXN-10683,Old Kent Road,Home Appliances,372.64,Debit/Credit Card,Prime,0,0
+TXN-10684,Stratford,Mobile & Audio,191.38,BNPL (Creation Finance),Prime,1,0
+TXN-10685,Old Kent Road,Vision/TV,637.15,Store Finance 0%,Near-Prime,0,1
+TXN-10686,Old Kent Road,Vision/TV,876.65,Debit/Credit Card,Prime,0,0
+TXN-10687,Old Kent Road,Computing,978.5,BNPL (Creation Finance),Prime,0,0
+TXN-10688,Oxford Street,Home Appliances,604.52,Debit/Credit Card,Prime,1,0
+TXN-10689,Mile End,Computing,1114.24,BNPL (Creation Finance),Prime,1,0
+TXN-10690,Stratford,Computing,892.37,Debit/Credit Card,Thin-File,0,0
+TXN-10691,Old Kent Road,Vision/TV,557.7,Store Finance 0%,Prime,0,1
+TXN-10692,Mile End,Vision/TV,472.68,Store Finance 0%,Prime,0,0
+TXN-10693,Old Kent Road,Computing,968.0,Debit/Credit Card,Near-Prime,0,0
+TXN-10694,Old Kent Road,Computing,539.77,BNPL (Creation Finance),Near-Prime,0,1
+TXN-10695,Stratford,Home Appliances,150.99,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10696,Oxford Street,Computing,817.8,Debit/Credit Card,Near-Prime,1,0
+TXN-10697,Old Kent Road,Vision/TV,407.46,Debit/Credit Card,Thin-File,0,0
+TXN-10698,Stratford,Computing,521.37,Debit/Credit Card,Prime,1,0
+TXN-10699,Oxford Street,Vision/TV,171.34,Store Finance 0%,Thin-File,1,0
+TXN-10700,Oxford Street,Vision/TV,667.01,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10701,Mile End,Computing,571.36,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10702,Mile End,Computing,881.91,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10703,Old Kent Road,Computing,479.23,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10704,Mile End,Computing,966.6,BNPL (Creation Finance),Prime,1,0
+TXN-10705,Stratford,Mobile & Audio,332.83,Debit/Credit Card,Prime,0,0
+TXN-10706,Stratford,Computing,901.51,BNPL (Creation Finance),Thin-File,0,0
+TXN-10707,Mile End,Mobile & Audio,263.56,BNPL (Creation Finance),Prime,0,0
+TXN-10708,Stratford,Computing,626.71,Debit/Credit Card,Prime,0,0
+TXN-10709,Stratford,Home Appliances,167.91,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10710,Old Kent Road,Home Appliances,496.81,Debit/Credit Card,Prime,0,0
+TXN-10711,Old Kent Road,Vision/TV,441.21,Debit/Credit Card,Prime,1,0
+TXN-10712,Stratford,Vision/TV,827.42,Debit/Credit Card,Near-Prime,0,0
+TXN-10713,Mile End,Vision/TV,1140.36,Store Finance 0%,Near-Prime,1,0
+TXN-10714,Stratford,Computing,856.92,BNPL (Creation Finance),Prime,0,0
+TXN-10715,Oxford Street,Mobile & Audio,380.45,Debit/Credit Card,Thin-File,0,0
+TXN-10716,Oxford Street,Mobile & Audio,485.98,Store Finance 0%,Prime,1,0
+TXN-10717,Oxford Street,Mobile & Audio,443.02,Debit/Credit Card,Prime,0,0
+TXN-10718,Old Kent Road,Computing,929.41,BNPL (Creation Finance),Prime,1,0
+TXN-10719,Mile End,Home Appliances,337.23,Debit/Credit Card,Near-Prime,1,0
+TXN-10720,Stratford,Mobile & Audio,401.04,Debit/Credit Card,Prime,0,0
+TXN-10721,Mile End,Computing,941.01,Store Finance 0%,Prime,1,0
+TXN-10722,Mile End,Computing,853.71,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10723,Mile End,Home Appliances,576.32,BNPL (Creation Finance),Prime,0,0
+TXN-10724,Oxford Street,Vision/TV,597.77,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10725,Stratford,Mobile & Audio,200.85,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10726,Old Kent Road,Computing,946.49,BNPL (Creation Finance),Thin-File,0,0
+TXN-10727,Mile End,Home Appliances,422.55,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10728,Mile End,Computing,556.33,BNPL (Creation Finance),Prime,0,0
+TXN-10729,Oxford Street,Computing,726.3,BNPL (Creation Finance),Prime,0,0
+TXN-10730,Oxford Street,Computing,771.35,Store Finance 0%,Thin-File,0,0
+TXN-10731,Stratford,Mobile & Audio,318.04,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10732,Old Kent Road,Home Appliances,536.57,BNPL (Creation Finance),Prime,1,0
+TXN-10733,Old Kent Road,Vision/TV,582.84,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10734,Oxford Street,Vision/TV,947.36,Store Finance 0%,Prime,0,0
+TXN-10735,Stratford,Mobile & Audio,433.35,Debit/Credit Card,Thin-File,0,0
+TXN-10736,Mile End,Vision/TV,478.39,Debit/Credit Card,Thin-File,0,0
+TXN-10737,Stratford,Mobile & Audio,353.77,BNPL (Creation Finance),Thin-File,1,0
+TXN-10738,Old Kent Road,Vision/TV,607.31,Debit/Credit Card,Thin-File,0,0
+TXN-10739,Oxford Street,Vision/TV,562.46,Debit/Credit Card,Thin-File,0,0
+TXN-10740,Mile End,Vision/TV,727.36,BNPL (Creation Finance),Prime,0,0
+TXN-10741,Mile End,Computing,1005.22,Debit/Credit Card,Near-Prime,0,0
+TXN-10742,Old Kent Road,Home Appliances,343.35,Debit/Credit Card,Near-Prime,0,0
+TXN-10743,Mile End,Vision/TV,896.81,Debit/Credit Card,Thin-File,1,0
+TXN-10744,Stratford,Computing,811.88,Store Finance 0%,Near-Prime,0,0
+TXN-10745,Old Kent Road,Mobile & Audio,154.17,Store Finance 0%,Prime,0,0
+TXN-10746,Old Kent Road,Vision/TV,433.53,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10747,Mile End,Vision/TV,705.58,Debit/Credit Card,Near-Prime,1,0
+TXN-10748,Old Kent Road,Mobile & Audio,285.79,BNPL (Creation Finance),Prime,0,0
+TXN-10749,Oxford Street,Home Appliances,263.36,Store Finance 0%,Prime,0,0
+TXN-10750,Stratford,Computing,889.97,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10751,Old Kent Road,Mobile & Audio,307.67,Store Finance 0%,Prime,1,0
+TXN-10752,Oxford Street,Home Appliances,631.88,BNPL (Creation Finance),Prime,1,0
+TXN-10753,Mile End,Computing,317.99,Debit/Credit Card,Prime,1,0
+TXN-10754,Old Kent Road,Computing,917.61,BNPL (Creation Finance),Thin-File,0,0
+TXN-10755,Oxford Street,Home Appliances,614.98,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10756,Mile End,Home Appliances,408.07,Store Finance 0%,Prime,0,0
+TXN-10757,Oxford Street,Vision/TV,390.26,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10758,Mile End,Mobile & Audio,464.78,Debit/Credit Card,Near-Prime,1,0
+TXN-10759,Stratford,Home Appliances,651.34,BNPL (Creation Finance),Prime,1,0
+TXN-10760,Old Kent Road,Computing,547.04,Debit/Credit Card,Prime,0,0
+TXN-10761,Stratford,Computing,1105.97,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10762,Stratford,Computing,1211.77,BNPL (Creation Finance),Prime,1,0
+TXN-10763,Old Kent Road,Home Appliances,249.61,Store Finance 0%,Near-Prime,0,0
+TXN-10764,Stratford,Computing,1002.52,Debit/Credit Card,Prime,0,0
+TXN-10765,Stratford,Vision/TV,793.96,BNPL (Creation Finance),Prime,0,0
+TXN-10766,Oxford Street,Home Appliances,502.17,Debit/Credit Card,Thin-File,0,0
+TXN-10767,Mile End,Mobile & Audio,229.88,BNPL (Creation Finance),Prime,0,0
+TXN-10768,Stratford,Computing,1050.79,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10769,Old Kent Road,Mobile & Audio,188.27,Debit/Credit Card,Prime,1,0
+TXN-10770,Oxford Street,Computing,903.83,BNPL (Creation Finance),Prime,0,0
+TXN-10771,Mile End,Mobile & Audio,198.56,Debit/Credit Card,Prime,1,0
+TXN-10772,Stratford,Computing,1217.15,Debit/Credit Card,Prime,1,0
+TXN-10773,Stratford,Vision/TV,1207.06,Debit/Credit Card,Prime,1,0
+TXN-10774,Old Kent Road,Home Appliances,829.45,Store Finance 0%,Prime,0,0
+TXN-10775,Stratford,Computing,855.31,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10776,Old Kent Road,Computing,1121.92,BNPL (Creation Finance),Near-Prime,0,1
+TXN-10777,Stratford,Home Appliances,536.12,BNPL (Creation Finance),Prime,0,0
+TXN-10778,Stratford,Home Appliances,549.32,BNPL (Creation Finance),Thin-File,0,0
+TXN-10779,Old Kent Road,Home Appliances,430.32,Debit/Credit Card,Prime,0,0
+TXN-10780,Mile End,Home Appliances,361.63,Debit/Credit Card,Prime,0,0
+TXN-10781,Oxford Street,Vision/TV,853.61,Debit/Credit Card,Near-Prime,0,0
+TXN-10782,Old Kent Road,Computing,223.5,Debit/Credit Card,Prime,1,0
+TXN-10783,Mile End,Computing,714.75,BNPL (Creation Finance),Prime,1,0
+TXN-10784,Mile End,Computing,833.09,Debit/Credit Card,Prime,0,0
+TXN-10785,Old Kent Road,Mobile & Audio,389.46,Debit/Credit Card,Near-Prime,1,0
+TXN-10786,Oxford Street,Vision/TV,894.84,Debit/Credit Card,Near-Prime,0,0
+TXN-10787,Old Kent Road,Vision/TV,795.97,BNPL (Creation Finance),Prime,0,0
+TXN-10788,Stratford,Vision/TV,448.55,Debit/Credit Card,Prime,0,0
+TXN-10789,Stratford,Mobile & Audio,429.38,Debit/Credit Card,Near-Prime,1,0
+TXN-10790,Mile End,Computing,677.52,Debit/Credit Card,Near-Prime,0,0
+TXN-10791,Stratford,Vision/TV,319.25,Debit/Credit Card,Prime,0,0
+TXN-10792,Oxford Street,Vision/TV,485.58,Debit/Credit Card,Prime,0,0
+TXN-10793,Old Kent Road,Home Appliances,467.58,Debit/Credit Card,Prime,0,0
+TXN-10794,Oxford Street,Computing,822.91,Store Finance 0%,Prime,0,0
+TXN-10795,Mile End,Mobile & Audio,291.15,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10796,Stratford,Mobile & Audio,272.07,Store Finance 0%,Prime,1,0
+TXN-10797,Stratford,Vision/TV,1195.65,Debit/Credit Card,Prime,0,0
+TXN-10798,Old Kent Road,Home Appliances,633.99,Debit/Credit Card,Thin-File,1,0
+TXN-10799,Oxford Street,Mobile & Audio,418.44,Store Finance 0%,Near-Prime,1,0
+TXN-10800,Oxford Street,Home Appliances,306.36,Debit/Credit Card,Near-Prime,1,0
+TXN-10801,Old Kent Road,Computing,641.05,Debit/Credit Card,Prime,0,0
+TXN-10802,Stratford,Vision/TV,987.77,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10803,Mile End,Home Appliances,445.76,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10804,Mile End,Vision/TV,963.03,Debit/Credit Card,Prime,0,0
+TXN-10805,Old Kent Road,Home Appliances,208.63,Store Finance 0%,Thin-File,0,0
+TXN-10806,Old Kent Road,Mobile & Audio,303.7,Store Finance 0%,Thin-File,1,0
+TXN-10807,Old Kent Road,Mobile & Audio,375.58,Debit/Credit Card,Near-Prime,0,0
+TXN-10808,Oxford Street,Vision/TV,1012.69,Debit/Credit Card,Prime,0,0
+TXN-10809,Stratford,Computing,615.75,BNPL (Creation Finance),Prime,1,0
+TXN-10810,Stratford,Mobile & Audio,536.56,Store Finance 0%,Prime,0,0
+TXN-10811,Old Kent Road,Mobile & Audio,423.37,BNPL (Creation Finance),Prime,0,0
+TXN-10812,Mile End,Computing,671.95,Debit/Credit Card,Near-Prime,0,0
+TXN-10813,Oxford Street,Mobile & Audio,382.8,Debit/Credit Card,Prime,0,0
+TXN-10814,Old Kent Road,Mobile & Audio,333.02,Debit/Credit Card,Thin-File,0,0
+TXN-10815,Oxford Street,Vision/TV,374.31,Debit/Credit Card,Prime,1,0
+TXN-10816,Old Kent Road,Vision/TV,496.03,Store Finance 0%,Prime,0,0
+TXN-10817,Oxford Street,Vision/TV,709.74,Debit/Credit Card,Near-Prime,1,0
+TXN-10818,Mile End,Computing,972.39,Store Finance 0%,Prime,0,0
+TXN-10819,Mile End,Computing,637.05,BNPL (Creation Finance),Thin-File,1,0
+TXN-10820,Mile End,Mobile & Audio,434.64,Debit/Credit Card,Thin-File,0,0
+TXN-10821,Mile End,Computing,550.75,Debit/Credit Card,Prime,1,0
+TXN-10822,Stratford,Computing,672.82,Debit/Credit Card,Prime,0,0
+TXN-10823,Stratford,Vision/TV,793.96,Store Finance 0%,Prime,0,0
+TXN-10824,Oxford Street,Vision/TV,385.78,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10825,Old Kent Road,Mobile & Audio,321.01,BNPL (Creation Finance),Prime,0,0
+TXN-10826,Stratford,Computing,679.65,Debit/Credit Card,Near-Prime,0,0
+TXN-10827,Old Kent Road,Computing,819.91,BNPL (Creation Finance),Prime,1,0
+TXN-10828,Oxford Street,Home Appliances,465.96,Store Finance 0%,Near-Prime,1,0
+TXN-10829,Old Kent Road,Vision/TV,804.17,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10830,Mile End,Computing,689.14,Debit/Credit Card,Prime,0,0
+TXN-10831,Mile End,Vision/TV,460.45,BNPL (Creation Finance),Prime,1,0
+TXN-10832,Stratford,Computing,773.08,Debit/Credit Card,Prime,1,0
+TXN-10833,Oxford Street,Computing,593.35,Debit/Credit Card,Prime,1,0
+TXN-10834,Stratford,Vision/TV,709.89,BNPL (Creation Finance),Prime,0,0
+TXN-10835,Stratford,Vision/TV,879.71,BNPL (Creation Finance),Prime,1,0
+TXN-10836,Stratford,Mobile & Audio,439.51,Debit/Credit Card,Thin-File,0,0
+TXN-10837,Oxford Street,Vision/TV,759.7,Store Finance 0%,Thin-File,1,0
+TXN-10838,Mile End,Vision/TV,637.83,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10839,Mile End,Home Appliances,354.82,Debit/Credit Card,Prime,1,0
+TXN-10840,Stratford,Computing,856.96,Store Finance 0%,Near-Prime,0,0
+TXN-10841,Old Kent Road,Home Appliances,476.86,Debit/Credit Card,Prime,0,0
+TXN-10842,Mile End,Computing,759.0,Store Finance 0%,Prime,1,0
+TXN-10843,Mile End,Mobile & Audio,179.88,Store Finance 0%,Prime,0,0
+TXN-10844,Oxford Street,Computing,762.27,Debit/Credit Card,Prime,0,0
+TXN-10845,Mile End,Vision/TV,477.08,Debit/Credit Card,Prime,0,0
+TXN-10846,Mile End,Computing,981.39,BNPL (Creation Finance),Prime,0,0
+TXN-10847,Stratford,Mobile & Audio,398.53,Debit/Credit Card,Thin-File,1,0
+TXN-10848,Stratford,Vision/TV,621.9,Debit/Credit Card,Prime,0,0
+TXN-10849,Oxford Street,Vision/TV,998.43,Debit/Credit Card,Thin-File,0,0
+TXN-10850,Oxford Street,Computing,1162.55,Debit/Credit Card,Prime,0,0
+TXN-10851,Old Kent Road,Home Appliances,394.24,Debit/Credit Card,Prime,0,0
+TXN-10852,Mile End,Computing,1183.16,BNPL (Creation Finance),Prime,1,0
+TXN-10853,Stratford,Mobile & Audio,420.69,Store Finance 0%,Near-Prime,0,0
+TXN-10854,Stratford,Computing,886.05,Debit/Credit Card,Prime,1,0
+TXN-10855,Mile End,Computing,861.12,BNPL (Creation Finance),Prime,0,0
+TXN-10856,Oxford Street,Computing,866.64,Store Finance 0%,Prime,1,0
+TXN-10857,Stratford,Vision/TV,825.07,Debit/Credit Card,Prime,1,0
+TXN-10858,Oxford Street,Vision/TV,745.82,Debit/Credit Card,Near-Prime,1,0
+TXN-10859,Stratford,Computing,965.93,Debit/Credit Card,Prime,1,0
+TXN-10860,Stratford,Home Appliances,380.81,Debit/Credit Card,Prime,0,0
+TXN-10861,Old Kent Road,Vision/TV,742.58,Debit/Credit Card,Thin-File,1,0
+TXN-10862,Stratford,Vision/TV,739.6,Debit/Credit Card,Prime,0,0
+TXN-10863,Mile End,Vision/TV,687.7,Debit/Credit Card,Near-Prime,1,0
+TXN-10864,Mile End,Vision/TV,560.56,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10865,Mile End,Vision/TV,744.45,Store Finance 0%,Thin-File,0,0
+TXN-10866,Oxford Street,Computing,989.32,BNPL (Creation Finance),Prime,0,0
+TXN-10867,Stratford,Computing,699.37,Store Finance 0%,Near-Prime,0,0
+TXN-10868,Oxford Street,Mobile & Audio,234.77,Debit/Credit Card,Prime,0,0
+TXN-10869,Old Kent Road,Mobile & Audio,261.41,Debit/Credit Card,Near-Prime,0,0
+TXN-10870,Stratford,Vision/TV,754.04,Store Finance 0%,Prime,1,0
+TXN-10871,Mile End,Computing,719.72,BNPL (Creation Finance),Prime,0,0
+TXN-10872,Old Kent Road,Home Appliances,480.48,Debit/Credit Card,Thin-File,0,0
+TXN-10873,Old Kent Road,Vision/TV,565.51,Debit/Credit Card,Prime,1,0
+TXN-10874,Stratford,Computing,1198.91,Debit/Credit Card,Thin-File,0,0
+TXN-10875,Mile End,Computing,1137.71,Debit/Credit Card,Thin-File,1,0
+TXN-10876,Oxford Street,Home Appliances,411.37,Debit/Credit Card,Prime,0,0
+TXN-10877,Stratford,Home Appliances,399.36,Debit/Credit Card,Prime,0,0
+TXN-10878,Mile End,Computing,845.04,Debit/Credit Card,Prime,0,0
+TXN-10879,Old Kent Road,Computing,446.34,Debit/Credit Card,Thin-File,0,0
+TXN-10880,Stratford,Computing,1104.93,Debit/Credit Card,Prime,0,0
+TXN-10881,Old Kent Road,Home Appliances,394.66,Store Finance 0%,Near-Prime,0,0
+TXN-10882,Mile End,Computing,827.69,Debit/Credit Card,Near-Prime,0,0
+TXN-10883,Oxford Street,Computing,538.59,BNPL (Creation Finance),Thin-File,1,0
+TXN-10884,Oxford Street,Home Appliances,325.18,Debit/Credit Card,Near-Prime,0,0
+TXN-10885,Old Kent Road,Computing,595.8,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10886,Old Kent Road,Home Appliances,358.91,BNPL (Creation Finance),Prime,1,0
+TXN-10887,Old Kent Road,Computing,661.39,BNPL (Creation Finance),Prime,1,0
+TXN-10888,Stratford,Computing,659.38,BNPL (Creation Finance),Prime,0,0
+TXN-10889,Mile End,Computing,963.33,Debit/Credit Card,Thin-File,0,0
+TXN-10890,Old Kent Road,Home Appliances,500.43,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10891,Old Kent Road,Mobile & Audio,225.35,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10892,Old Kent Road,Mobile & Audio,396.38,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10893,Oxford Street,Vision/TV,913.73,BNPL (Creation Finance),Prime,0,0
+TXN-10894,Old Kent Road,Home Appliances,281.16,BNPL (Creation Finance),Prime,1,0
+TXN-10895,Mile End,Computing,729.28,Debit/Credit Card,Prime,1,0
+TXN-10896,Oxford Street,Computing,1039.54,Store Finance 0%,Prime,1,0
+TXN-10897,Mile End,Mobile & Audio,333.47,Store Finance 0%,Near-Prime,1,0
+TXN-10898,Oxford Street,Computing,663.13,Store Finance 0%,Prime,1,0
+TXN-10899,Oxford Street,Computing,886.45,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10900,Stratford,Computing,537.5,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10901,Oxford Street,Computing,929.9,BNPL (Creation Finance),Prime,0,0
+TXN-10902,Oxford Street,Computing,869.89,Debit/Credit Card,Prime,1,0
+TXN-10903,Mile End,Vision/TV,315.64,BNPL (Creation Finance),Prime,1,0
+TXN-10904,Mile End,Vision/TV,1030.81,Debit/Credit Card,Prime,0,0
+TXN-10905,Old Kent Road,Mobile & Audio,379.2,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10906,Stratford,Mobile & Audio,169.36,BNPL (Creation Finance),Prime,1,0
+TXN-10907,Oxford Street,Computing,1050.38,Store Finance 0%,Near-Prime,0,0
+TXN-10908,Stratford,Computing,639.79,Debit/Credit Card,Near-Prime,1,0
+TXN-10909,Old Kent Road,Vision/TV,408.6,Debit/Credit Card,Prime,1,0
+TXN-10910,Stratford,Vision/TV,415.94,Debit/Credit Card,Near-Prime,0,0
+TXN-10911,Oxford Street,Computing,651.38,Store Finance 0%,Near-Prime,0,0
+TXN-10912,Mile End,Home Appliances,845.39,Debit/Credit Card,Near-Prime,0,0
+TXN-10913,Stratford,Vision/TV,874.92,Store Finance 0%,Prime,0,0
+TXN-10914,Oxford Street,Vision/TV,1333.0,BNPL (Creation Finance),Prime,0,0
+TXN-10915,Old Kent Road,Vision/TV,127.64,Debit/Credit Card,Prime,1,0
+TXN-10916,Oxford Street,Computing,844.28,Debit/Credit Card,Prime,1,0
+TXN-10917,Stratford,Mobile & Audio,303.87,Debit/Credit Card,Near-Prime,0,0
+TXN-10918,Oxford Street,Home Appliances,265.19,Store Finance 0%,Near-Prime,0,0
+TXN-10919,Oxford Street,Computing,313.45,Store Finance 0%,Thin-File,1,0
+TXN-10920,Stratford,Mobile & Audio,218.6,Debit/Credit Card,Prime,0,0
+TXN-10921,Stratford,Vision/TV,1111.13,Debit/Credit Card,Prime,1,0
+TXN-10922,Old Kent Road,Mobile & Audio,283.13,Debit/Credit Card,Near-Prime,0,0
+TXN-10923,Oxford Street,Home Appliances,516.54,Store Finance 0%,Prime,0,0
+TXN-10924,Mile End,Vision/TV,1027.75,Debit/Credit Card,Prime,0,0
+TXN-10925,Stratford,Computing,1085.43,BNPL (Creation Finance),Prime,1,0
+TXN-10926,Oxford Street,Computing,695.3,Debit/Credit Card,Prime,0,0
+TXN-10927,Mile End,Vision/TV,145.51,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10928,Mile End,Home Appliances,473.33,Debit/Credit Card,Prime,1,0
+TXN-10929,Oxford Street,Computing,311.28,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10930,Oxford Street,Computing,949.01,Debit/Credit Card,Near-Prime,0,0
+TXN-10931,Oxford Street,Mobile & Audio,280.48,Debit/Credit Card,Prime,0,0
+TXN-10932,Mile End,Mobile & Audio,398.9,BNPL (Creation Finance),Thin-File,1,0
+TXN-10933,Oxford Street,Vision/TV,890.79,BNPL (Creation Finance),Prime,0,0
+TXN-10934,Stratford,Computing,321.5,Debit/Credit Card,Thin-File,0,0
+TXN-10935,Mile End,Computing,1159.43,BNPL (Creation Finance),Prime,1,0
+TXN-10936,Stratford,Computing,716.76,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10937,Stratford,Mobile & Audio,114.33,Store Finance 0%,Prime,1,0
+TXN-10938,Oxford Street,Computing,769.99,Debit/Credit Card,Near-Prime,1,0
+TXN-10939,Stratford,Vision/TV,590.67,Store Finance 0%,Near-Prime,1,0
+TXN-10940,Oxford Street,Computing,654.64,Store Finance 0%,Prime,0,0
+TXN-10941,Mile End,Vision/TV,712.77,Debit/Credit Card,Thin-File,0,0
+TXN-10942,Stratford,Home Appliances,605.77,BNPL (Creation Finance),Prime,1,0
+TXN-10943,Oxford Street,Mobile & Audio,434.96,BNPL (Creation Finance),Prime,0,0
+TXN-10944,Old Kent Road,Computing,688.44,Debit/Credit Card,Near-Prime,0,0
+TXN-10945,Oxford Street,Computing,531.38,Debit/Credit Card,Near-Prime,1,0
+TXN-10946,Old Kent Road,Computing,681.0,BNPL (Creation Finance),Prime,0,0
+TXN-10947,Oxford Street,Mobile & Audio,341.3,Debit/Credit Card,Prime,0,0
+TXN-10948,Old Kent Road,Mobile & Audio,320.32,Debit/Credit Card,Thin-File,0,0
+TXN-10949,Stratford,Vision/TV,559.11,Debit/Credit Card,Near-Prime,0,0
+TXN-10950,Old Kent Road,Home Appliances,420.31,Store Finance 0%,Prime,1,0
+TXN-10951,Stratford,Home Appliances,525.91,Debit/Credit Card,Prime,0,0
+TXN-10952,Stratford,Computing,930.81,Store Finance 0%,Thin-File,1,0
+TXN-10953,Oxford Street,Mobile & Audio,298.59,Debit/Credit Card,Near-Prime,0,0
+TXN-10954,Stratford,Vision/TV,594.39,Debit/Credit Card,Thin-File,0,0
+TXN-10955,Mile End,Vision/TV,196.01,Store Finance 0%,Prime,1,0
+TXN-10956,Old Kent Road,Vision/TV,547.42,Store Finance 0%,Near-Prime,0,0
+TXN-10957,Oxford Street,Computing,1065.09,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10958,Stratford,Computing,621.86,BNPL (Creation Finance),Prime,0,0
+TXN-10959,Old Kent Road,Home Appliances,613.95,Debit/Credit Card,Near-Prime,1,0
+TXN-10960,Old Kent Road,Computing,737.17,Debit/Credit Card,Near-Prime,0,0
+TXN-10961,Mile End,Home Appliances,630.49,Debit/Credit Card,Prime,0,0
+TXN-10962,Old Kent Road,Computing,800.19,Store Finance 0%,Near-Prime,1,0
+TXN-10963,Oxford Street,Vision/TV,853.97,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10964,Oxford Street,Computing,754.43,Debit/Credit Card,Thin-File,0,0
+TXN-10965,Stratford,Vision/TV,684.98,BNPL (Creation Finance),Near-Prime,1,0
+TXN-10966,Stratford,Home Appliances,493.92,Store Finance 0%,Prime,1,0
+TXN-10967,Oxford Street,Computing,996.8,Store Finance 0%,Prime,0,0
+TXN-10968,Old Kent Road,Vision/TV,518.49,Debit/Credit Card,Near-Prime,0,0
+TXN-10969,Old Kent Road,Vision/TV,535.7,BNPL (Creation Finance),Prime,0,0
+TXN-10970,Mile End,Home Appliances,425.55,Debit/Credit Card,Prime,0,0
+TXN-10971,Stratford,Mobile & Audio,314.74,Debit/Credit Card,Prime,0,0
+TXN-10972,Old Kent Road,Home Appliances,423.44,Debit/Credit Card,Prime,0,0
+TXN-10973,Old Kent Road,Computing,1103.99,Store Finance 0%,Near-Prime,1,0
+TXN-10974,Stratford,Computing,647.12,Store Finance 0%,Prime,0,0
+TXN-10975,Oxford Street,Computing,729.5,Debit/Credit Card,Prime,0,0
+TXN-10976,Old Kent Road,Vision/TV,775.46,Debit/Credit Card,Thin-File,0,0
+TXN-10977,Mile End,Computing,693.66,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10978,Old Kent Road,Vision/TV,539.51,Debit/Credit Card,Near-Prime,1,0
+TXN-10979,Old Kent Road,Vision/TV,531.69,Debit/Credit Card,Near-Prime,0,0
+TXN-10980,Mile End,Computing,920.91,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10981,Oxford Street,Home Appliances,512.28,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10982,Mile End,Computing,851.29,BNPL (Creation Finance),Near-Prime,0,0
+TXN-10983,Mile End,Computing,527.51,BNPL (Creation Finance),Thin-File,1,0
+TXN-10984,Stratford,Home Appliances,606.94,Debit/Credit Card,Prime,1,0
+TXN-10985,Old Kent Road,Vision/TV,1132.04,Debit/Credit Card,Thin-File,1,0
+TXN-10986,Oxford Street,Home Appliances,586.62,Debit/Credit Card,Prime,0,0
+TXN-10987,Old Kent Road,Vision/TV,338.26,Debit/Credit Card,Prime,1,0
+TXN-10988,Oxford Street,Computing,1045.32,Debit/Credit Card,Prime,0,0
+TXN-10989,Mile End,Mobile & Audio,232.75,Debit/Credit Card,Prime,1,0
+TXN-10990,Stratford,Home Appliances,412.15,Debit/Credit Card,Near-Prime,0,0
+TXN-10991,Mile End,Home Appliances,255.43,Store Finance 0%,Thin-File,1,0
+TXN-10992,Old Kent Road,Computing,571.24,Debit/Credit Card,Thin-File,0,0
+TXN-10993,Stratford,Vision/TV,1039.87,Debit/Credit Card,Thin-File,0,0
+TXN-10994,Stratford,Vision/TV,532.84,BNPL (Creation Finance),Prime,0,0
+TXN-10995,Old Kent Road,Computing,727.96,Debit/Credit Card,Thin-File,0,0
+TXN-10996,Oxford Street,Mobile & Audio,272.71,Store Finance 0%,Prime,1,0
+TXN-10997,Stratford,Computing,536.62,Store Finance 0%,Thin-File,1,0
+TXN-10998,Oxford Street,Mobile & Audio,180.67,Store Finance 0%,Prime,0,0
+TXN-10999,Oxford Street,Vision/TV,854.91,BNPL (Creation Finance),Prime,0,0
+TXN-11000,Oxford Street,Computing,663.62,Debit/Credit Card,Thin-File,1,0
+TXN-11001,Stratford,Vision/TV,502.98,Debit/Credit Card,Thin-File,0,0
+TXN-11002,Mile End,Mobile & Audio,290.53,Debit/Credit Card,Near-Prime,0,0
+TXN-11003,Stratford,Home Appliances,385.56,BNPL (Creation Finance),Near-Prime,1,1
+TXN-11004,Mile End,Mobile & Audio,229.87,Store Finance 0%,Prime,1,0
+TXN-11005,Stratford,Home Appliances,396.79,Store Finance 0%,Near-Prime,0,0
+TXN-11006,Mile End,Home Appliances,393.33,Debit/Credit Card,Near-Prime,1,0
+TXN-11007,Mile End,Mobile & Audio,424.42,BNPL (Creation Finance),Prime,1,0
+TXN-11008,Stratford,Computing,359.3,BNPL (Creation Finance),Prime,1,0
+TXN-11009,Oxford Street,Vision/TV,785.43,Debit/Credit Card,Prime,1,0
+TXN-11010,Oxford Street,Computing,478.97,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11011,Mile End,Mobile & Audio,215.15,Store Finance 0%,Prime,1,0
+TXN-11012,Old Kent Road,Mobile & Audio,359.93,Debit/Credit Card,Prime,1,0
+TXN-11013,Old Kent Road,Computing,803.27,Debit/Credit Card,Prime,0,0
+TXN-11014,Stratford,Home Appliances,311.7,Debit/Credit Card,Near-Prime,1,0
+TXN-11015,Stratford,Mobile & Audio,446.82,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11016,Stratford,Computing,899.57,Store Finance 0%,Near-Prime,0,0
+TXN-11017,Old Kent Road,Vision/TV,964.75,Debit/Credit Card,Prime,0,0
+TXN-11018,Oxford Street,Mobile & Audio,441.71,Store Finance 0%,Prime,0,0
+TXN-11019,Stratford,Computing,1059.92,Debit/Credit Card,Prime,1,0
+TXN-11020,Stratford,Home Appliances,439.8,Debit/Credit Card,Thin-File,0,0
+TXN-11021,Oxford Street,Computing,843.52,BNPL (Creation Finance),Prime,0,0
+TXN-11022,Mile End,Mobile & Audio,382.62,Debit/Credit Card,Prime,0,0
+TXN-11023,Stratford,Mobile & Audio,327.88,Debit/Credit Card,Near-Prime,1,0
+TXN-11024,Old Kent Road,Mobile & Audio,293.34,Debit/Credit Card,Prime,1,0
+TXN-11025,Old Kent Road,Vision/TV,797.09,Debit/Credit Card,Near-Prime,0,0
+TXN-11026,Stratford,Mobile & Audio,211.57,BNPL (Creation Finance),Prime,0,0
+TXN-11027,Old Kent Road,Mobile & Audio,234.88,Store Finance 0%,Near-Prime,0,0
+TXN-11028,Oxford Street,Computing,1113.61,Store Finance 0%,Prime,1,0
+TXN-11029,Mile End,Mobile & Audio,329.35,BNPL (Creation Finance),Prime,1,0
+TXN-11030,Mile End,Computing,795.85,Store Finance 0%,Prime,0,0
+TXN-11031,Stratford,Vision/TV,1210.67,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11032,Stratford,Computing,570.58,Debit/Credit Card,Thin-File,1,0
+TXN-11033,Mile End,Computing,797.05,BNPL (Creation Finance),Prime,1,0
+TXN-11034,Mile End,Computing,836.71,Store Finance 0%,Near-Prime,1,0
+TXN-11035,Stratford,Home Appliances,333.08,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11036,Old Kent Road,Computing,853.52,Debit/Credit Card,Thin-File,0,0
+TXN-11037,Stratford,Home Appliances,740.89,Debit/Credit Card,Near-Prime,0,0
+TXN-11038,Oxford Street,Computing,360.28,BNPL (Creation Finance),Prime,0,0
+TXN-11039,Stratford,Computing,590.72,Debit/Credit Card,Near-Prime,1,0
+TXN-11040,Stratford,Vision/TV,731.35,BNPL (Creation Finance),Prime,0,0
+TXN-11041,Stratford,Home Appliances,550.06,Debit/Credit Card,Prime,0,0
+TXN-11042,Stratford,Computing,902.44,Store Finance 0%,Prime,0,0
+TXN-11043,Stratford,Home Appliances,529.87,Debit/Credit Card,Thin-File,0,0
+TXN-11044,Stratford,Mobile & Audio,276.92,Store Finance 0%,Thin-File,1,0
+TXN-11045,Old Kent Road,Home Appliances,659.72,Debit/Credit Card,Near-Prime,0,0
+TXN-11046,Stratford,Computing,1018.19,BNPL (Creation Finance),Thin-File,0,0
+TXN-11047,Mile End,Computing,676.35,Debit/Credit Card,Near-Prime,0,0
+TXN-11048,Stratford,Mobile & Audio,214.16,BNPL (Creation Finance),Prime,1,0
+TXN-11049,Old Kent Road,Computing,1071.68,Store Finance 0%,Prime,0,0
+TXN-11050,Oxford Street,Mobile & Audio,309.54,BNPL (Creation Finance),Prime,0,0
+TXN-11051,Mile End,Vision/TV,754.69,Store Finance 0%,Prime,1,0
+TXN-11052,Stratford,Mobile & Audio,338.2,BNPL (Creation Finance),Prime,1,0
+TXN-11053,Stratford,Home Appliances,638.28,Debit/Credit Card,Prime,0,0
+TXN-11054,Mile End,Mobile & Audio,195.88,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11055,Stratford,Vision/TV,846.63,BNPL (Creation Finance),Thin-File,1,0
+TXN-11056,Old Kent Road,Home Appliances,746.94,Debit/Credit Card,Near-Prime,0,0
+TXN-11057,Stratford,Vision/TV,314.28,BNPL (Creation Finance),Thin-File,0,0
+TXN-11058,Oxford Street,Vision/TV,503.51,Debit/Credit Card,Prime,0,0
+TXN-11059,Old Kent Road,Home Appliances,370.86,Debit/Credit Card,Thin-File,1,0
+TXN-11060,Stratford,Mobile & Audio,111.88,BNPL (Creation Finance),Prime,0,0
+TXN-11061,Oxford Street,Mobile & Audio,313.17,Store Finance 0%,Prime,1,0
+TXN-11062,Mile End,Home Appliances,99.0,Debit/Credit Card,Thin-File,1,0
+TXN-11063,Old Kent Road,Vision/TV,537.09,Debit/Credit Card,Prime,0,0
+TXN-11064,Stratford,Vision/TV,969.66,Debit/Credit Card,Prime,0,0
+TXN-11065,Stratford,Home Appliances,458.39,Debit/Credit Card,Prime,0,0
+TXN-11066,Mile End,Computing,667.84,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11067,Mile End,Computing,787.58,BNPL (Creation Finance),Thin-File,1,0
+TXN-11068,Old Kent Road,Vision/TV,1013.02,Debit/Credit Card,Prime,0,0
+TXN-11069,Old Kent Road,Computing,635.19,Debit/Credit Card,Thin-File,0,0
+TXN-11070,Old Kent Road,Computing,879.77,Debit/Credit Card,Prime,0,0
+TXN-11071,Stratford,Computing,563.9,Debit/Credit Card,Prime,1,0
+TXN-11072,Stratford,Computing,792.98,Debit/Credit Card,Prime,1,0
+TXN-11073,Old Kent Road,Computing,878.31,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11074,Stratford,Mobile & Audio,440.72,BNPL (Creation Finance),Prime,0,0
+TXN-11075,Mile End,Vision/TV,601.58,Debit/Credit Card,Near-Prime,1,0
+TXN-11076,Oxford Street,Vision/TV,381.89,BNPL (Creation Finance),Prime,1,0
+TXN-11077,Stratford,Home Appliances,765.57,BNPL (Creation Finance),Prime,0,0
+TXN-11078,Old Kent Road,Computing,914.25,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11079,Stratford,Mobile & Audio,340.25,Store Finance 0%,Prime,1,0
+TXN-11080,Mile End,Home Appliances,248.13,Debit/Credit Card,Prime,0,0
+TXN-11081,Old Kent Road,Computing,829.33,BNPL (Creation Finance),Prime,1,0
+TXN-11082,Oxford Street,Vision/TV,598.69,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11083,Old Kent Road,Mobile & Audio,369.33,Debit/Credit Card,Near-Prime,0,0
+TXN-11084,Old Kent Road,Mobile & Audio,358.97,Debit/Credit Card,Prime,1,0
+TXN-11085,Old Kent Road,Vision/TV,807.24,Debit/Credit Card,Prime,0,0
+TXN-11086,Stratford,Home Appliances,268.96,Store Finance 0%,Prime,0,0
+TXN-11087,Oxford Street,Computing,1043.39,Debit/Credit Card,Prime,0,0
+TXN-11088,Mile End,Mobile & Audio,244.17,BNPL (Creation Finance),Thin-File,1,0
+TXN-11089,Stratford,Computing,623.92,Debit/Credit Card,Near-Prime,0,0
+TXN-11090,Oxford Street,Mobile & Audio,177.25,Store Finance 0%,Near-Prime,1,0
+TXN-11091,Oxford Street,Home Appliances,381.52,Debit/Credit Card,Prime,0,0
+TXN-11092,Stratford,Home Appliances,374.68,Debit/Credit Card,Near-Prime,0,0
+TXN-11093,Old Kent Road,Vision/TV,327.27,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11094,Oxford Street,Computing,657.78,Debit/Credit Card,Near-Prime,0,0
+TXN-11095,Mile End,Computing,824.97,Debit/Credit Card,Near-Prime,1,0
+TXN-11096,Stratford,Computing,515.53,Store Finance 0%,Near-Prime,0,0
+TXN-11097,Oxford Street,Computing,692.95,Debit/Credit Card,Near-Prime,0,0
+TXN-11098,Mile End,Home Appliances,464.74,Debit/Credit Card,Prime,0,0
+TXN-11099,Mile End,Vision/TV,683.43,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11100,Mile End,Computing,759.45,BNPL (Creation Finance),Prime,0,0
+TXN-11101,Mile End,Mobile & Audio,303.28,Debit/Credit Card,Near-Prime,0,0
+TXN-11102,Stratford,Mobile & Audio,573.0,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11103,Mile End,Mobile & Audio,161.45,Debit/Credit Card,Near-Prime,1,0
+TXN-11104,Stratford,Mobile & Audio,461.8,BNPL (Creation Finance),Prime,1,0
+TXN-11105,Mile End,Computing,784.05,Debit/Credit Card,Prime,0,0
+TXN-11106,Mile End,Vision/TV,758.28,Debit/Credit Card,Prime,0,0
+TXN-11107,Stratford,Home Appliances,399.25,Debit/Credit Card,Near-Prime,0,0
+TXN-11108,Old Kent Road,Home Appliances,582.65,BNPL (Creation Finance),Thin-File,1,0
+TXN-11109,Oxford Street,Computing,1154.55,Debit/Credit Card,Near-Prime,0,0
+TXN-11110,Oxford Street,Mobile & Audio,187.07,Store Finance 0%,Prime,0,0
+TXN-11111,Stratford,Computing,1139.01,Debit/Credit Card,Thin-File,0,0
+TXN-11112,Mile End,Computing,618.73,BNPL (Creation Finance),Thin-File,1,0
+TXN-11113,Stratford,Vision/TV,200.67,BNPL (Creation Finance),Prime,1,0
+TXN-11114,Mile End,Vision/TV,522.96,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11115,Stratford,Vision/TV,738.34,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11116,Oxford Street,Computing,831.49,Debit/Credit Card,Near-Prime,1,0
+TXN-11117,Stratford,Mobile & Audio,290.45,Debit/Credit Card,Thin-File,1,0
+TXN-11118,Oxford Street,Computing,1044.12,BNPL (Creation Finance),Prime,0,0
+TXN-11119,Oxford Street,Computing,810.88,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11120,Oxford Street,Mobile & Audio,266.41,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11121,Stratford,Mobile & Audio,99.0,Store Finance 0%,Thin-File,0,0
+TXN-11122,Old Kent Road,Mobile & Audio,227.37,Debit/Credit Card,Thin-File,0,0
+TXN-11123,Stratford,Mobile & Audio,180.6,Debit/Credit Card,Thin-File,0,0
+TXN-11124,Stratford,Home Appliances,172.14,Debit/Credit Card,Prime,0,0
+TXN-11125,Old Kent Road,Vision/TV,99.0,Debit/Credit Card,Near-Prime,0,0
+TXN-11126,Old Kent Road,Computing,350.76,Debit/Credit Card,Prime,0,0
+TXN-11127,Oxford Street,Vision/TV,1075.08,BNPL (Creation Finance),Prime,0,0
+TXN-11128,Mile End,Vision/TV,551.71,Debit/Credit Card,Prime,1,0
+TXN-11129,Mile End,Computing,947.14,Debit/Credit Card,Near-Prime,0,0
+TXN-11130,Oxford Street,Home Appliances,435.52,BNPL (Creation Finance),Thin-File,1,0
+TXN-11131,Stratford,Vision/TV,785.66,BNPL (Creation Finance),Prime,1,0
+TXN-11132,Mile End,Computing,589.95,Debit/Credit Card,Prime,0,0
+TXN-11133,Stratford,Computing,1061.48,Debit/Credit Card,Near-Prime,0,0
+TXN-11134,Old Kent Road,Home Appliances,611.49,Debit/Credit Card,Near-Prime,0,0
+TXN-11135,Old Kent Road,Computing,908.38,Store Finance 0%,Thin-File,0,0
+TXN-11136,Oxford Street,Mobile & Audio,351.7,BNPL (Creation Finance),Prime,0,0
+TXN-11137,Stratford,Vision/TV,804.75,BNPL (Creation Finance),Prime,0,0
+TXN-11138,Oxford Street,Vision/TV,642.95,BNPL (Creation Finance),Prime,0,0
+TXN-11139,Mile End,Vision/TV,664.1,Debit/Credit Card,Prime,0,0
+TXN-11140,Mile End,Mobile & Audio,225.87,Debit/Credit Card,Prime,1,0
+TXN-11141,Mile End,Computing,1015.53,Debit/Credit Card,Prime,1,0
+TXN-11142,Stratford,Home Appliances,287.96,BNPL (Creation Finance),Prime,0,0
+TXN-11143,Oxford Street,Vision/TV,745.15,Debit/Credit Card,Prime,0,0
+TXN-11144,Oxford Street,Computing,495.51,Store Finance 0%,Thin-File,1,0
+TXN-11145,Mile End,Mobile & Audio,307.99,Store Finance 0%,Prime,1,0
+TXN-11146,Oxford Street,Home Appliances,604.95,Store Finance 0%,Prime,1,0
+TXN-11147,Old Kent Road,Home Appliances,508.07,Debit/Credit Card,Thin-File,0,0
+TXN-11148,Old Kent Road,Mobile & Audio,297.63,Store Finance 0%,Near-Prime,0,1
+TXN-11149,Old Kent Road,Mobile & Audio,443.44,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11150,Old Kent Road,Home Appliances,204.04,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11151,Oxford Street,Mobile & Audio,245.18,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11152,Old Kent Road,Home Appliances,325.56,Debit/Credit Card,Thin-File,0,0
+TXN-11153,Old Kent Road,Home Appliances,427.64,Store Finance 0%,Near-Prime,0,0
+TXN-11154,Old Kent Road,Home Appliances,308.02,BNPL (Creation Finance),Thin-File,1,0
+TXN-11155,Old Kent Road,Home Appliances,497.46,Debit/Credit Card,Prime,1,0
+TXN-11156,Old Kent Road,Computing,1010.72,Debit/Credit Card,Prime,1,0
+TXN-11157,Stratford,Mobile & Audio,112.13,Store Finance 0%,Thin-File,0,1
+TXN-11158,Stratford,Mobile & Audio,273.68,Debit/Credit Card,Prime,0,0
+TXN-11159,Old Kent Road,Computing,645.32,Store Finance 0%,Thin-File,0,0
+TXN-11160,Old Kent Road,Mobile & Audio,370.29,Debit/Credit Card,Prime,0,0
+TXN-11161,Oxford Street,Computing,701.23,Debit/Credit Card,Prime,1,0
+TXN-11162,Old Kent Road,Computing,749.33,Debit/Credit Card,Thin-File,1,0
+TXN-11163,Mile End,Home Appliances,573.94,Debit/Credit Card,Prime,0,0
+TXN-11164,Stratford,Computing,359.94,BNPL (Creation Finance),Thin-File,1,0
+TXN-11165,Old Kent Road,Mobile & Audio,241.46,Debit/Credit Card,Thin-File,0,0
+TXN-11166,Stratford,Mobile & Audio,422.4,Debit/Credit Card,Thin-File,0,0
+TXN-11167,Old Kent Road,Vision/TV,781.7,Debit/Credit Card,Near-Prime,0,0
+TXN-11168,Mile End,Computing,760.37,Debit/Credit Card,Near-Prime,1,0
+TXN-11169,Old Kent Road,Computing,771.73,Debit/Credit Card,Thin-File,0,0
+TXN-11170,Stratford,Home Appliances,489.37,Debit/Credit Card,Near-Prime,0,0
+TXN-11171,Stratford,Mobile & Audio,151.85,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11172,Stratford,Home Appliances,235.76,Debit/Credit Card,Thin-File,0,0
+TXN-11173,Oxford Street,Computing,877.46,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11174,Stratford,Home Appliances,322.81,BNPL (Creation Finance),Thin-File,1,0
+TXN-11175,Old Kent Road,Vision/TV,438.02,Debit/Credit Card,Prime,0,0
+TXN-11176,Mile End,Home Appliances,223.6,BNPL (Creation Finance),Prime,0,0
+TXN-11177,Mile End,Computing,721.12,Store Finance 0%,Prime,1,0
+TXN-11178,Old Kent Road,Home Appliances,361.79,Debit/Credit Card,Prime,1,0
+TXN-11179,Oxford Street,Vision/TV,550.11,Store Finance 0%,Near-Prime,1,0
+TXN-11180,Old Kent Road,Mobile & Audio,437.62,BNPL (Creation Finance),Prime,0,0
+TXN-11181,Stratford,Computing,647.38,Debit/Credit Card,Thin-File,0,0
+TXN-11182,Oxford Street,Home Appliances,601.83,Debit/Credit Card,Prime,1,0
+TXN-11183,Old Kent Road,Mobile & Audio,344.89,Debit/Credit Card,Prime,0,0
+TXN-11184,Oxford Street,Computing,624.32,Debit/Credit Card,Prime,0,0
+TXN-11185,Mile End,Mobile & Audio,356.87,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11186,Old Kent Road,Home Appliances,486.93,Store Finance 0%,Prime,1,0
+TXN-11187,Old Kent Road,Computing,582.74,Debit/Credit Card,Prime,1,0
+TXN-11188,Mile End,Computing,965.24,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11189,Oxford Street,Home Appliances,373.8,Debit/Credit Card,Prime,1,0
+TXN-11190,Mile End,Computing,140.46,Debit/Credit Card,Prime,0,0
+TXN-11191,Oxford Street,Vision/TV,972.06,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11192,Old Kent Road,Computing,551.52,Debit/Credit Card,Prime,0,0
+TXN-11193,Oxford Street,Home Appliances,395.96,BNPL (Creation Finance),Prime,1,0
+TXN-11194,Oxford Street,Computing,507.77,Debit/Credit Card,Prime,0,0
+TXN-11195,Stratford,Mobile & Audio,222.47,Debit/Credit Card,Prime,0,0
+TXN-11196,Stratford,Mobile & Audio,394.0,Debit/Credit Card,Near-Prime,1,0
+TXN-11197,Stratford,Mobile & Audio,190.36,Debit/Credit Card,Prime,1,0
+TXN-11198,Mile End,Home Appliances,430.16,BNPL (Creation Finance),Thin-File,0,0
+TXN-11199,Mile End,Computing,880.3,BNPL (Creation Finance),Thin-File,0,0
+TXN-11200,Stratford,Home Appliances,560.71,BNPL (Creation Finance),Prime,1,0
+TXN-11201,Old Kent Road,Computing,627.19,Debit/Credit Card,Thin-File,0,0
+TXN-11202,Old Kent Road,Computing,526.04,Debit/Credit Card,Prime,0,0
+TXN-11203,Old Kent Road,Computing,394.6,Store Finance 0%,Prime,0,0
+TXN-11204,Mile End,Vision/TV,863.48,BNPL (Creation Finance),Prime,1,0
+TXN-11205,Oxford Street,Home Appliances,551.17,Debit/Credit Card,Prime,0,0
+TXN-11206,Mile End,Home Appliances,344.55,Debit/Credit Card,Near-Prime,1,0
+TXN-11207,Stratford,Vision/TV,1023.47,Debit/Credit Card,Prime,0,0
+TXN-11208,Oxford Street,Computing,571.94,Store Finance 0%,Near-Prime,0,0
+TXN-11209,Old Kent Road,Mobile & Audio,313.38,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11210,Mile End,Vision/TV,529.72,BNPL (Creation Finance),Prime,0,0
+TXN-11211,Mile End,Vision/TV,1396.08,Debit/Credit Card,Near-Prime,1,0
+TXN-11212,Stratford,Computing,559.51,Debit/Credit Card,Thin-File,0,0
+TXN-11213,Old Kent Road,Home Appliances,606.97,BNPL (Creation Finance),Prime,1,0
+TXN-11214,Mile End,Home Appliances,674.01,BNPL (Creation Finance),Prime,0,0
+TXN-11215,Mile End,Computing,669.69,BNPL (Creation Finance),Prime,1,0
+TXN-11216,Oxford Street,Computing,994.57,Debit/Credit Card,Prime,0,0
+TXN-11217,Mile End,Home Appliances,414.63,BNPL (Creation Finance),Prime,0,0
+TXN-11218,Oxford Street,Home Appliances,99.0,Debit/Credit Card,Prime,0,0
+TXN-11219,Mile End,Computing,894.87,Debit/Credit Card,Near-Prime,1,0
+TXN-11220,Old Kent Road,Mobile & Audio,300.24,Debit/Credit Card,Near-Prime,0,0
+TXN-11221,Stratford,Computing,707.23,Store Finance 0%,Near-Prime,1,0
+TXN-11222,Old Kent Road,Vision/TV,548.95,BNPL (Creation Finance),Prime,0,0
+TXN-11223,Stratford,Mobile & Audio,226.48,Store Finance 0%,Prime,0,0
+TXN-11224,Mile End,Vision/TV,1003.79,Debit/Credit Card,Prime,0,0
+TXN-11225,Old Kent Road,Home Appliances,538.51,Debit/Credit Card,Prime,0,0
+TXN-11226,Oxford Street,Vision/TV,372.97,Debit/Credit Card,Thin-File,1,0
+TXN-11227,Stratford,Computing,1182.52,Debit/Credit Card,Prime,0,0
+TXN-11228,Stratford,Mobile & Audio,263.82,Store Finance 0%,Prime,1,0
+TXN-11229,Mile End,Vision/TV,253.38,Store Finance 0%,Prime,0,0
+TXN-11230,Stratford,Mobile & Audio,437.54,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11231,Stratford,Computing,644.12,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11232,Stratford,Computing,442.29,Debit/Credit Card,Prime,0,0
+TXN-11233,Mile End,Computing,366.4,Store Finance 0%,Prime,1,0
+TXN-11234,Old Kent Road,Home Appliances,540.11,BNPL (Creation Finance),Prime,0,0
+TXN-11235,Mile End,Vision/TV,503.71,Debit/Credit Card,Near-Prime,1,0
+TXN-11236,Oxford Street,Mobile & Audio,377.33,Debit/Credit Card,Thin-File,0,0
+TXN-11237,Stratford,Vision/TV,843.2,Debit/Credit Card,Near-Prime,0,0
+TXN-11238,Stratford,Mobile & Audio,258.59,Debit/Credit Card,Near-Prime,1,0
+TXN-11239,Old Kent Road,Computing,873.6,Debit/Credit Card,Prime,0,0
+TXN-11240,Stratford,Mobile & Audio,273.64,Store Finance 0%,Prime,1,0
+TXN-11241,Old Kent Road,Home Appliances,337.79,Debit/Credit Card,Near-Prime,0,0
+TXN-11242,Stratford,Home Appliances,394.22,Debit/Credit Card,Prime,1,0
+TXN-11243,Stratford,Mobile & Audio,242.29,Debit/Credit Card,Thin-File,0,0
+TXN-11244,Mile End,Home Appliances,535.72,Debit/Credit Card,Prime,0,0
+TXN-11245,Mile End,Home Appliances,231.68,BNPL (Creation Finance),Prime,1,0
+TXN-11246,Oxford Street,Computing,978.09,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11247,Old Kent Road,Computing,879.27,Debit/Credit Card,Prime,0,0
+TXN-11248,Oxford Street,Mobile & Audio,449.22,Debit/Credit Card,Prime,1,0
+TXN-11249,Mile End,Home Appliances,539.82,Debit/Credit Card,Prime,0,0
+TXN-11250,Old Kent Road,Home Appliances,339.81,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11251,Mile End,Vision/TV,789.51,Debit/Credit Card,Prime,1,0
+TXN-11252,Old Kent Road,Computing,941.84,Debit/Credit Card,Prime,0,0
+TXN-11253,Stratford,Computing,1172.0,Debit/Credit Card,Near-Prime,0,0
+TXN-11254,Oxford Street,Home Appliances,657.97,BNPL (Creation Finance),Prime,0,0
+TXN-11255,Oxford Street,Vision/TV,624.56,Debit/Credit Card,Thin-File,0,0
+TXN-11256,Old Kent Road,Computing,618.23,Debit/Credit Card,Prime,0,0
+TXN-11257,Oxford Street,Vision/TV,213.76,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11258,Mile End,Computing,548.97,BNPL (Creation Finance),Prime,1,0
+TXN-11259,Oxford Street,Vision/TV,1120.54,Debit/Credit Card,Near-Prime,1,0
+TXN-11260,Old Kent Road,Computing,1081.52,Debit/Credit Card,Near-Prime,0,0
+TXN-11261,Oxford Street,Home Appliances,512.92,Debit/Credit Card,Thin-File,0,0
+TXN-11262,Oxford Street,Computing,842.43,Debit/Credit Card,Prime,1,0
+TXN-11263,Mile End,Vision/TV,386.3,Debit/Credit Card,Prime,1,0
+TXN-11264,Stratford,Computing,593.69,Debit/Credit Card,Near-Prime,0,0
+TXN-11265,Mile End,Computing,1054.92,BNPL (Creation Finance),Prime,1,0
+TXN-11266,Oxford Street,Vision/TV,723.96,BNPL (Creation Finance),Prime,0,0
+TXN-11267,Oxford Street,Vision/TV,676.87,Debit/Credit Card,Thin-File,0,0
+TXN-11268,Stratford,Home Appliances,450.89,BNPL (Creation Finance),Prime,0,0
+TXN-11269,Stratford,Computing,334.32,Store Finance 0%,Thin-File,1,0
+TXN-11270,Mile End,Home Appliances,163.75,Debit/Credit Card,Prime,0,0
+TXN-11271,Stratford,Mobile & Audio,260.79,Store Finance 0%,Near-Prime,1,0
+TXN-11272,Mile End,Home Appliances,597.85,Store Finance 0%,Near-Prime,0,0
+TXN-11273,Old Kent Road,Computing,821.69,Debit/Credit Card,Prime,0,0
+TXN-11274,Oxford Street,Vision/TV,834.84,Debit/Credit Card,Thin-File,0,0
+TXN-11275,Stratford,Computing,503.92,BNPL (Creation Finance),Prime,0,0
+TXN-11276,Old Kent Road,Computing,820.64,BNPL (Creation Finance),Thin-File,1,0
+TXN-11277,Old Kent Road,Mobile & Audio,159.96,Debit/Credit Card,Near-Prime,0,0
+TXN-11278,Mile End,Computing,782.75,BNPL (Creation Finance),Prime,0,0
+TXN-11279,Mile End,Vision/TV,441.86,Store Finance 0%,Thin-File,1,0
+TXN-11280,Stratford,Home Appliances,425.66,Debit/Credit Card,Prime,1,0
+TXN-11281,Mile End,Home Appliances,637.4,Debit/Credit Card,Near-Prime,0,0
+TXN-11282,Old Kent Road,Vision/TV,247.74,BNPL (Creation Finance),Prime,0,0
+TXN-11283,Old Kent Road,Computing,949.82,Debit/Credit Card,Thin-File,0,0
+TXN-11284,Oxford Street,Computing,877.09,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11285,Old Kent Road,Vision/TV,740.57,Debit/Credit Card,Prime,0,0
+TXN-11286,Stratford,Computing,830.38,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11287,Oxford Street,Vision/TV,445.9,Debit/Credit Card,Prime,0,0
+TXN-11288,Mile End,Computing,912.71,BNPL (Creation Finance),Prime,1,0
+TXN-11289,Oxford Street,Computing,845.59,BNPL (Creation Finance),Prime,0,0
+TXN-11290,Old Kent Road,Vision/TV,1037.74,Debit/Credit Card,Prime,1,0
+TXN-11291,Stratford,Computing,1012.79,BNPL (Creation Finance),Prime,1,0
+TXN-11292,Mile End,Vision/TV,641.05,Debit/Credit Card,Prime,0,0
+TXN-11293,Mile End,Home Appliances,649.83,BNPL (Creation Finance),Prime,1,0
+TXN-11294,Old Kent Road,Mobile & Audio,304.05,Debit/Credit Card,Prime,1,0
+TXN-11295,Stratford,Computing,623.31,Debit/Credit Card,Prime,1,0
+TXN-11296,Old Kent Road,Computing,1041.08,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11297,Old Kent Road,Computing,1095.99,Debit/Credit Card,Near-Prime,0,0
+TXN-11298,Stratford,Home Appliances,377.39,Debit/Credit Card,Prime,0,0
+TXN-11299,Old Kent Road,Home Appliances,690.57,BNPL (Creation Finance),Thin-File,0,0
+TXN-11300,Stratford,Computing,580.98,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11301,Stratford,Mobile & Audio,496.1,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11302,Old Kent Road,Computing,926.39,Debit/Credit Card,Prime,1,0
+TXN-11303,Old Kent Road,Vision/TV,610.29,Debit/Credit Card,Prime,1,0
+TXN-11304,Oxford Street,Home Appliances,567.11,Debit/Credit Card,Thin-File,0,0
+TXN-11305,Mile End,Mobile & Audio,493.68,Debit/Credit Card,Near-Prime,1,0
+TXN-11306,Mile End,Home Appliances,344.9,BNPL (Creation Finance),Prime,1,0
+TXN-11307,Stratford,Mobile & Audio,540.7,Debit/Credit Card,Prime,0,0
+TXN-11308,Oxford Street,Computing,732.55,Debit/Credit Card,Near-Prime,0,0
+TXN-11309,Stratford,Mobile & Audio,493.62,Debit/Credit Card,Near-Prime,0,0
+TXN-11310,Oxford Street,Computing,973.91,Store Finance 0%,Thin-File,0,0
+TXN-11311,Stratford,Mobile & Audio,468.36,Debit/Credit Card,Prime,1,0
+TXN-11312,Mile End,Vision/TV,767.0,Store Finance 0%,Prime,0,0
+TXN-11313,Oxford Street,Mobile & Audio,343.82,BNPL (Creation Finance),Prime,1,0
+TXN-11314,Old Kent Road,Vision/TV,803.02,BNPL (Creation Finance),Prime,0,0
+TXN-11315,Old Kent Road,Home Appliances,559.41,BNPL (Creation Finance),Prime,0,0
+TXN-11316,Mile End,Vision/TV,697.3,Debit/Credit Card,Thin-File,0,0
+TXN-11317,Oxford Street,Home Appliances,608.99,BNPL (Creation Finance),Prime,0,0
+TXN-11318,Old Kent Road,Computing,590.43,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11319,Old Kent Road,Computing,786.61,Debit/Credit Card,Prime,0,0
+TXN-11320,Old Kent Road,Computing,306.48,BNPL (Creation Finance),Prime,1,0
+TXN-11321,Mile End,Computing,972.82,BNPL (Creation Finance),Prime,0,0
+TXN-11322,Stratford,Mobile & Audio,493.84,BNPL (Creation Finance),Prime,1,0
+TXN-11323,Old Kent Road,Computing,1110.75,Store Finance 0%,Near-Prime,0,0
+TXN-11324,Old Kent Road,Mobile & Audio,436.32,BNPL (Creation Finance),Prime,1,0
+TXN-11325,Stratford,Computing,733.43,Debit/Credit Card,Prime,1,0
+TXN-11326,Old Kent Road,Computing,641.9,Debit/Credit Card,Prime,0,0
+TXN-11327,Oxford Street,Home Appliances,183.13,Debit/Credit Card,Prime,1,0
+TXN-11328,Old Kent Road,Home Appliances,437.63,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11329,Stratford,Vision/TV,99.0,Debit/Credit Card,Prime,1,0
+TXN-11330,Mile End,Vision/TV,764.37,Debit/Credit Card,Near-Prime,0,0
+TXN-11331,Mile End,Home Appliances,756.66,Debit/Credit Card,Near-Prime,0,0
+TXN-11332,Oxford Street,Computing,514.46,BNPL (Creation Finance),Prime,0,0
+TXN-11333,Old Kent Road,Mobile & Audio,289.41,BNPL (Creation Finance),Prime,1,0
+TXN-11334,Old Kent Road,Mobile & Audio,110.59,Store Finance 0%,Near-Prime,1,0
+TXN-11335,Stratford,Home Appliances,502.82,Debit/Credit Card,Near-Prime,0,0
+TXN-11336,Stratford,Computing,526.26,Debit/Credit Card,Prime,1,0
+TXN-11337,Oxford Street,Home Appliances,594.57,Debit/Credit Card,Prime,0,0
+TXN-11338,Oxford Street,Computing,854.48,Store Finance 0%,Prime,0,0
+TXN-11339,Old Kent Road,Computing,573.66,Debit/Credit Card,Prime,0,0
+TXN-11340,Old Kent Road,Computing,827.66,Debit/Credit Card,Prime,1,0
+TXN-11341,Oxford Street,Vision/TV,1144.72,Store Finance 0%,Prime,1,0
+TXN-11342,Mile End,Mobile & Audio,422.36,Debit/Credit Card,Prime,1,0
+TXN-11343,Mile End,Home Appliances,561.73,BNPL (Creation Finance),Prime,0,0
+TXN-11344,Mile End,Home Appliances,250.62,BNPL (Creation Finance),Prime,1,0
+TXN-11345,Mile End,Vision/TV,599.75,Debit/Credit Card,Thin-File,0,0
+TXN-11346,Oxford Street,Computing,1167.46,Debit/Credit Card,Near-Prime,1,0
+TXN-11347,Stratford,Vision/TV,632.33,Debit/Credit Card,Thin-File,1,0
+TXN-11348,Mile End,Mobile & Audio,241.55,Debit/Credit Card,Prime,0,0
+TXN-11349,Oxford Street,Computing,878.88,Debit/Credit Card,Near-Prime,1,0
+TXN-11350,Mile End,Mobile & Audio,308.98,Debit/Credit Card,Prime,0,0
+TXN-11351,Old Kent Road,Vision/TV,479.54,Debit/Credit Card,Near-Prime,0,0
+TXN-11352,Mile End,Vision/TV,99.0,BNPL (Creation Finance),Prime,1,0
+TXN-11353,Oxford Street,Home Appliances,557.68,Store Finance 0%,Prime,0,0
+TXN-11354,Old Kent Road,Vision/TV,486.31,Debit/Credit Card,Thin-File,0,0
+TXN-11355,Old Kent Road,Mobile & Audio,342.23,Debit/Credit Card,Near-Prime,1,0
+TXN-11356,Mile End,Mobile & Audio,319.54,BNPL (Creation Finance),Thin-File,1,0
+TXN-11357,Mile End,Vision/TV,623.69,BNPL (Creation Finance),Prime,0,0
+TXN-11358,Old Kent Road,Computing,823.15,Debit/Credit Card,Prime,1,0
+TXN-11359,Stratford,Vision/TV,757.15,Debit/Credit Card,Prime,0,0
+TXN-11360,Oxford Street,Mobile & Audio,146.9,Debit/Credit Card,Near-Prime,0,0
+TXN-11361,Oxford Street,Computing,836.75,Debit/Credit Card,Near-Prime,1,0
+TXN-11362,Oxford Street,Home Appliances,459.21,Debit/Credit Card,Thin-File,0,0
+TXN-11363,Oxford Street,Home Appliances,682.81,Debit/Credit Card,Prime,0,0
+TXN-11364,Oxford Street,Home Appliances,427.59,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11365,Old Kent Road,Computing,650.36,Debit/Credit Card,Prime,0,0
+TXN-11366,Oxford Street,Home Appliances,457.91,Debit/Credit Card,Prime,0,0
+TXN-11367,Stratford,Mobile & Audio,254.52,Debit/Credit Card,Prime,1,0
+TXN-11368,Stratford,Computing,981.03,Debit/Credit Card,Prime,0,0
+TXN-11369,Mile End,Computing,439.94,Debit/Credit Card,Prime,0,0
+TXN-11370,Mile End,Mobile & Audio,258.28,Store Finance 0%,Prime,0,0
+TXN-11371,Mile End,Computing,906.3,BNPL (Creation Finance),Prime,0,0
+TXN-11372,Mile End,Mobile & Audio,500.99,Debit/Credit Card,Prime,0,0
+TXN-11373,Old Kent Road,Vision/TV,584.99,BNPL (Creation Finance),Prime,0,0
+TXN-11374,Stratford,Computing,479.52,BNPL (Creation Finance),Prime,0,0
+TXN-11375,Old Kent Road,Mobile & Audio,244.65,Debit/Credit Card,Prime,0,0
+TXN-11376,Stratford,Vision/TV,383.08,BNPL (Creation Finance),Thin-File,0,0
+TXN-11377,Old Kent Road,Vision/TV,542.18,Store Finance 0%,Thin-File,1,1
+TXN-11378,Stratford,Vision/TV,779.59,Store Finance 0%,Prime,0,0
+TXN-11379,Mile End,Vision/TV,390.86,BNPL (Creation Finance),Thin-File,1,0
+TXN-11380,Stratford,Computing,554.2,Debit/Credit Card,Near-Prime,1,0
+TXN-11381,Mile End,Vision/TV,159.01,Debit/Credit Card,Prime,1,0
+TXN-11382,Stratford,Mobile & Audio,278.06,Debit/Credit Card,Prime,0,0
+TXN-11383,Old Kent Road,Computing,1138.26,Debit/Credit Card,Thin-File,0,0
+TXN-11384,Oxford Street,Home Appliances,397.3,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11385,Stratford,Computing,1129.93,Debit/Credit Card,Near-Prime,1,0
+TXN-11386,Old Kent Road,Home Appliances,531.74,Debit/Credit Card,Thin-File,0,0
+TXN-11387,Oxford Street,Computing,749.86,Debit/Credit Card,Prime,1,0
+TXN-11388,Old Kent Road,Mobile & Audio,224.91,Store Finance 0%,Prime,1,0
+TXN-11389,Oxford Street,Vision/TV,572.45,Store Finance 0%,Prime,0,0
+TXN-11390,Mile End,Computing,874.23,Debit/Credit Card,Prime,0,0
+TXN-11391,Stratford,Computing,796.97,Debit/Credit Card,Prime,1,0
+TXN-11392,Old Kent Road,Computing,649.36,Store Finance 0%,Prime,0,0
+TXN-11393,Stratford,Vision/TV,240.45,BNPL (Creation Finance),Prime,0,0
+TXN-11394,Mile End,Computing,797.29,BNPL (Creation Finance),Prime,1,0
+TXN-11395,Mile End,Mobile & Audio,175.3,BNPL (Creation Finance),Prime,1,0
+TXN-11396,Stratford,Vision/TV,614.75,Store Finance 0%,Prime,0,0
+TXN-11397,Old Kent Road,Computing,564.46,Debit/Credit Card,Prime,1,0
+TXN-11398,Old Kent Road,Home Appliances,541.73,BNPL (Creation Finance),Prime,0,0
+TXN-11399,Old Kent Road,Home Appliances,485.98,Store Finance 0%,Near-Prime,0,0
+TXN-11400,Stratford,Computing,385.34,Debit/Credit Card,Thin-File,0,0
+TXN-11401,Old Kent Road,Computing,481.8,Store Finance 0%,Prime,0,0
+TXN-11402,Old Kent Road,Computing,624.02,BNPL (Creation Finance),Prime,0,0
+TXN-11403,Oxford Street,Home Appliances,499.23,Debit/Credit Card,Thin-File,1,0
+TXN-11404,Old Kent Road,Home Appliances,529.61,Debit/Credit Card,Prime,0,0
+TXN-11405,Mile End,Vision/TV,515.57,Debit/Credit Card,Near-Prime,0,0
+TXN-11406,Old Kent Road,Mobile & Audio,241.75,Debit/Credit Card,Prime,1,0
+TXN-11407,Stratford,Mobile & Audio,385.46,Debit/Credit Card,Near-Prime,0,0
+TXN-11408,Stratford,Vision/TV,531.11,Debit/Credit Card,Thin-File,1,0
+TXN-11409,Old Kent Road,Mobile & Audio,351.01,Debit/Credit Card,Near-Prime,1,0
+TXN-11410,Stratford,Computing,1099.2,BNPL (Creation Finance),Prime,0,0
+TXN-11411,Stratford,Computing,1177.58,BNPL (Creation Finance),Thin-File,0,0
+TXN-11412,Old Kent Road,Computing,409.82,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11413,Oxford Street,Computing,554.71,Debit/Credit Card,Near-Prime,1,0
+TXN-11414,Oxford Street,Vision/TV,285.55,Debit/Credit Card,Prime,0,0
+TXN-11415,Oxford Street,Mobile & Audio,428.21,Debit/Credit Card,Near-Prime,1,0
+TXN-11416,Oxford Street,Computing,891.31,Debit/Credit Card,Prime,0,0
+TXN-11417,Mile End,Computing,619.78,Debit/Credit Card,Prime,0,0
+TXN-11418,Old Kent Road,Vision/TV,99.0,Debit/Credit Card,Near-Prime,0,0
+TXN-11419,Stratford,Mobile & Audio,239.83,BNPL (Creation Finance),Prime,0,0
+TXN-11420,Stratford,Computing,826.77,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11421,Old Kent Road,Vision/TV,314.88,Debit/Credit Card,Near-Prime,0,0
+TXN-11422,Stratford,Computing,1023.3,Debit/Credit Card,Prime,0,0
+TXN-11423,Mile End,Computing,655.93,Debit/Credit Card,Near-Prime,0,0
+TXN-11424,Oxford Street,Mobile & Audio,227.84,Debit/Credit Card,Thin-File,0,0
+TXN-11425,Old Kent Road,Mobile & Audio,227.08,Debit/Credit Card,Prime,0,0
+TXN-11426,Stratford,Computing,969.56,Debit/Credit Card,Near-Prime,0,0
+TXN-11427,Mile End,Mobile & Audio,391.14,Store Finance 0%,Prime,1,0
+TXN-11428,Stratford,Home Appliances,505.43,BNPL (Creation Finance),Prime,1,0
+TXN-11429,Mile End,Mobile & Audio,372.07,Debit/Credit Card,Prime,0,0
+TXN-11430,Stratford,Vision/TV,340.23,Debit/Credit Card,Prime,0,0
+TXN-11431,Oxford Street,Vision/TV,309.93,Store Finance 0%,Prime,0,0
+TXN-11432,Old Kent Road,Vision/TV,802.74,BNPL (Creation Finance),Thin-File,1,1
+TXN-11433,Oxford Street,Home Appliances,575.41,Debit/Credit Card,Near-Prime,0,0
+TXN-11434,Oxford Street,Computing,891.23,Debit/Credit Card,Prime,0,0
+TXN-11435,Stratford,Computing,1107.6,Debit/Credit Card,Prime,0,0
+TXN-11436,Oxford Street,Computing,1279.72,BNPL (Creation Finance),Prime,1,0
+TXN-11437,Old Kent Road,Home Appliances,444.72,BNPL (Creation Finance),Prime,0,0
+TXN-11438,Mile End,Computing,888.11,Debit/Credit Card,Prime,0,0
+TXN-11439,Mile End,Home Appliances,613.1,BNPL (Creation Finance),Prime,1,0
+TXN-11440,Stratford,Mobile & Audio,153.41,BNPL (Creation Finance),Prime,1,0
+TXN-11441,Old Kent Road,Computing,758.25,BNPL (Creation Finance),Prime,1,0
+TXN-11442,Old Kent Road,Home Appliances,639.33,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11443,Mile End,Vision/TV,593.01,Store Finance 0%,Near-Prime,0,0
+TXN-11444,Mile End,Mobile & Audio,228.17,Debit/Credit Card,Prime,1,0
+TXN-11445,Oxford Street,Computing,807.76,Debit/Credit Card,Prime,1,0
+TXN-11446,Stratford,Home Appliances,362.21,Debit/Credit Card,Prime,0,0
+TXN-11447,Mile End,Mobile & Audio,243.34,Store Finance 0%,Thin-File,0,0
+TXN-11448,Mile End,Mobile & Audio,311.79,Debit/Credit Card,Near-Prime,0,0
+TXN-11449,Old Kent Road,Home Appliances,590.9,Debit/Credit Card,Near-Prime,1,0
+TXN-11450,Old Kent Road,Vision/TV,1004.4,Debit/Credit Card,Thin-File,0,0
+TXN-11451,Old Kent Road,Home Appliances,486.51,Debit/Credit Card,Prime,0,0
+TXN-11452,Mile End,Mobile & Audio,231.97,Debit/Credit Card,Thin-File,0,0
+TXN-11453,Stratford,Vision/TV,466.62,BNPL (Creation Finance),Prime,0,0
+TXN-11454,Oxford Street,Computing,964.96,BNPL (Creation Finance),Prime,0,0
+TXN-11455,Stratford,Mobile & Audio,262.02,Debit/Credit Card,Near-Prime,0,0
+TXN-11456,Mile End,Home Appliances,373.01,Debit/Credit Card,Prime,0,0
+TXN-11457,Oxford Street,Home Appliances,378.59,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11458,Stratford,Computing,646.38,Debit/Credit Card,Prime,1,0
+TXN-11459,Mile End,Home Appliances,582.12,Debit/Credit Card,Near-Prime,1,0
+TXN-11460,Stratford,Vision/TV,851.03,Debit/Credit Card,Prime,1,0
+TXN-11461,Mile End,Home Appliances,328.37,BNPL (Creation Finance),Prime,1,0
+TXN-11462,Old Kent Road,Computing,389.28,Debit/Credit Card,Thin-File,0,0
+TXN-11463,Stratford,Home Appliances,445.45,Debit/Credit Card,Thin-File,1,0
+TXN-11464,Old Kent Road,Mobile & Audio,235.16,Debit/Credit Card,Thin-File,0,0
+TXN-11465,Old Kent Road,Computing,1084.6,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11466,Oxford Street,Mobile & Audio,204.97,Debit/Credit Card,Near-Prime,1,0
+TXN-11467,Oxford Street,Vision/TV,790.82,Debit/Credit Card,Near-Prime,0,0
+TXN-11468,Stratford,Mobile & Audio,275.23,Debit/Credit Card,Prime,1,0
+TXN-11469,Mile End,Home Appliances,438.97,Store Finance 0%,Prime,0,0
+TXN-11470,Oxford Street,Vision/TV,715.73,Store Finance 0%,Prime,0,0
+TXN-11471,Oxford Street,Home Appliances,553.74,Debit/Credit Card,Thin-File,1,0
+TXN-11472,Old Kent Road,Mobile & Audio,347.26,BNPL (Creation Finance),Prime,0,0
+TXN-11473,Old Kent Road,Vision/TV,800.44,BNPL (Creation Finance),Thin-File,0,0
+TXN-11474,Mile End,Computing,906.22,BNPL (Creation Finance),Prime,1,0
+TXN-11475,Oxford Street,Home Appliances,477.29,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11476,Oxford Street,Mobile & Audio,99.0,Debit/Credit Card,Prime,0,0
+TXN-11477,Mile End,Home Appliances,521.48,Store Finance 0%,Prime,1,0
+TXN-11478,Oxford Street,Home Appliances,338.61,Store Finance 0%,Thin-File,0,0
+TXN-11479,Stratford,Vision/TV,882.85,Debit/Credit Card,Prime,1,0
+TXN-11480,Stratford,Mobile & Audio,395.67,Debit/Credit Card,Prime,0,0
+TXN-11481,Mile End,Computing,1129.5,BNPL (Creation Finance),Prime,1,0
+TXN-11482,Old Kent Road,Vision/TV,813.22,BNPL (Creation Finance),Prime,0,0
+TXN-11483,Mile End,Computing,528.98,BNPL (Creation Finance),Prime,0,0
+TXN-11484,Stratford,Computing,755.47,Debit/Credit Card,Near-Prime,1,0
+TXN-11485,Oxford Street,Vision/TV,981.48,BNPL (Creation Finance),Prime,1,0
+TXN-11486,Oxford Street,Vision/TV,273.31,Store Finance 0%,Near-Prime,1,0
+TXN-11487,Old Kent Road,Home Appliances,496.53,Debit/Credit Card,Prime,0,0
+TXN-11488,Old Kent Road,Vision/TV,724.15,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11489,Stratford,Vision/TV,696.35,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11490,Old Kent Road,Computing,751.92,Debit/Credit Card,Prime,0,0
+TXN-11491,Mile End,Vision/TV,892.4,Store Finance 0%,Prime,0,0
+TXN-11492,Stratford,Computing,135.52,Debit/Credit Card,Prime,1,0
+TXN-11493,Oxford Street,Computing,1231.65,Debit/Credit Card,Near-Prime,0,0
+TXN-11494,Oxford Street,Home Appliances,591.02,Debit/Credit Card,Near-Prime,0,0
+TXN-11495,Oxford Street,Home Appliances,453.27,BNPL (Creation Finance),Thin-File,0,0
+TXN-11496,Old Kent Road,Home Appliances,328.98,Store Finance 0%,Prime,0,0
+TXN-11497,Stratford,Vision/TV,1203.45,Debit/Credit Card,Prime,0,0
+TXN-11498,Old Kent Road,Vision/TV,486.86,Debit/Credit Card,Prime,0,0
+TXN-11499,Mile End,Mobile & Audio,180.78,Debit/Credit Card,Prime,0,0
+TXN-11500,Stratford,Vision/TV,698.72,Debit/Credit Card,Prime,1,0
+TXN-11501,Old Kent Road,Vision/TV,346.12,Debit/Credit Card,Prime,0,0
+TXN-11502,Oxford Street,Computing,818.56,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11503,Oxford Street,Computing,485.92,Debit/Credit Card,Prime,1,0
+TXN-11504,Mile End,Vision/TV,902.78,Store Finance 0%,Near-Prime,0,0
+TXN-11505,Mile End,Vision/TV,995.96,Debit/Credit Card,Prime,0,0
+TXN-11506,Mile End,Vision/TV,774.49,BNPL (Creation Finance),Thin-File,0,0
+TXN-11507,Oxford Street,Vision/TV,541.94,Store Finance 0%,Thin-File,1,1
+TXN-11508,Old Kent Road,Home Appliances,439.41,BNPL (Creation Finance),Thin-File,1,0
+TXN-11509,Oxford Street,Home Appliances,665.26,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11510,Oxford Street,Mobile & Audio,521.38,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11511,Oxford Street,Home Appliances,366.77,Debit/Credit Card,Near-Prime,0,0
+TXN-11512,Old Kent Road,Mobile & Audio,213.48,Debit/Credit Card,Prime,0,0
+TXN-11513,Oxford Street,Computing,497.39,Debit/Credit Card,Near-Prime,1,0
+TXN-11514,Mile End,Computing,995.12,Debit/Credit Card,Near-Prime,0,0
+TXN-11515,Mile End,Computing,316.76,BNPL (Creation Finance),Thin-File,0,0
+TXN-11516,Mile End,Home Appliances,760.01,Debit/Credit Card,Prime,1,0
+TXN-11517,Mile End,Mobile & Audio,362.02,BNPL (Creation Finance),Prime,1,0
+TXN-11518,Oxford Street,Computing,713.52,Debit/Credit Card,Near-Prime,1,0
+TXN-11519,Oxford Street,Mobile & Audio,352.96,Debit/Credit Card,Thin-File,0,0
+TXN-11520,Oxford Street,Computing,700.51,Debit/Credit Card,Prime,0,0
+TXN-11521,Mile End,Mobile & Audio,379.09,Debit/Credit Card,Prime,0,0
+TXN-11522,Old Kent Road,Vision/TV,1087.6,Debit/Credit Card,Prime,0,0
+TXN-11523,Stratford,Computing,666.65,BNPL (Creation Finance),Prime,0,0
+TXN-11524,Stratford,Vision/TV,490.72,Store Finance 0%,Prime,1,0
+TXN-11525,Stratford,Computing,926.28,BNPL (Creation Finance),Prime,0,0
+TXN-11526,Old Kent Road,Computing,576.6,BNPL (Creation Finance),Thin-File,0,0
+TXN-11527,Oxford Street,Computing,428.53,Debit/Credit Card,Prime,0,0
+TXN-11528,Stratford,Mobile & Audio,309.29,Debit/Credit Card,Prime,0,0
+TXN-11529,Stratford,Vision/TV,766.6,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11530,Oxford Street,Computing,889.16,Store Finance 0%,Thin-File,0,0
+TXN-11531,Stratford,Home Appliances,372.26,Store Finance 0%,Thin-File,1,0
+TXN-11532,Oxford Street,Home Appliances,311.75,Debit/Credit Card,Prime,0,0
+TXN-11533,Stratford,Computing,1205.73,Debit/Credit Card,Thin-File,0,0
+TXN-11534,Oxford Street,Vision/TV,978.16,Debit/Credit Card,Prime,0,0
+TXN-11535,Mile End,Computing,769.42,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11536,Old Kent Road,Computing,739.71,Debit/Credit Card,Near-Prime,0,0
+TXN-11537,Stratford,Home Appliances,598.98,Store Finance 0%,Prime,1,0
+TXN-11538,Oxford Street,Computing,1039.74,Store Finance 0%,Prime,0,0
+TXN-11539,Mile End,Vision/TV,532.27,Store Finance 0%,Prime,1,0
+TXN-11540,Oxford Street,Home Appliances,715.32,BNPL (Creation Finance),Thin-File,1,0
+TXN-11541,Stratford,Computing,791.26,BNPL (Creation Finance),Prime,0,0
+TXN-11542,Stratford,Vision/TV,636.46,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11543,Stratford,Computing,478.06,Debit/Credit Card,Prime,0,0
+TXN-11544,Stratford,Mobile & Audio,268.67,BNPL (Creation Finance),Prime,0,0
+TXN-11545,Stratford,Vision/TV,293.59,Debit/Credit Card,Thin-File,1,0
+TXN-11546,Mile End,Mobile & Audio,313.85,Debit/Credit Card,Near-Prime,1,0
+TXN-11547,Oxford Street,Vision/TV,480.73,Debit/Credit Card,Thin-File,0,0
+TXN-11548,Oxford Street,Computing,1048.58,Debit/Credit Card,Prime,0,0
+TXN-11549,Stratford,Home Appliances,531.85,Debit/Credit Card,Prime,0,0
+TXN-11550,Oxford Street,Mobile & Audio,305.3,BNPL (Creation Finance),Prime,0,0
+TXN-11551,Mile End,Home Appliances,517.15,BNPL (Creation Finance),Prime,0,0
+TXN-11552,Stratford,Mobile & Audio,423.58,Debit/Credit Card,Prime,0,0
+TXN-11553,Old Kent Road,Mobile & Audio,328.42,Debit/Credit Card,Near-Prime,1,0
+TXN-11554,Mile End,Computing,604.98,Debit/Credit Card,Prime,0,0
+TXN-11555,Stratford,Computing,873.37,BNPL (Creation Finance),Prime,0,0
+TXN-11556,Oxford Street,Home Appliances,361.2,BNPL (Creation Finance),Prime,0,0
+TXN-11557,Mile End,Vision/TV,930.98,Debit/Credit Card,Near-Prime,0,0
+TXN-11558,Stratford,Mobile & Audio,381.01,Store Finance 0%,Near-Prime,0,0
+TXN-11559,Oxford Street,Mobile & Audio,141.37,Store Finance 0%,Prime,0,0
+TXN-11560,Oxford Street,Vision/TV,1313.05,Debit/Credit Card,Prime,1,0
+TXN-11561,Stratford,Computing,1138.42,Debit/Credit Card,Prime,0,0
+TXN-11562,Mile End,Home Appliances,205.73,Debit/Credit Card,Thin-File,1,0
+TXN-11563,Stratford,Computing,521.75,Debit/Credit Card,Thin-File,1,0
+TXN-11564,Stratford,Mobile & Audio,343.84,Debit/Credit Card,Near-Prime,1,0
+TXN-11565,Stratford,Vision/TV,313.37,Store Finance 0%,Prime,1,0
+TXN-11566,Stratford,Home Appliances,591.45,Debit/Credit Card,Prime,0,0
+TXN-11567,Stratford,Computing,548.71,Store Finance 0%,Near-Prime,0,0
+TXN-11568,Oxford Street,Home Appliances,326.53,BNPL (Creation Finance),Thin-File,1,0
+TXN-11569,Stratford,Vision/TV,583.79,Debit/Credit Card,Thin-File,0,0
+TXN-11570,Mile End,Vision/TV,815.62,Debit/Credit Card,Thin-File,1,0
+TXN-11571,Old Kent Road,Computing,507.41,BNPL (Creation Finance),Prime,0,0
+TXN-11572,Stratford,Home Appliances,627.29,Debit/Credit Card,Thin-File,1,0
+TXN-11573,Mile End,Mobile & Audio,211.66,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11574,Old Kent Road,Computing,929.37,Debit/Credit Card,Near-Prime,1,0
+TXN-11575,Mile End,Computing,601.27,Debit/Credit Card,Prime,0,0
+TXN-11576,Oxford Street,Computing,769.21,BNPL (Creation Finance),Prime,0,0
+TXN-11577,Oxford Street,Home Appliances,540.46,Debit/Credit Card,Prime,1,0
+TXN-11578,Old Kent Road,Home Appliances,405.09,Debit/Credit Card,Prime,0,0
+TXN-11579,Old Kent Road,Vision/TV,994.62,Debit/Credit Card,Prime,1,0
+TXN-11580,Old Kent Road,Computing,973.47,Debit/Credit Card,Thin-File,0,0
+TXN-11581,Oxford Street,Vision/TV,600.98,Store Finance 0%,Prime,0,0
+TXN-11582,Oxford Street,Vision/TV,717.39,Debit/Credit Card,Prime,1,0
+TXN-11583,Mile End,Vision/TV,585.89,Debit/Credit Card,Prime,0,0
+TXN-11584,Oxford Street,Mobile & Audio,480.09,BNPL (Creation Finance),Prime,0,0
+TXN-11585,Old Kent Road,Computing,1102.64,Store Finance 0%,Thin-File,1,0
+TXN-11586,Stratford,Home Appliances,389.09,BNPL (Creation Finance),Prime,0,0
+TXN-11587,Stratford,Vision/TV,474.74,Debit/Credit Card,Prime,0,0
+TXN-11588,Old Kent Road,Vision/TV,1034.3,Debit/Credit Card,Thin-File,0,0
+TXN-11589,Oxford Street,Home Appliances,346.07,BNPL (Creation Finance),Thin-File,0,0
+TXN-11590,Old Kent Road,Home Appliances,523.78,Debit/Credit Card,Prime,0,0
+TXN-11591,Oxford Street,Mobile & Audio,320.06,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11592,Stratford,Computing,375.18,Debit/Credit Card,Near-Prime,0,0
+TXN-11593,Mile End,Computing,772.9,Debit/Credit Card,Near-Prime,0,0
+TXN-11594,Oxford Street,Home Appliances,400.66,Store Finance 0%,Prime,1,0
+TXN-11595,Mile End,Vision/TV,946.41,Store Finance 0%,Thin-File,0,1
+TXN-11596,Stratford,Computing,755.11,Debit/Credit Card,Prime,0,0
+TXN-11597,Mile End,Computing,494.17,Debit/Credit Card,Prime,0,0
+TXN-11598,Mile End,Computing,831.21,Debit/Credit Card,Prime,1,0
+TXN-11599,Old Kent Road,Mobile & Audio,251.51,Debit/Credit Card,Prime,0,0
+TXN-11600,Mile End,Computing,298.22,Debit/Credit Card,Thin-File,0,0
+TXN-11601,Stratford,Computing,1042.81,Store Finance 0%,Near-Prime,0,0
+TXN-11602,Oxford Street,Computing,990.84,Debit/Credit Card,Prime,1,0
+TXN-11603,Mile End,Vision/TV,621.77,BNPL (Creation Finance),Prime,1,0
+TXN-11604,Oxford Street,Computing,830.4,Debit/Credit Card,Prime,0,0
+TXN-11605,Old Kent Road,Vision/TV,964.31,Debit/Credit Card,Thin-File,0,0
+TXN-11606,Stratford,Computing,829.35,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11607,Stratford,Mobile & Audio,364.95,Debit/Credit Card,Near-Prime,0,0
+TXN-11608,Oxford Street,Computing,714.55,Debit/Credit Card,Near-Prime,0,0
+TXN-11609,Stratford,Vision/TV,312.86,Debit/Credit Card,Near-Prime,0,0
+TXN-11610,Old Kent Road,Mobile & Audio,197.34,Debit/Credit Card,Near-Prime,0,0
+TXN-11611,Oxford Street,Home Appliances,620.05,Debit/Credit Card,Prime,0,0
+TXN-11612,Stratford,Vision/TV,1116.83,Store Finance 0%,Thin-File,0,0
+TXN-11613,Old Kent Road,Computing,843.13,Store Finance 0%,Near-Prime,0,0
+TXN-11614,Old Kent Road,Computing,596.97,Debit/Credit Card,Near-Prime,0,0
+TXN-11615,Mile End,Home Appliances,311.83,BNPL (Creation Finance),Thin-File,1,0
+TXN-11616,Stratford,Mobile & Audio,190.53,Store Finance 0%,Near-Prime,1,0
+TXN-11617,Oxford Street,Home Appliances,510.34,Debit/Credit Card,Near-Prime,0,0
+TXN-11618,Mile End,Vision/TV,1077.16,BNPL (Creation Finance),Thin-File,0,0
+TXN-11619,Oxford Street,Home Appliances,363.46,BNPL (Creation Finance),Prime,0,0
+TXN-11620,Mile End,Vision/TV,995.32,BNPL (Creation Finance),Prime,1,0
+TXN-11621,Old Kent Road,Computing,510.96,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11622,Mile End,Vision/TV,666.22,BNPL (Creation Finance),Prime,0,0
+TXN-11623,Mile End,Mobile & Audio,316.36,Store Finance 0%,Near-Prime,0,0
+TXN-11624,Mile End,Computing,626.95,Debit/Credit Card,Near-Prime,0,0
+TXN-11625,Stratford,Home Appliances,150.2,Debit/Credit Card,Near-Prime,0,0
+TXN-11626,Mile End,Computing,1052.71,Debit/Credit Card,Thin-File,0,0
+TXN-11627,Old Kent Road,Vision/TV,679.92,Debit/Credit Card,Prime,0,0
+TXN-11628,Oxford Street,Computing,1015.04,Store Finance 0%,Near-Prime,1,0
+TXN-11629,Stratford,Vision/TV,713.38,Store Finance 0%,Near-Prime,1,0
+TXN-11630,Old Kent Road,Home Appliances,721.02,Debit/Credit Card,Prime,1,0
+TXN-11631,Stratford,Computing,454.52,Store Finance 0%,Prime,1,0
+TXN-11632,Oxford Street,Home Appliances,436.56,Debit/Credit Card,Thin-File,1,0
+TXN-11633,Oxford Street,Home Appliances,422.27,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11634,Oxford Street,Mobile & Audio,176.22,Debit/Credit Card,Near-Prime,1,0
+TXN-11635,Stratford,Computing,1001.57,Debit/Credit Card,Prime,1,0
+TXN-11636,Stratford,Vision/TV,748.26,Store Finance 0%,Prime,1,0
+TXN-11637,Oxford Street,Computing,729.96,Debit/Credit Card,Prime,1,0
+TXN-11638,Oxford Street,Mobile & Audio,360.8,Debit/Credit Card,Prime,0,0
+TXN-11639,Old Kent Road,Mobile & Audio,210.95,BNPL (Creation Finance),Thin-File,0,0
+TXN-11640,Oxford Street,Vision/TV,406.64,BNPL (Creation Finance),Prime,1,0
+TXN-11641,Mile End,Mobile & Audio,346.04,BNPL (Creation Finance),Thin-File,0,0
+TXN-11642,Stratford,Vision/TV,466.16,Debit/Credit Card,Thin-File,0,0
+TXN-11643,Old Kent Road,Home Appliances,609.29,Debit/Credit Card,Thin-File,0,0
+TXN-11644,Stratford,Computing,608.43,BNPL (Creation Finance),Prime,1,0
+TXN-11645,Oxford Street,Home Appliances,695.32,Debit/Credit Card,Thin-File,0,0
+TXN-11646,Mile End,Computing,483.09,BNPL (Creation Finance),Prime,1,0
+TXN-11647,Oxford Street,Mobile & Audio,172.65,BNPL (Creation Finance),Prime,1,0
+TXN-11648,Stratford,Home Appliances,385.74,Debit/Credit Card,Prime,1,0
+TXN-11649,Old Kent Road,Home Appliances,531.44,BNPL (Creation Finance),Thin-File,1,0
+TXN-11650,Stratford,Computing,740.6,Debit/Credit Card,Prime,0,0
+TXN-11651,Old Kent Road,Computing,867.08,BNPL (Creation Finance),Prime,0,0
+TXN-11652,Mile End,Computing,932.43,BNPL (Creation Finance),Prime,0,0
+TXN-11653,Oxford Street,Vision/TV,432.24,Debit/Credit Card,Prime,1,0
+TXN-11654,Oxford Street,Computing,563.12,Debit/Credit Card,Prime,1,0
+TXN-11655,Mile End,Mobile & Audio,311.75,BNPL (Creation Finance),Thin-File,1,0
+TXN-11656,Stratford,Vision/TV,827.99,Debit/Credit Card,Near-Prime,0,0
+TXN-11657,Mile End,Computing,976.82,Debit/Credit Card,Thin-File,0,0
+TXN-11658,Oxford Street,Vision/TV,661.38,Debit/Credit Card,Near-Prime,0,0
+TXN-11659,Old Kent Road,Vision/TV,726.94,BNPL (Creation Finance),Thin-File,0,0
+TXN-11660,Oxford Street,Home Appliances,410.28,Debit/Credit Card,Prime,0,0
+TXN-11661,Stratford,Vision/TV,742.59,Debit/Credit Card,Near-Prime,0,0
+TXN-11662,Old Kent Road,Mobile & Audio,436.69,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11663,Stratford,Vision/TV,495.48,Store Finance 0%,Prime,0,0
+TXN-11664,Oxford Street,Mobile & Audio,207.99,Store Finance 0%,Near-Prime,0,0
+TXN-11665,Oxford Street,Mobile & Audio,200.54,Store Finance 0%,Near-Prime,0,0
+TXN-11666,Old Kent Road,Computing,440.58,Debit/Credit Card,Near-Prime,0,0
+TXN-11667,Stratford,Mobile & Audio,427.38,Debit/Credit Card,Near-Prime,1,0
+TXN-11668,Old Kent Road,Computing,911.22,Debit/Credit Card,Prime,0,0
+TXN-11669,Old Kent Road,Mobile & Audio,363.42,Debit/Credit Card,Near-Prime,0,0
+TXN-11670,Stratford,Vision/TV,1157.15,Debit/Credit Card,Prime,0,0
+TXN-11671,Old Kent Road,Mobile & Audio,447.89,Debit/Credit Card,Near-Prime,0,0
+TXN-11672,Mile End,Mobile & Audio,339.84,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11673,Old Kent Road,Mobile & Audio,172.25,Debit/Credit Card,Thin-File,0,0
+TXN-11674,Oxford Street,Home Appliances,628.46,Store Finance 0%,Prime,1,0
+TXN-11675,Stratford,Computing,861.41,BNPL (Creation Finance),Prime,1,0
+TXN-11676,Oxford Street,Computing,752.78,Debit/Credit Card,Prime,0,0
+TXN-11677,Mile End,Vision/TV,928.95,Store Finance 0%,Prime,1,0
+TXN-11678,Mile End,Computing,670.67,Debit/Credit Card,Near-Prime,0,0
+TXN-11679,Old Kent Road,Home Appliances,342.14,Store Finance 0%,Near-Prime,0,0
+TXN-11680,Oxford Street,Computing,562.21,Debit/Credit Card,Near-Prime,1,0
+TXN-11681,Old Kent Road,Mobile & Audio,468.07,BNPL (Creation Finance),Thin-File,0,0
+TXN-11682,Old Kent Road,Home Appliances,485.31,Debit/Credit Card,Prime,0,0
+TXN-11683,Oxford Street,Mobile & Audio,418.81,BNPL (Creation Finance),Prime,1,0
+TXN-11684,Mile End,Computing,836.91,Debit/Credit Card,Prime,0,0
+TXN-11685,Mile End,Mobile & Audio,357.67,BNPL (Creation Finance),Thin-File,0,0
+TXN-11686,Mile End,Mobile & Audio,179.49,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11687,Stratford,Vision/TV,754.4,Debit/Credit Card,Near-Prime,0,0
+TXN-11688,Stratford,Home Appliances,297.58,Debit/Credit Card,Prime,0,0
+TXN-11689,Old Kent Road,Home Appliances,528.61,Debit/Credit Card,Prime,0,0
+TXN-11690,Stratford,Computing,877.85,Debit/Credit Card,Thin-File,0,0
+TXN-11691,Stratford,Vision/TV,472.32,BNPL (Creation Finance),Prime,1,0
+TXN-11692,Oxford Street,Vision/TV,871.15,BNPL (Creation Finance),Near-Prime,0,1
+TXN-11693,Old Kent Road,Computing,860.11,Debit/Credit Card,Prime,1,0
+TXN-11694,Old Kent Road,Vision/TV,650.37,Debit/Credit Card,Prime,0,0
+TXN-11695,Oxford Street,Computing,320.97,Store Finance 0%,Near-Prime,0,0
+TXN-11696,Mile End,Computing,815.31,BNPL (Creation Finance),Prime,0,0
+TXN-11697,Oxford Street,Computing,1266.76,Store Finance 0%,Near-Prime,1,0
+TXN-11698,Mile End,Mobile & Audio,465.75,Debit/Credit Card,Near-Prime,0,0
+TXN-11699,Old Kent Road,Vision/TV,907.88,Debit/Credit Card,Prime,1,0
+TXN-11700,Old Kent Road,Mobile & Audio,106.32,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11701,Stratford,Vision/TV,306.87,Debit/Credit Card,Near-Prime,0,0
+TXN-11702,Stratford,Computing,1042.4,BNPL (Creation Finance),Prime,0,0
+TXN-11703,Oxford Street,Vision/TV,537.06,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11704,Stratford,Vision/TV,973.99,Debit/Credit Card,Near-Prime,0,0
+TXN-11705,Old Kent Road,Computing,909.89,Debit/Credit Card,Prime,0,0
+TXN-11706,Old Kent Road,Home Appliances,503.9,Debit/Credit Card,Thin-File,0,0
+TXN-11707,Mile End,Computing,854.51,Debit/Credit Card,Prime,0,0
+TXN-11708,Stratford,Home Appliances,606.93,Debit/Credit Card,Thin-File,1,0
+TXN-11709,Mile End,Home Appliances,669.75,Debit/Credit Card,Thin-File,0,0
+TXN-11710,Old Kent Road,Computing,528.54,Store Finance 0%,Prime,0,0
+TXN-11711,Stratford,Computing,960.43,Debit/Credit Card,Prime,0,0
+TXN-11712,Mile End,Home Appliances,402.08,BNPL (Creation Finance),Prime,0,0
+TXN-11713,Old Kent Road,Vision/TV,624.17,BNPL (Creation Finance),Prime,1,0
+TXN-11714,Mile End,Computing,796.1,Debit/Credit Card,Thin-File,0,0
+TXN-11715,Stratford,Mobile & Audio,422.68,Debit/Credit Card,Near-Prime,1,0
+TXN-11716,Mile End,Computing,1042.18,BNPL (Creation Finance),Prime,0,0
+TXN-11717,Mile End,Home Appliances,225.34,Debit/Credit Card,Near-Prime,0,0
+TXN-11718,Old Kent Road,Mobile & Audio,99.0,Debit/Credit Card,Thin-File,0,0
+TXN-11719,Stratford,Computing,693.42,Debit/Credit Card,Near-Prime,0,0
+TXN-11720,Oxford Street,Computing,819.31,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11721,Oxford Street,Computing,1050.43,Debit/Credit Card,Near-Prime,1,0
+TXN-11722,Mile End,Computing,912.68,Store Finance 0%,Prime,1,0
+TXN-11723,Old Kent Road,Computing,592.88,Store Finance 0%,Prime,1,0
+TXN-11724,Stratford,Home Appliances,293.04,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11725,Old Kent Road,Computing,838.25,BNPL (Creation Finance),Prime,1,0
+TXN-11726,Stratford,Vision/TV,684.24,Debit/Credit Card,Near-Prime,0,0
+TXN-11727,Old Kent Road,Mobile & Audio,130.12,Debit/Credit Card,Near-Prime,0,0
+TXN-11728,Oxford Street,Mobile & Audio,302.35,Debit/Credit Card,Near-Prime,0,0
+TXN-11729,Oxford Street,Home Appliances,478.24,Store Finance 0%,Prime,0,0
+TXN-11730,Oxford Street,Computing,1048.0,Debit/Credit Card,Prime,1,0
+TXN-11731,Old Kent Road,Home Appliances,433.26,BNPL (Creation Finance),Prime,1,0
+TXN-11732,Old Kent Road,Vision/TV,99.0,Store Finance 0%,Prime,1,0
+TXN-11733,Mile End,Vision/TV,652.64,BNPL (Creation Finance),Prime,0,0
+TXN-11734,Oxford Street,Computing,654.22,Store Finance 0%,Near-Prime,0,0
+TXN-11735,Mile End,Mobile & Audio,515.5,Debit/Credit Card,Prime,1,0
+TXN-11736,Old Kent Road,Vision/TV,615.29,Store Finance 0%,Prime,0,0
+TXN-11737,Stratford,Computing,731.0,BNPL (Creation Finance),Prime,1,0
+TXN-11738,Oxford Street,Vision/TV,551.93,BNPL (Creation Finance),Prime,0,0
+TXN-11739,Oxford Street,Vision/TV,415.71,Debit/Credit Card,Prime,0,0
+TXN-11740,Oxford Street,Mobile & Audio,246.88,Debit/Credit Card,Prime,0,0
+TXN-11741,Oxford Street,Home Appliances,539.35,BNPL (Creation Finance),Thin-File,0,0
+TXN-11742,Oxford Street,Home Appliances,694.2,Store Finance 0%,Prime,0,0
+TXN-11743,Old Kent Road,Computing,847.67,Debit/Credit Card,Near-Prime,0,0
+TXN-11744,Oxford Street,Vision/TV,590.13,Debit/Credit Card,Thin-File,1,0
+TXN-11745,Oxford Street,Vision/TV,722.3,BNPL (Creation Finance),Prime,0,0
+TXN-11746,Mile End,Computing,873.29,Debit/Credit Card,Thin-File,0,0
+TXN-11747,Stratford,Computing,788.68,Debit/Credit Card,Prime,1,0
+TXN-11748,Oxford Street,Home Appliances,434.34,Debit/Credit Card,Prime,0,0
+TXN-11749,Mile End,Computing,490.52,Store Finance 0%,Prime,1,0
+TXN-11750,Old Kent Road,Vision/TV,570.86,BNPL (Creation Finance),Prime,1,0
+TXN-11751,Mile End,Computing,310.83,BNPL (Creation Finance),Prime,0,0
+TXN-11752,Oxford Street,Computing,1002.78,BNPL (Creation Finance),Prime,0,0
+TXN-11753,Mile End,Computing,745.21,Debit/Credit Card,Near-Prime,1,0
+TXN-11754,Mile End,Mobile & Audio,441.49,Debit/Credit Card,Thin-File,0,0
+TXN-11755,Old Kent Road,Mobile & Audio,306.01,BNPL (Creation Finance),Prime,0,0
+TXN-11756,Mile End,Mobile & Audio,390.61,BNPL (Creation Finance),Prime,1,0
+TXN-11757,Old Kent Road,Vision/TV,1032.53,BNPL (Creation Finance),Prime,0,0
+TXN-11758,Old Kent Road,Computing,999.03,BNPL (Creation Finance),Prime,0,0
+TXN-11759,Mile End,Vision/TV,681.93,Debit/Credit Card,Near-Prime,1,0
+TXN-11760,Oxford Street,Vision/TV,668.23,BNPL (Creation Finance),Prime,0,0
+TXN-11761,Stratford,Mobile & Audio,137.23,BNPL (Creation Finance),Prime,1,0
+TXN-11762,Mile End,Computing,643.15,Store Finance 0%,Near-Prime,0,1
+TXN-11763,Mile End,Vision/TV,608.05,Debit/Credit Card,Thin-File,0,0
+TXN-11764,Mile End,Computing,889.31,Debit/Credit Card,Prime,1,0
+TXN-11765,Stratford,Computing,1015.35,BNPL (Creation Finance),Near-Prime,0,1
+TXN-11766,Stratford,Home Appliances,507.84,Debit/Credit Card,Prime,0,0
+TXN-11767,Old Kent Road,Vision/TV,532.09,Debit/Credit Card,Prime,0,0
+TXN-11768,Stratford,Vision/TV,762.8,BNPL (Creation Finance),Prime,0,0
+TXN-11769,Stratford,Vision/TV,599.11,BNPL (Creation Finance),Prime,1,0
+TXN-11770,Mile End,Vision/TV,643.99,Store Finance 0%,Thin-File,0,0
+TXN-11771,Old Kent Road,Home Appliances,186.74,Store Finance 0%,Prime,0,0
+TXN-11772,Oxford Street,Mobile & Audio,309.63,BNPL (Creation Finance),Prime,0,0
+TXN-11773,Old Kent Road,Mobile & Audio,339.96,Debit/Credit Card,Prime,0,0
+TXN-11774,Stratford,Home Appliances,479.0,Store Finance 0%,Prime,0,0
+TXN-11775,Stratford,Computing,744.94,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11776,Mile End,Home Appliances,656.94,Debit/Credit Card,Prime,0,0
+TXN-11777,Oxford Street,Vision/TV,780.11,Store Finance 0%,Prime,0,0
+TXN-11778,Oxford Street,Computing,622.77,Store Finance 0%,Near-Prime,0,0
+TXN-11779,Oxford Street,Mobile & Audio,445.16,Debit/Credit Card,Prime,1,0
+TXN-11780,Stratford,Computing,850.77,BNPL (Creation Finance),Prime,0,0
+TXN-11781,Stratford,Mobile & Audio,345.01,BNPL (Creation Finance),Prime,0,0
+TXN-11782,Old Kent Road,Vision/TV,538.77,Store Finance 0%,Prime,0,1
+TXN-11783,Stratford,Home Appliances,352.87,Store Finance 0%,Prime,0,0
+TXN-11784,Oxford Street,Home Appliances,436.1,Debit/Credit Card,Prime,1,0
+TXN-11785,Oxford Street,Mobile & Audio,309.4,Debit/Credit Card,Near-Prime,0,0
+TXN-11786,Oxford Street,Home Appliances,176.36,Debit/Credit Card,Near-Prime,1,0
+TXN-11787,Mile End,Home Appliances,406.54,Debit/Credit Card,Near-Prime,0,0
+TXN-11788,Old Kent Road,Computing,651.1,Debit/Credit Card,Thin-File,0,0
+TXN-11789,Old Kent Road,Vision/TV,600.54,Debit/Credit Card,Prime,0,0
+TXN-11790,Stratford,Computing,1055.63,Debit/Credit Card,Thin-File,0,0
+TXN-11791,Mile End,Home Appliances,397.43,BNPL (Creation Finance),Prime,0,0
+TXN-11792,Old Kent Road,Vision/TV,593.42,Debit/Credit Card,Prime,0,0
+TXN-11793,Mile End,Home Appliances,627.7,Debit/Credit Card,Prime,0,0
+TXN-11794,Mile End,Computing,802.76,BNPL (Creation Finance),Prime,1,0
+TXN-11795,Stratford,Computing,1229.26,Debit/Credit Card,Thin-File,0,0
+TXN-11796,Mile End,Home Appliances,472.87,Debit/Credit Card,Prime,0,0
+TXN-11797,Old Kent Road,Computing,775.1,Store Finance 0%,Prime,0,0
+TXN-11798,Stratford,Computing,850.86,BNPL (Creation Finance),Prime,0,0
+TXN-11799,Old Kent Road,Computing,777.56,Debit/Credit Card,Prime,0,0
+TXN-11800,Mile End,Mobile & Audio,314.72,BNPL (Creation Finance),Prime,1,0
+TXN-11801,Mile End,Home Appliances,531.05,Store Finance 0%,Prime,1,0
+TXN-11802,Oxford Street,Vision/TV,539.9,BNPL (Creation Finance),Prime,0,0
+TXN-11803,Stratford,Computing,783.87,Debit/Credit Card,Thin-File,1,0
+TXN-11804,Stratford,Computing,565.42,Debit/Credit Card,Prime,1,0
+TXN-11805,Oxford Street,Home Appliances,476.24,Debit/Credit Card,Prime,0,0
+TXN-11806,Old Kent Road,Home Appliances,457.34,Store Finance 0%,Near-Prime,0,0
+TXN-11807,Old Kent Road,Computing,658.36,Store Finance 0%,Thin-File,0,0
+TXN-11808,Mile End,Computing,1000.4,BNPL (Creation Finance),Prime,1,0
+TXN-11809,Stratford,Computing,670.53,BNPL (Creation Finance),Prime,0,0
+TXN-11810,Mile End,Home Appliances,339.67,BNPL (Creation Finance),Thin-File,0,0
+TXN-11811,Oxford Street,Home Appliances,541.97,BNPL (Creation Finance),Prime,1,0
+TXN-11812,Mile End,Computing,390.36,Store Finance 0%,Prime,0,0
+TXN-11813,Old Kent Road,Computing,883.74,Store Finance 0%,Prime,0,0
+TXN-11814,Old Kent Road,Computing,377.15,BNPL (Creation Finance),Thin-File,0,0
+TXN-11815,Oxford Street,Mobile & Audio,321.25,Debit/Credit Card,Thin-File,0,0
+TXN-11816,Old Kent Road,Computing,323.37,Debit/Credit Card,Near-Prime,0,0
+TXN-11817,Oxford Street,Home Appliances,425.99,BNPL (Creation Finance),Prime,1,0
+TXN-11818,Stratford,Home Appliances,347.15,Debit/Credit Card,Prime,1,0
+TXN-11819,Oxford Street,Vision/TV,736.46,BNPL (Creation Finance),Prime,0,0
+TXN-11820,Oxford Street,Computing,550.63,Debit/Credit Card,Thin-File,0,0
+TXN-11821,Oxford Street,Computing,522.11,Debit/Credit Card,Thin-File,0,0
+TXN-11822,Old Kent Road,Home Appliances,281.45,Debit/Credit Card,Prime,0,0
+TXN-11823,Stratford,Home Appliances,481.54,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11824,Mile End,Home Appliances,538.11,Debit/Credit Card,Prime,0,0
+TXN-11825,Stratford,Vision/TV,864.7,Debit/Credit Card,Prime,1,0
+TXN-11826,Old Kent Road,Computing,819.83,Store Finance 0%,Near-Prime,0,0
+TXN-11827,Stratford,Mobile & Audio,534.39,Debit/Credit Card,Prime,0,0
+TXN-11828,Stratford,Home Appliances,153.94,Store Finance 0%,Prime,0,0
+TXN-11829,Oxford Street,Computing,689.27,Store Finance 0%,Prime,0,0
+TXN-11830,Oxford Street,Mobile & Audio,449.49,Debit/Credit Card,Near-Prime,0,0
+TXN-11831,Old Kent Road,Home Appliances,411.38,Debit/Credit Card,Thin-File,0,0
+TXN-11832,Oxford Street,Vision/TV,392.27,Store Finance 0%,Thin-File,0,0
+TXN-11833,Old Kent Road,Home Appliances,195.81,Debit/Credit Card,Near-Prime,0,0
+TXN-11834,Mile End,Mobile & Audio,231.59,Store Finance 0%,Prime,0,0
+TXN-11835,Stratford,Home Appliances,575.67,Debit/Credit Card,Prime,0,0
+TXN-11836,Mile End,Computing,561.46,Debit/Credit Card,Thin-File,0,0
+TXN-11837,Mile End,Computing,556.51,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11838,Stratford,Mobile & Audio,344.12,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11839,Oxford Street,Computing,427.94,Store Finance 0%,Near-Prime,0,0
+TXN-11840,Mile End,Vision/TV,929.7,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11841,Stratford,Vision/TV,971.92,BNPL (Creation Finance),Prime,1,0
+TXN-11842,Mile End,Vision/TV,203.16,Debit/Credit Card,Prime,0,0
+TXN-11843,Mile End,Home Appliances,168.03,Debit/Credit Card,Near-Prime,1,0
+TXN-11844,Stratford,Mobile & Audio,292.82,BNPL (Creation Finance),Thin-File,0,0
+TXN-11845,Oxford Street,Computing,346.93,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11846,Old Kent Road,Computing,924.09,Debit/Credit Card,Prime,0,0
+TXN-11847,Stratford,Computing,958.38,BNPL (Creation Finance),Prime,0,0
+TXN-11848,Old Kent Road,Mobile & Audio,306.16,Debit/Credit Card,Near-Prime,1,0
+TXN-11849,Stratford,Home Appliances,496.31,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11850,Stratford,Computing,591.57,Store Finance 0%,Near-Prime,0,0
+TXN-11851,Old Kent Road,Mobile & Audio,176.04,Debit/Credit Card,Prime,0,0
+TXN-11852,Old Kent Road,Mobile & Audio,303.11,Debit/Credit Card,Thin-File,0,0
+TXN-11853,Oxford Street,Mobile & Audio,224.69,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11854,Stratford,Mobile & Audio,419.75,Debit/Credit Card,Near-Prime,1,0
+TXN-11855,Stratford,Computing,752.78,Debit/Credit Card,Prime,0,0
+TXN-11856,Stratford,Home Appliances,517.84,BNPL (Creation Finance),Prime,0,0
+TXN-11857,Oxford Street,Vision/TV,663.48,Debit/Credit Card,Thin-File,0,0
+TXN-11858,Old Kent Road,Mobile & Audio,361.86,Debit/Credit Card,Prime,0,0
+TXN-11859,Stratford,Home Appliances,637.98,Debit/Credit Card,Prime,0,0
+TXN-11860,Old Kent Road,Home Appliances,487.12,BNPL (Creation Finance),Prime,0,0
+TXN-11861,Oxford Street,Home Appliances,359.14,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11862,Mile End,Computing,632.57,Store Finance 0%,Prime,1,0
+TXN-11863,Old Kent Road,Vision/TV,336.82,Debit/Credit Card,Prime,0,0
+TXN-11864,Oxford Street,Mobile & Audio,334.69,Debit/Credit Card,Thin-File,0,0
+TXN-11865,Mile End,Mobile & Audio,394.32,Debit/Credit Card,Near-Prime,0,0
+TXN-11866,Stratford,Computing,1040.02,BNPL (Creation Finance),Prime,0,0
+TXN-11867,Stratford,Computing,885.8,Debit/Credit Card,Prime,0,0
+TXN-11868,Old Kent Road,Computing,735.44,BNPL (Creation Finance),Thin-File,0,0
+TXN-11869,Mile End,Home Appliances,365.15,Debit/Credit Card,Prime,1,0
+TXN-11870,Oxford Street,Mobile & Audio,375.84,Debit/Credit Card,Near-Prime,1,0
+TXN-11871,Stratford,Computing,466.95,Store Finance 0%,Prime,1,0
+TXN-11872,Stratford,Vision/TV,661.36,Debit/Credit Card,Thin-File,0,0
+TXN-11873,Mile End,Mobile & Audio,212.81,BNPL (Creation Finance),Near-Prime,1,1
+TXN-11874,Oxford Street,Home Appliances,373.57,Debit/Credit Card,Near-Prime,0,0
+TXN-11875,Stratford,Vision/TV,578.8,BNPL (Creation Finance),Prime,1,0
+TXN-11876,Stratford,Vision/TV,724.76,BNPL (Creation Finance),Thin-File,0,0
+TXN-11877,Old Kent Road,Vision/TV,678.72,BNPL (Creation Finance),Prime,0,0
+TXN-11878,Oxford Street,Computing,644.85,Debit/Credit Card,Thin-File,0,0
+TXN-11879,Stratford,Vision/TV,661.58,BNPL (Creation Finance),Prime,1,0
+TXN-11880,Mile End,Home Appliances,440.17,Debit/Credit Card,Near-Prime,1,0
+TXN-11881,Stratford,Mobile & Audio,323.32,Store Finance 0%,Prime,0,0
+TXN-11882,Oxford Street,Home Appliances,510.93,Debit/Credit Card,Near-Prime,0,0
+TXN-11883,Old Kent Road,Home Appliances,346.19,BNPL (Creation Finance),Prime,0,0
+TXN-11884,Stratford,Computing,1019.99,BNPL (Creation Finance),Prime,0,0
+TXN-11885,Mile End,Vision/TV,1008.18,Debit/Credit Card,Prime,0,0
+TXN-11886,Stratford,Computing,747.01,Store Finance 0%,Prime,1,0
+TXN-11887,Mile End,Computing,464.71,BNPL (Creation Finance),Prime,0,0
+TXN-11888,Oxford Street,Home Appliances,711.67,Debit/Credit Card,Prime,0,0
+TXN-11889,Old Kent Road,Mobile & Audio,379.24,Debit/Credit Card,Thin-File,1,0
+TXN-11890,Oxford Street,Computing,1065.13,Debit/Credit Card,Prime,0,0
+TXN-11891,Stratford,Vision/TV,873.62,Store Finance 0%,Near-Prime,0,0
+TXN-11892,Stratford,Mobile & Audio,400.79,Debit/Credit Card,Prime,0,0
+TXN-11893,Old Kent Road,Computing,746.71,Store Finance 0%,Near-Prime,1,0
+TXN-11894,Mile End,Vision/TV,1226.46,Debit/Credit Card,Prime,1,0
+TXN-11895,Oxford Street,Home Appliances,468.56,Debit/Credit Card,Thin-File,0,0
+TXN-11896,Mile End,Home Appliances,225.55,Debit/Credit Card,Near-Prime,1,0
+TXN-11897,Stratford,Computing,737.01,BNPL (Creation Finance),Prime,1,0
+TXN-11898,Mile End,Vision/TV,914.59,Debit/Credit Card,Near-Prime,0,0
+TXN-11899,Oxford Street,Home Appliances,468.96,BNPL (Creation Finance),Prime,1,0
+TXN-11900,Mile End,Vision/TV,561.85,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11901,Stratford,Computing,732.57,Debit/Credit Card,Prime,0,0
+TXN-11902,Oxford Street,Home Appliances,515.99,Debit/Credit Card,Prime,0,0
+TXN-11903,Mile End,Computing,619.74,Store Finance 0%,Prime,1,0
+TXN-11904,Mile End,Home Appliances,488.92,Debit/Credit Card,Near-Prime,0,0
+TXN-11905,Oxford Street,Computing,1143.8,Debit/Credit Card,Prime,0,0
+TXN-11906,Stratford,Mobile & Audio,178.14,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11907,Oxford Street,Vision/TV,583.3,Store Finance 0%,Prime,1,0
+TXN-11908,Stratford,Computing,474.15,Debit/Credit Card,Prime,1,0
+TXN-11909,Mile End,Computing,814.71,Debit/Credit Card,Near-Prime,0,0
+TXN-11910,Oxford Street,Computing,538.58,Debit/Credit Card,Near-Prime,0,0
+TXN-11911,Stratford,Mobile & Audio,291.99,BNPL (Creation Finance),Thin-File,0,1
+TXN-11912,Oxford Street,Mobile & Audio,197.94,Debit/Credit Card,Near-Prime,0,0
+TXN-11913,Mile End,Vision/TV,964.62,Store Finance 0%,Near-Prime,0,0
+TXN-11914,Oxford Street,Vision/TV,779.42,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11915,Mile End,Home Appliances,278.58,Debit/Credit Card,Prime,0,0
+TXN-11916,Mile End,Mobile & Audio,384.34,Store Finance 0%,Prime,0,0
+TXN-11917,Mile End,Vision/TV,708.06,BNPL (Creation Finance),Prime,1,0
+TXN-11918,Stratford,Vision/TV,1204.45,Store Finance 0%,Prime,0,0
+TXN-11919,Stratford,Vision/TV,330.4,Store Finance 0%,Prime,0,0
+TXN-11920,Old Kent Road,Home Appliances,587.36,Debit/Credit Card,Thin-File,0,0
+TXN-11921,Stratford,Computing,584.13,BNPL (Creation Finance),Prime,0,0
+TXN-11922,Old Kent Road,Home Appliances,693.32,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11923,Oxford Street,Vision/TV,1006.99,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11924,Mile End,Home Appliances,497.43,Debit/Credit Card,Prime,1,0
+TXN-11925,Stratford,Computing,744.33,Debit/Credit Card,Prime,0,0
+TXN-11926,Mile End,Vision/TV,900.63,Debit/Credit Card,Prime,1,0
+TXN-11927,Old Kent Road,Vision/TV,878.74,Debit/Credit Card,Near-Prime,0,0
+TXN-11928,Stratford,Home Appliances,407.68,BNPL (Creation Finance),Thin-File,1,0
+TXN-11929,Stratford,Computing,908.17,Debit/Credit Card,Prime,0,0
+TXN-11930,Stratford,Vision/TV,292.46,Debit/Credit Card,Thin-File,1,0
+TXN-11931,Stratford,Vision/TV,523.84,Store Finance 0%,Prime,0,0
+TXN-11932,Mile End,Vision/TV,464.3,Debit/Credit Card,Near-Prime,0,0
+TXN-11933,Stratford,Home Appliances,736.39,Debit/Credit Card,Near-Prime,1,0
+TXN-11934,Old Kent Road,Home Appliances,524.25,Debit/Credit Card,Prime,0,0
+TXN-11935,Stratford,Mobile & Audio,231.63,Debit/Credit Card,Prime,0,0
+TXN-11936,Old Kent Road,Computing,874.45,Debit/Credit Card,Prime,0,0
+TXN-11937,Old Kent Road,Mobile & Audio,296.84,Store Finance 0%,Prime,0,0
+TXN-11938,Mile End,Vision/TV,772.53,Debit/Credit Card,Near-Prime,0,0
+TXN-11939,Stratford,Computing,751.39,Debit/Credit Card,Prime,0,0
+TXN-11940,Old Kent Road,Computing,1147.2,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11941,Stratford,Computing,572.64,BNPL (Creation Finance),Prime,1,0
+TXN-11942,Mile End,Home Appliances,390.66,Debit/Credit Card,Near-Prime,0,0
+TXN-11943,Mile End,Home Appliances,342.81,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11944,Stratford,Home Appliances,552.77,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11945,Old Kent Road,Vision/TV,766.61,Debit/Credit Card,Prime,1,0
+TXN-11946,Oxford Street,Vision/TV,580.57,BNPL (Creation Finance),Prime,0,0
+TXN-11947,Oxford Street,Computing,617.91,Debit/Credit Card,Near-Prime,0,0
+TXN-11948,Mile End,Computing,468.64,Debit/Credit Card,Prime,0,0
+TXN-11949,Old Kent Road,Vision/TV,665.42,Debit/Credit Card,Prime,1,0
+TXN-11950,Oxford Street,Computing,1002.08,BNPL (Creation Finance),Prime,1,0
+TXN-11951,Old Kent Road,Computing,594.11,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11952,Stratford,Vision/TV,781.14,Debit/Credit Card,Near-Prime,0,0
+TXN-11953,Mile End,Home Appliances,510.7,Debit/Credit Card,Near-Prime,0,0
+TXN-11954,Stratford,Mobile & Audio,316.2,Debit/Credit Card,Prime,0,0
+TXN-11955,Stratford,Mobile & Audio,263.76,BNPL (Creation Finance),Prime,1,0
+TXN-11956,Stratford,Home Appliances,209.87,Debit/Credit Card,Thin-File,0,0
+TXN-11957,Old Kent Road,Vision/TV,632.73,BNPL (Creation Finance),Prime,1,0
+TXN-11958,Oxford Street,Home Appliances,685.66,Store Finance 0%,Prime,1,0
+TXN-11959,Stratford,Home Appliances,504.99,Store Finance 0%,Near-Prime,1,0
+TXN-11960,Mile End,Computing,703.79,Debit/Credit Card,Prime,1,0
+TXN-11961,Old Kent Road,Vision/TV,724.42,Debit/Credit Card,Prime,1,0
+TXN-11962,Oxford Street,Mobile & Audio,193.12,Debit/Credit Card,Prime,0,0
+TXN-11963,Stratford,Vision/TV,817.42,Debit/Credit Card,Prime,0,0
+TXN-11964,Mile End,Vision/TV,486.4,Debit/Credit Card,Prime,0,0
+TXN-11965,Stratford,Vision/TV,1065.21,Store Finance 0%,Thin-File,1,0
+TXN-11966,Oxford Street,Computing,520.54,Debit/Credit Card,Prime,1,0
+TXN-11967,Oxford Street,Vision/TV,573.36,Debit/Credit Card,Prime,0,0
+TXN-11968,Stratford,Computing,927.74,Debit/Credit Card,Near-Prime,0,0
+TXN-11969,Stratford,Computing,1116.17,Debit/Credit Card,Thin-File,0,0
+TXN-11970,Old Kent Road,Computing,975.25,Debit/Credit Card,Prime,1,0
+TXN-11971,Oxford Street,Mobile & Audio,313.75,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11972,Oxford Street,Computing,793.22,Debit/Credit Card,Near-Prime,0,0
+TXN-11973,Stratford,Vision/TV,608.44,BNPL (Creation Finance),Prime,0,0
+TXN-11974,Mile End,Computing,1054.89,Debit/Credit Card,Prime,0,0
+TXN-11975,Stratford,Mobile & Audio,460.39,Debit/Credit Card,Prime,0,0
+TXN-11976,Stratford,Computing,703.12,Store Finance 0%,Near-Prime,0,0
+TXN-11977,Oxford Street,Vision/TV,821.96,Debit/Credit Card,Prime,1,0
+TXN-11978,Old Kent Road,Mobile & Audio,317.85,Debit/Credit Card,Prime,0,0
+TXN-11979,Stratford,Mobile & Audio,241.5,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11980,Mile End,Computing,648.67,Debit/Credit Card,Prime,0,0
+TXN-11981,Mile End,Mobile & Audio,367.01,Debit/Credit Card,Thin-File,0,0
+TXN-11982,Stratford,Vision/TV,886.04,Debit/Credit Card,Thin-File,0,0
+TXN-11983,Mile End,Vision/TV,465.49,BNPL (Creation Finance),Prime,0,0
+TXN-11984,Mile End,Computing,898.28,Debit/Credit Card,Thin-File,0,0
+TXN-11985,Stratford,Computing,874.2,Debit/Credit Card,Prime,1,0
+TXN-11986,Mile End,Home Appliances,496.59,Debit/Credit Card,Prime,0,0
+TXN-11987,Mile End,Vision/TV,773.99,Store Finance 0%,Prime,0,0
+TXN-11988,Stratford,Vision/TV,621.79,Store Finance 0%,Near-Prime,1,0
+TXN-11989,Oxford Street,Home Appliances,280.5,Store Finance 0%,Near-Prime,0,0
+TXN-11990,Old Kent Road,Home Appliances,318.61,Debit/Credit Card,Prime,1,0
+TXN-11991,Old Kent Road,Computing,905.51,Store Finance 0%,Prime,1,0
+TXN-11992,Oxford Street,Home Appliances,410.49,Debit/Credit Card,Prime,1,0
+TXN-11993,Stratford,Computing,645.5,BNPL (Creation Finance),Thin-File,0,0
+TXN-11994,Oxford Street,Home Appliances,287.19,Debit/Credit Card,Thin-File,1,0
+TXN-11995,Old Kent Road,Home Appliances,399.96,BNPL (Creation Finance),Near-Prime,0,0
+TXN-11996,Old Kent Road,Mobile & Audio,238.4,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11997,Old Kent Road,Computing,821.01,BNPL (Creation Finance),Near-Prime,1,0
+TXN-11998,Old Kent Road,Computing,619.04,BNPL (Creation Finance),Prime,0,0
+TXN-11999,Stratford,Computing,1195.9,Debit/Credit Card,Prime,0,0
+TXN-12000,Old Kent Road,Computing,790.85,Debit/Credit Card,Near-Prime,0,0
+TXN-12001,Old Kent Road,Computing,949.14,BNPL (Creation Finance),Prime,1,0
+TXN-12002,Stratford,Mobile & Audio,681.65,Debit/Credit Card,Prime,0,0
+TXN-12003,Oxford Street,Computing,859.89,Debit/Credit Card,Thin-File,1,0
+TXN-12004,Stratford,Computing,848.44,Store Finance 0%,Near-Prime,0,0
+TXN-12005,Old Kent Road,Home Appliances,491.52,Debit/Credit Card,Prime,0,0
+TXN-12006,Mile End,Vision/TV,822.67,Debit/Credit Card,Near-Prime,0,0
+TXN-12007,Stratford,Home Appliances,659.01,BNPL (Creation Finance),Thin-File,0,0
+TXN-12008,Stratford,Computing,692.62,BNPL (Creation Finance),Prime,0,0
+TXN-12009,Oxford Street,Vision/TV,611.33,BNPL (Creation Finance),Prime,1,0
+TXN-12010,Old Kent Road,Computing,856.46,Debit/Credit Card,Prime,0,0
+TXN-12011,Mile End,Computing,799.07,Store Finance 0%,Prime,0,0
+TXN-12012,Stratford,Mobile & Audio,268.92,BNPL (Creation Finance),Near-Prime,0,0
+TXN-12013,Stratford,Computing,822.15,BNPL (Creation Finance),Prime,0,0
+TXN-12014,Stratford,Vision/TV,949.3,BNPL (Creation Finance),Prime,1,0
+TXN-12015,Mile End,Vision/TV,462.38,Debit/Credit Card,Prime,1,0
+TXN-12016,Stratford,Computing,904.98,Debit/Credit Card,Prime,1,0
+TXN-12017,Stratford,Mobile & Audio,185.15,Debit/Credit Card,Prime,1,0
+TXN-12018,Mile End,Computing,1079.76,BNPL (Creation Finance),Near-Prime,1,0
+TXN-12019,Stratford,Home Appliances,641.67,Debit/Credit Card,Prime,0,0
+TXN-12020,Mile End,Mobile & Audio,278.79,BNPL (Creation Finance),Near-Prime,1,0
+TXN-12021,Oxford Street,Vision/TV,606.86,Debit/Credit Card,Near-Prime,0,0
+TXN-12022,Mile End,Mobile & Audio,254.79,BNPL (Creation Finance),Prime,0,0
+TXN-12023,Oxford Street,Computing,321.94,Debit/Credit Card,Near-Prime,1,0
+TXN-12024,Mile End,Vision/TV,633.0,Debit/Credit Card,Near-Prime,1,0
+TXN-12025,Old Kent Road,Computing,659.4,Debit/Credit Card,Prime,1,0
+TXN-12026,Stratford,Home Appliances,663.43,Debit/Credit Card,Prime,1,0
+TXN-12027,Oxford Street,Mobile & Audio,452.83,Debit/Credit Card,Near-Prime,0,0
+TXN-12028,Stratford,Computing,408.38,BNPL (Creation Finance),Thin-File,0,0
+TXN-12029,Stratford,Home Appliances,574.86,Debit/Credit Card,Prime,1,0
+TXN-12030,Mile End,Computing,345.39,Debit/Credit Card,Prime,0,0
+TXN-12031,Old Kent Road,Vision/TV,855.89,Debit/Credit Card,Prime,1,0
+TXN-12032,Mile End,Vision/TV,433.48,Debit/Credit Card,Prime,0,0
+TXN-12033,Stratford,Mobile & Audio,313.67,Debit/Credit Card,Near-Prime,0,0
+TXN-12034,Mile End,Home Appliances,613.41,Debit/Credit Card,Prime,0,0
+TXN-12035,Oxford Street,Computing,709.53,BNPL (Creation Finance),Prime,1,0
+TXN-12036,Old Kent Road,Computing,1141.54,Debit/Credit Card,Prime,1,0
+TXN-12037,Stratford,Computing,859.34,BNPL (Creation Finance),Prime,0,0
+TXN-12038,Mile End,Computing,590.03,Debit/Credit Card,Prime,0,0
+TXN-12039,Oxford Street,Computing,773.14,Debit/Credit Card,Prime,0,0
+TXN-12040,Old Kent Road,Mobile & Audio,385.1,BNPL (Creation Finance),Prime,1,0
+TXN-12041,Mile End,Vision/TV,347.49,Store Finance 0%,Near-Prime,0,0
+TXN-12042,Mile End,Vision/TV,956.34,Debit/Credit Card,Thin-File,0,0
+TXN-12043,Stratford,Computing,910.36,Debit/Credit Card,Prime,0,0
+TXN-12044,Oxford Street,Mobile & Audio,440.94,BNPL (Creation Finance),Prime,1,0
+TXN-12045,Old Kent Road,Home Appliances,587.2,Debit/Credit Card,Prime,0,0
+TXN-12046,Mile End,Computing,672.58,Store Finance 0%,Prime,1,0
+TXN-12047,Old Kent Road,Home Appliances,610.73,Debit/Credit Card,Prime,0,0
+TXN-12048,Oxford Street,Vision/TV,1077.81,Store Finance 0%,Prime,1,0
+TXN-12049,Stratford,Computing,470.78,BNPL (Creation Finance),Near-Prime,0,1
+TXN-12050,Stratford,Vision/TV,499.6,Debit/Credit Card,Prime,0,0
+TXN-12051,Stratford,Vision/TV,613.5,Debit/Credit Card,Prime,0,0
+TXN-12052,Old Kent Road,Computing,762.61,Debit/Credit Card,Near-Prime,0,0
+TXN-12053,Old Kent Road,Mobile & Audio,488.63,BNPL (Creation Finance),Near-Prime,1,0
+TXN-12054,Mile End,Mobile & Audio,285.92,Debit/Credit Card,Prime,0,0
+TXN-12055,Oxford Street,Home Appliances,347.14,Debit/Credit Card,Prime,0,0
+TXN-12056,Oxford Street,Vision/TV,99.0,Debit/Credit Card,Prime,1,0
+TXN-12057,Oxford Street,Vision/TV,774.84,Debit/Credit Card,Prime,0,0
+TXN-12058,Old Kent Road,Home Appliances,476.41,Debit/Credit Card,Prime,1,0
+TXN-12059,Stratford,Vision/TV,671.27,Debit/Credit Card,Prime,0,0
+TXN-12060,Oxford Street,Computing,372.59,BNPL (Creation Finance),Prime,0,0
+TXN-12061,Mile End,Vision/TV,891.76,Debit/Credit Card,Near-Prime,0,0
+TXN-12062,Old Kent Road,Mobile & Audio,229.83,Debit/Credit Card,Near-Prime,0,0
+TXN-12063,Stratford,Vision/TV,760.76,Store Finance 0%,Prime,1,0
+TXN-12064,Oxford Street,Computing,608.15,BNPL (Creation Finance),Prime,0,0
+TXN-12065,Stratford,Home Appliances,600.04,Debit/Credit Card,Prime,1,0
+TXN-12066,Mile End,Computing,1131.68,BNPL (Creation Finance),Prime,0,0
+TXN-12067,Oxford Street,Computing,956.47,BNPL (Creation Finance),Prime,0,0
+TXN-12068,Oxford Street,Computing,969.69,Debit/Credit Card,Thin-File,0,0
+TXN-12069,Stratford,Computing,468.43,Debit/Credit Card,Near-Prime,1,0
+TXN-12070,Old Kent Road,Home Appliances,518.48,BNPL (Creation Finance),Thin-File,0,1
+TXN-12071,Stratford,Vision/TV,1003.84,Debit/Credit Card,Near-Prime,0,0
+TXN-12072,Mile End,Computing,601.94,Debit/Credit Card,Thin-File,0,0
+TXN-12073,Stratford,Mobile & Audio,473.46,Store Finance 0%,Near-Prime,1,0
+TXN-12074,Stratford,Mobile & Audio,491.29,BNPL (Creation Finance),Thin-File,0,0
+TXN-12075,Oxford Street,Mobile & Audio,340.57,Debit/Credit Card,Prime,1,0
+TXN-12076,Old Kent Road,Computing,775.09,Debit/Credit Card,Prime,0,0
+TXN-12077,Old Kent Road,Vision/TV,434.19,BNPL (Creation Finance),Near-Prime,0,0
+TXN-12078,Old Kent Road,Mobile & Audio,249.44,Debit/Credit Card,Thin-File,1,0
+TXN-12079,Old Kent Road,Home Appliances,491.39,Debit/Credit Card,Prime,1,0
+TXN-12080,Stratford,Computing,424.5,BNPL (Creation Finance),Prime,0,0
+TXN-12081,Oxford Street,Computing,845.92,Store Finance 0%,Prime,1,0
+TXN-12082,Oxford Street,Vision/TV,710.61,Debit/Credit Card,Near-Prime,1,0
+TXN-12083,Old Kent Road,Mobile & Audio,462.59,Debit/Credit Card,Prime,0,0
+TXN-12084,Stratford,Vision/TV,295.14,Debit/Credit Card,Near-Prime,0,0
+TXN-12085,Old Kent Road,Vision/TV,485.53,Debit/Credit Card,Thin-File,0,0
+TXN-12086,Old Kent Road,Computing,757.04,Debit/Credit Card,Thin-File,1,0
+TXN-12087,Oxford Street,Home Appliances,575.55,Debit/Credit Card,Prime,1,0
+TXN-12088,Oxford Street,Mobile & Audio,457.84,Store Finance 0%,Prime,0,0
+TXN-12089,Old Kent Road,Vision/TV,979.21,BNPL (Creation Finance),Prime,0,0
+TXN-12090,Stratford,Home Appliances,440.07,BNPL (Creation Finance),Prime,0,0
+TXN-12091,Old Kent Road,Mobile & Audio,444.82,Debit/Credit Card,Prime,0,0
+TXN-12092,Oxford Street,Computing,555.67,BNPL (Creation Finance),Near-Prime,1,0
+TXN-12093,Oxford Street,Vision/TV,339.28,Debit/Credit Card,Prime,1,0
+TXN-12094,Stratford,Computing,1101.68,Debit/Credit Card,Thin-File,0,0
+TXN-12095,Old Kent Road,Home Appliances,433.91,Store Finance 0%,Thin-File,0,1
+TXN-12096,Old Kent Road,Vision/TV,861.32,Debit/Credit Card,Prime,0,0
+TXN-12097,Mile End,Home Appliances,611.23,Debit/Credit Card,Thin-File,0,0
+TXN-12098,Old Kent Road,Home Appliances,435.71,BNPL (Creation Finance),Near-Prime,0,1
+TXN-12099,Stratford,Vision/TV,1026.52,Debit/Credit Card,Prime,0,0
+TXN-12100,Oxford Street,Mobile & Audio,189.66,Debit/Credit Card,Prime,1,0
+TXN-12101,Mile End,Vision/TV,1057.9,Debit/Credit Card,Prime,0,0
+TXN-12102,Stratford,Computing,561.83,BNPL (Creation Finance),Prime,0,0
+TXN-12103,Stratford,Home Appliances,398.61,BNPL (Creation Finance),Near-Prime,1,0
+TXN-12104,Mile End,Home Appliances,324.48,Debit/Credit Card,Prime,0,0
+TXN-12105,Old Kent Road,Computing,845.39,Debit/Credit Card,Near-Prime,0,0
+TXN-12106,Mile End,Mobile & Audio,382.69,Debit/Credit Card,Prime,0,0
+TXN-12107,Stratford,Mobile & Audio,245.63,Debit/Credit Card,Prime,0,0
+TXN-12108,Old Kent Road,Computing,905.84,BNPL (Creation Finance),Near-Prime,0,0
+TXN-12109,Oxford Street,Mobile & Audio,292.16,Debit/Credit Card,Near-Prime,0,0
+TXN-12110,Mile End,Computing,441.73,Debit/Credit Card,Prime,0,0
+TXN-12111,Stratford,Computing,748.12,BNPL (Creation Finance),Prime,0,0
+TXN-12112,Old Kent Road,Computing,681.89,Debit/Credit Card,Thin-File,0,0
+TXN-12113,Stratford,Mobile & Audio,356.16,Debit/Credit Card,Near-Prime,0,0
+TXN-12114,Old Kent Road,Home Appliances,402.99,Debit/Credit Card,Prime,1,0
+TXN-12115,Old Kent Road,Computing,338.36,Debit/Credit Card,Prime,0,0
+TXN-12116,Mile End,Vision/TV,753.43,BNPL (Creation Finance),Prime,0,0
+TXN-12117,Oxford Street,Home Appliances,214.28,Store Finance 0%,Prime,1,0
+TXN-12118,Old Kent Road,Computing,919.41,Debit/Credit Card,Near-Prime,1,0
+TXN-12119,Stratford,Mobile & Audio,370.75,Debit/Credit Card,Near-Prime,1,0
+TXN-12120,Old Kent Road,Mobile & Audio,272.06,Store Finance 0%,Near-Prime,0,0
+TXN-12121,Oxford Street,Vision/TV,304.14,Debit/Credit Card,Prime,0,0
+TXN-12122,Stratford,Mobile & Audio,381.09,Debit/Credit Card,Thin-File,1,0
+TXN-12123,Old Kent Road,Vision/TV,715.88,Debit/Credit Card,Prime,0,0
+TXN-12124,Old Kent Road,Mobile & Audio,253.34,Debit/Credit Card,Thin-File,1,0
+TXN-12125,Mile End,Home Appliances,728.89,Debit/Credit Card,Prime,0,0
+TXN-12126,Oxford Street,Home Appliances,431.64,BNPL (Creation Finance),Prime,0,0
+TXN-12127,Old Kent Road,Computing,694.78,BNPL (Creation Finance),Near-Prime,0,0
+TXN-12128,Oxford Street,Mobile & Audio,382.09,Debit/Credit Card,Prime,0,0
+TXN-12129,Old Kent Road,Vision/TV,395.56,BNPL (Creation Finance),Near-Prime,1,0
+TXN-12130,Stratford,Computing,755.03,BNPL (Creation Finance),Near-Prime,0,0
+TXN-12131,Oxford Street,Computing,828.74,Debit/Credit Card,Prime,1,0
+TXN-12132,Stratford,Vision/TV,229.93,BNPL (Creation Finance),Near-Prime,0,0
+TXN-12133,Oxford Street,Vision/TV,1022.04,BNPL (Creation Finance),Prime,0,0
+TXN-12134,Stratford,Home Appliances,273.2,Debit/Credit Card,Prime,0,0
+TXN-12135,Old Kent Road,Mobile & Audio,597.57,Debit/Credit Card,Thin-File,0,0
+TXN-12136,Stratford,Computing,750.92,Debit/Credit Card,Thin-File,1,0
+TXN-12137,Stratford,Home Appliances,380.02,Debit/Credit Card,Prime,0,0
+TXN-12138,Old Kent Road,Computing,449.95,Debit/Credit Card,Prime,0,0
+TXN-12139,Oxford Street,Mobile & Audio,373.49,Debit/Credit Card,Prime,1,0
+TXN-12140,Stratford,Mobile & Audio,198.3,Debit/Credit Card,Near-Prime,0,0
+TXN-12141,Mile End,Vision/TV,795.43,Debit/Credit Card,Thin-File,0,0
+TXN-12142,Mile End,Home Appliances,311.31,Store Finance 0%,Prime,0,0
+TXN-12143,Stratford,Computing,833.49,Debit/Credit Card,Near-Prime,1,0
+TXN-12144,Stratford,Vision/TV,487.57,Debit/Credit Card,Prime,0,0
+TXN-12145,Stratford,Mobile & Audio,344.84,BNPL (Creation Finance),Prime,0,0
+TXN-12146,Oxford Street,Vision/TV,493.21,Debit/Credit Card,Thin-File,1,0
+TXN-12147,Old Kent Road,Vision/TV,740.84,BNPL (Creation Finance),Prime,0,0
+TXN-12148,Mile End,Vision/TV,860.44,Debit/Credit Card,Prime,0,0
+TXN-12149,Mile End,Mobile & Audio,606.27,Debit/Credit Card,Near-Prime,0,0
+TXN-12150,Oxford Street,Computing,1122.93,Debit/Credit Card,Prime,0,0
+TXN-12151,Stratford,Computing,443.3,BNPL (Creation Finance),Prime,0,0
+TXN-12152,Stratford,Home Appliances,452.0,Debit/Credit Card,Thin-File,1,0
+TXN-12153,Old Kent Road,Mobile & Audio,323.47,BNPL (Creation Finance),Near-Prime,0,0
+TXN-12154,Old Kent Road,Computing,726.61,Debit/Credit Card,Near-Prime,0,0
+TXN-12155,Mile End,Computing,364.2,Debit/Credit Card,Prime,1,0
+TXN-12156,Old Kent Road,Computing,679.95,BNPL (Creation Finance),Prime,1,0
+TXN-12157,Mile End,Computing,551.24,Store Finance 0%,Thin-File,0,0
+TXN-12158,Oxford Street,Vision/TV,99.0,BNPL (Creation Finance),Prime,0,0
+TXN-12159,Stratford,Home Appliances,250.89,Store Finance 0%,Prime,0,0
+TXN-12160,Stratford,Home Appliances,545.43,BNPL (Creation Finance),Prime,0,0
+TXN-12161,Mile End,Home Appliances,451.98,BNPL (Creation Finance),Prime,1,0
+TXN-12162,Stratford,Vision/TV,526.37,BNPL (Creation Finance),Prime,0,0
+TXN-12163,Oxford Street,Mobile & Audio,119.25,BNPL (Creation Finance),Thin-File,0,0
+TXN-12164,Old Kent Road,Vision/TV,783.38,Debit/Credit Card,Thin-File,0,0
+TXN-12165,Oxford Street,Mobile & Audio,251.03,Debit/Credit Card,Near-Prime,0,0
+TXN-12166,Stratford,Home Appliances,529.87,Debit/Credit Card,Near-Prime,0,0
+TXN-12167,Oxford Street,Computing,1144.37,BNPL (Creation Finance),Thin-File,0,0
+TXN-12168,Stratford,Home Appliances,620.88,Debit/Credit Card,Near-Prime,1,0
+TXN-12169,Mile End,Computing,780.5,Debit/Credit Card,Prime,1,0
+TXN-12170,Old Kent Road,Home Appliances,484.17,Debit/Credit Card,Prime,1,0
+TXN-12171,Old Kent Road,Computing,1059.82,Debit/Credit Card,Prime,0,0
+TXN-12172,Stratford,Computing,755.62,Debit/Credit Card,Prime,1,0
+TXN-12173,Stratford,Mobile & Audio,339.77,BNPL (Creation Finance),Prime,0,0
+TXN-12174,Old Kent Road,Computing,767.7,Debit/Credit Card,Prime,1,0
+TXN-12175,Oxford Street,Mobile & Audio,292.3,Debit/Credit Card,Prime,0,0
+TXN-12176,Oxford Street,Computing,976.09,Debit/Credit Card,Prime,0,0
+TXN-12177,Oxford Street,Home Appliances,561.49,BNPL (Creation Finance),Prime,0,0
+TXN-12178,Old Kent Road,Home Appliances,449.77,BNPL (Creation Finance),Prime,0,0
+TXN-12179,Mile End,Vision/TV,1139.17,Debit/Credit Card,Near-Prime,1,0
+TXN-12180,Stratford,Computing,863.89,BNPL (Creation Finance),Prime,1,0
+TXN-12181,Stratford,Computing,848.56,BNPL (Creation Finance),Near-Prime,1,0
+TXN-12182,Old Kent Road,Computing,445.84,Debit/Credit Card,Thin-File,0,0
+TXN-12183,Mile End,Computing,201.24,Debit/Credit Card,Near-Prime,1,0
+TXN-12184,Old Kent Road,Home Appliances,415.29,Debit/Credit Card,Near-Prime,0,0
+TXN-12185,Oxford Street,Mobile & Audio,312.86,BNPL (Creation Finance),Thin-File,0,0
+TXN-12186,Oxford Street,Mobile & Audio,342.87,Store Finance 0%,Prime,0,0
+TXN-12187,Stratford,Home Appliances,508.36,BNPL (Creation Finance),Thin-File,0,0
+TXN-12188,Stratford,Home Appliances,542.21,Debit/Credit Card,Near-Prime,0,0
+TXN-12189,Stratford,Home Appliances,482.51,Store Finance 0%,Near-Prime,0,0
+TXN-12190,Stratford,Computing,798.94,Debit/Credit Card,Prime,0,0
+TXN-12191,Oxford Street,Mobile & Audio,504.64,Store Finance 0%,Prime,1,0
+TXN-12192,Oxford Street,Home Appliances,408.69,Debit/Credit Card,Near-Prime,0,0
+TXN-12193,Mile End,Vision/TV,1144.19,BNPL (Creation Finance),Near-Prime,0,0
+TXN-12194,Stratford,Computing,895.84,BNPL (Creation Finance),Near-Prime,1,0
+TXN-12195,Old Kent Road,Vision/TV,1074.04,BNPL (Creation Finance),Prime,0,0
+TXN-12196,Mile End,Vision/TV,662.17,BNPL (Creation Finance),Prime,0,0
+TXN-12197,Mile End,Mobile & Audio,270.65,Debit/Credit Card,Prime,0,0
+TXN-12198,Oxford Street,Vision/TV,898.29,BNPL (Creation Finance),Prime,0,0
+TXN-12199,Stratford,Vision/TV,532.44,Debit/Credit Card,Prime,0,0
+TXN-12200,Mile End,Mobile & Audio,490.28,Debit/Credit Card,Prime,1,0
+TXN-12201,Stratford,Computing,376.0,Debit/Credit Card,Prime,1,0
+TXN-12202,Oxford Street,Vision/TV,510.0,Store Finance 0%,Prime,0,0
+TXN-12203,Mile End,Computing,954.64,BNPL (Creation Finance),Prime,0,1
+TXN-12204,Mile End,Home Appliances,274.44,Debit/Credit Card,Thin-File,0,0
+TXN-12205,Old Kent Road,Mobile & Audio,260.74,Debit/Credit Card,Near-Prime,0,0
+TXN-12206,Oxford Street,Computing,997.0,BNPL (Creation Finance),Near-Prime,1,0
+TXN-12207,Old Kent Road,Mobile & Audio,134.83,Debit/Credit Card,Prime,0,0
+TXN-12208,Oxford Street,Computing,440.58,Debit/Credit Card,Near-Prime,1,0
+TXN-12209,Old Kent Road,Mobile & Audio,320.84,Debit/Credit Card,Prime,1,0
+TXN-12210,Oxford Street,Home Appliances,538.37,Debit/Credit Card,Thin-File,0,0
+TXN-12211,Oxford Street,Mobile & Audio,551.56,Debit/Credit Card,Near-Prime,1,0
+TXN-12212,Mile End,Computing,741.42,Debit/Credit Card,Near-Prime,0,0
+TXN-12213,Old Kent Road,Mobile & Audio,231.98,BNPL (Creation Finance),Thin-File,1,0
+TXN-12214,Old Kent Road,Home Appliances,626.07,Debit/Credit Card,Prime,1,0
+TXN-12215,Old Kent Road,Computing,847.54,Store Finance 0%,Prime,0,0
+TXN-12216,Mile End,Mobile & Audio,198.54,Store Finance 0%,Near-Prime,0,0
+TXN-12217,Stratford,Computing,704.57,Debit/Credit Card,Prime,1,0
+TXN-12218,Oxford Street,Mobile & Audio,211.03,Debit/Credit Card,Prime,0,0
+TXN-12219,Old Kent Road,Computing,667.97,Store Finance 0%,Near-Prime,0,0
+TXN-12220,Oxford Street,Home Appliances,419.76,Debit/Credit Card,Prime,0,0
+TXN-12221,Mile End,Vision/TV,677.22,Debit/Credit Card,Near-Prime,1,0
+TXN-12222,Oxford Street,Computing,674.67,BNPL (Creation Finance),Thin-File,0,0
+TXN-12223,Mile End,Computing,859.08,Store Finance 0%,Prime,0,0
+TXN-12224,Stratford,Computing,1296.8,Debit/Credit Card,Prime,1,0
+TXN-12225,Old Kent Road,Vision/TV,458.65,Debit/Credit Card,Prime,1,0
+TXN-12226,Mile End,Computing,688.34,BNPL (Creation Finance),Prime,0,0
+TXN-12227,Oxford Street,Vision/TV,516.21,Debit/Credit Card,Prime,1,0
+TXN-12228,Mile End,Computing,867.08,Debit/Credit Card,Prime,1,0
+TXN-12229,Mile End,Computing,837.98,Debit/Credit Card,Prime,1,0
+TXN-12230,Stratford,Home Appliances,536.53,BNPL (Creation Finance),Prime,0,0
+TXN-12231,Old Kent Road,Computing,246.19,Debit/Credit Card,Near-Prime,0,0
+TXN-12232,Mile End,Mobile & Audio,264.65,BNPL (Creation Finance),Thin-File,1,0
+TXN-12233,Mile End,Mobile & Audio,208.5,Debit/Credit Card,Near-Prime,0,0
+TXN-12234,Oxford Street,Home Appliances,665.24,BNPL (Creation Finance),Prime,0,0
+TXN-12235,Mile End,Vision/TV,971.84,Debit/Credit Card,Prime,1,0
+TXN-12236,Mile End,Mobile & Audio,367.17,BNPL (Creation Finance),Near-Prime,0,0
+TXN-12237,Old Kent Road,Computing,905.66,BNPL (Creation Finance),Prime,0,0
+TXN-12238,Old Kent Road,Computing,833.6,BNPL (Creation Finance),Prime,0,0
+TXN-12239,Oxford Street,Computing,540.15,Store Finance 0%,Near-Prime,1,0
+TXN-12240,Mile End,Home Appliances,381.31,Debit/Credit Card,Prime,0,0
+TXN-12241,Mile End,Computing,566.66,Debit/Credit Card,Prime,0,0
+TXN-12242,Mile End,Vision/TV,627.66,Debit/Credit Card,Thin-File,0,0
+TXN-12243,Stratford,Mobile & Audio,402.47,Debit/Credit Card,Thin-File,0,0
+TXN-12244,Stratford,Mobile & Audio,236.55,Store Finance 0%,Prime,1,0
+TXN-12245,Oxford Street,Vision/TV,698.1,BNPL (Creation Finance),Prime,0,0
+TXN-12246,Stratford,Computing,591.49,BNPL (Creation Finance),Near-Prime,0,0
+TXN-12247,Oxford Street,Mobile & Audio,309.15,Store Finance 0%,Near-Prime,1,0
+TXN-12248,Mile End,Vision/TV,958.14,Debit/Credit Card,Prime,1,0
+TXN-12249,Stratford,Computing,661.63,BNPL (Creation Finance),Near-Prime,1,0
+TXN-12250,Old Kent Road,Computing,955.53,BNPL (Creation Finance),Thin-File,0,0
+TXN-12251,Stratford,Mobile & Audio,352.23,BNPL (Creation Finance),Prime,0,0
+TXN-12252,Mile End,Home Appliances,363.58,Store Finance 0%,Thin-File,0,0
+TXN-12253,Old Kent Road,Mobile & Audio,136.15,BNPL (Creation Finance),Thin-File,1,0
+TXN-12254,Oxford Street,Mobile & Audio,360.82,Store Finance 0%,Prime,0,0
+TXN-12255,Mile End,Vision/TV,669.73,Store Finance 0%,Near-Prime,0,0
+TXN-12256,Old Kent Road,Vision/TV,1126.15,Debit/Credit Card,Prime,1,0
+TXN-12257,Stratford,Vision/TV,904.96,BNPL (Creation Finance),Near-Prime,1,0
+TXN-12258,Oxford Street,Computing,253.77,BNPL (Creation Finance),Near-Prime,1,0
+TXN-12259,Stratford,Vision/TV,961.6,Debit/Credit Card,Prime,0,0
+TXN-12260,Old Kent Road,Home Appliances,581.45,Debit/Credit Card,Near-Prime,0,0
+TXN-12261,Old Kent Road,Home Appliances,235.83,Debit/Credit Card,Near-Prime,0,0
+TXN-12262,Mile End,Mobile & Audio,477.73,Debit/Credit Card,Prime,1,0
+TXN-12263,Oxford Street,Vision/TV,989.29,Store Finance 0%,Prime,0,0
+TXN-12264,Oxford Street,Home Appliances,381.18,Debit/Credit Card,Prime,0,0
+TXN-12265,Old Kent Road,Home Appliances,362.21,Debit/Credit Card,Near-Prime,0,0
+TXN-12266,Mile End,Vision/TV,428.79,Store Finance 0%,Thin-File,1,0
+TXN-12267,Old Kent Road,Home Appliances,452.74,BNPL (Creation Finance),Near-Prime,0,0
+TXN-12268,Old Kent Road,Computing,434.41,BNPL (Creation Finance),Prime,0,0
+TXN-12269,Oxford Street,Vision/TV,469.03,BNPL (Creation Finance),Prime,1,0
+TXN-12270,Stratford,Computing,645.61,BNPL (Creation Finance),Prime,1,0
+TXN-12271,Stratford,Vision/TV,519.88,Debit/Credit Card,Prime,0,0
+TXN-12272,Oxford Street,Vision/TV,843.74,BNPL (Creation Finance),Prime,0,0
+TXN-12273,Mile End,Home Appliances,266.25,Debit/Credit Card,Prime,0,0
+TXN-12274,Oxford Street,Mobile & Audio,282.6,Store Finance 0%,Prime,1,0
+TXN-12275,Mile End,Home Appliances,216.04,BNPL (Creation Finance),Thin-File,1,0
+TXN-12276,Oxford Street,Home Appliances,332.63,Debit/Credit Card,Near-Prime,0,0
+TXN-12277,Mile End,Vision/TV,433.02,BNPL (Creation Finance),Near-Prime,0,0
+TXN-12278,Old Kent Road,Home Appliances,559.47,BNPL (Creation Finance),Prime,0,0
+TXN-12279,Old Kent Road,Computing,976.25,Debit/Credit Card,Thin-File,0,0
+TXN-12280,Mile End,Computing,650.22,Store Finance 0%,Near-Prime,1,0
+TXN-12281,Oxford Street,Vision/TV,316.88,Debit/Credit Card,Thin-File,0,0
+TXN-12282,Old Kent Road,Vision/TV,439.67,BNPL (Creation Finance),Prime,0,0
+TXN-12283,Oxford Street,Computing,440.51,Debit/Credit Card,Prime,0,0
+TXN-12284,Stratford,Computing,816.14,BNPL (Creation Finance),Prime,0,0
+TXN-12285,Old Kent Road,Computing,1263.17,BNPL (Creation Finance),Prime,0,0
+TXN-12286,Oxford Street,Mobile & Audio,352.98,Debit/Credit Card,Near-Prime,0,0
+TXN-12287,Oxford Street,Computing,767.35,BNPL (Creation Finance),Thin-File,1,0
+TXN-12288,Stratford,Vision/TV,913.56,Debit/Credit Card,Prime,0,0
+TXN-12289,Oxford Street,Computing,826.35,Debit/Credit Card,Prime,1,0
+TXN-12290,Mile End,Home Appliances,389.08,Debit/Credit Card,Near-Prime,0,0
+TXN-12291,Old Kent Road,Computing,539.84,BNPL (Creation Finance),Prime,0,0
+TXN-12292,Mile End,Computing,831.45,Store Finance 0%,Near-Prime,1,0
+TXN-12293,Stratford,Vision/TV,99.0,Debit/Credit Card,Near-Prime,0,0
+TXN-12294,Mile End,Computing,596.07,Debit/Credit Card,Prime,0,0
+TXN-12295,Oxford Street,Computing,1093.39,BNPL (Creation Finance),Near-Prime,0,0
+TXN-12296,Stratford,Computing,759.82,Debit/Credit Card,Prime,0,0
+TXN-12297,Stratford,Computing,584.69,Debit/Credit Card,Thin-File,0,0
+TXN-12298,Mile End,Computing,999.48,Debit/Credit Card,Near-Prime,0,0
+TXN-12299,Stratford,Computing,716.91,BNPL (Creation Finance),Thin-File,1,0
+TXN-12300,Mile End,Mobile & Audio,128.85,Debit/Credit Card,Prime,1,0
+TXN-12301,Mile End,Vision/TV,1106.81,Store Finance 0%,Prime,0,0
+TXN-12302,Mile End,Vision/TV,159.0,Debit/Credit Card,Prime,0,0
+TXN-12303,Stratford,Computing,888.58,BNPL (Creation Finance),Prime,1,0
+TXN-12304,Stratford,Mobile & Audio,299.35,Debit/Credit Card,Thin-File,0,0
+TXN-12305,Old Kent Road,Vision/TV,760.51,Store Finance 0%,Prime,1,0
+TXN-12306,Mile End,Computing,533.33,Debit/Credit Card,Near-Prime,0,0
+TXN-12307,Mile End,Home Appliances,389.24,BNPL (Creation Finance),Prime,1,0
+TXN-12308,Mile End,Computing,750.93,Store Finance 0%,Prime,0,0
+TXN-12309,Mile End,Computing,664.78,BNPL (Creation Finance),Thin-File,0,0
+TXN-12310,Mile End,Vision/TV,135.6,Debit/Credit Card,Prime,0,0
+TXN-12311,Mile End,Mobile & Audio,371.38,Debit/Credit Card,Near-Prime,0,0
+TXN-12312,Mile End,Vision/TV,415.78,Store Finance 0%,Prime,0,0
+TXN-12313,Old Kent Road,Home Appliances,188.66,Store Finance 0%,Thin-File,0,0
+TXN-12314,Old Kent Road,Mobile & Audio,162.58,Store Finance 0%,Near-Prime,0,0
+TXN-12315,Oxford Street,Computing,567.35,BNPL (Creation Finance),Near-Prime,1,0
+TXN-12316,Mile End,Computing,765.01,Store Finance 0%,Prime,0,0
+TXN-12317,Mile End,Vision/TV,648.96,BNPL (Creation Finance),Prime,0,0
+TXN-12318,Old Kent Road,Vision/TV,990.48,BNPL (Creation Finance),Thin-File,1,1
+TXN-12319,Old Kent Road,Vision/TV,692.2,Debit/Credit Card,Thin-File,0,0
+TXN-12320,Mile End,Mobile & Audio,118.04,Debit/Credit Card,Prime,0,0
+TXN-12321,Mile End,Home Appliances,548.28,Debit/Credit Card,Prime,0,0
+TXN-12322,Old Kent Road,Home Appliances,477.67,Debit/Credit Card,Prime,0,0
+TXN-12323,Old Kent Road,Computing,824.71,Store Finance 0%,Prime,1,0
+TXN-12324,Oxford Street,Mobile & Audio,247.84,BNPL (Creation Finance),Near-Prime,1,0
+TXN-12325,Oxford Street,Mobile & Audio,442.28,BNPL (Creation Finance),Prime,1,0
+TXN-12326,Mile End,Mobile & Audio,496.43,Store Finance 0%,Prime,1,0
+TXN-12327,Old Kent Road,Computing,913.23,BNPL (Creation Finance),Near-Prime,0,0
+TXN-12328,Oxford Street,Home Appliances,355.86,Debit/Credit Card,Prime,0,0
+TXN-12329,Mile End,Computing,685.33,Debit/Credit Card,Near-Prime,0,0
+TXN-12330,Oxford Street,Computing,453.51,Debit/Credit Card,Thin-File,0,0
+TXN-12331,Oxford Street,Computing,734.14,Debit/Credit Card,Prime,0,0
+TXN-12332,Oxford Street,Home Appliances,723.43,BNPL (Creation Finance),Near-Prime,1,0
+TXN-12333,Stratford,Home Appliances,310.72,Store Finance 0%,Prime,1,0
+TXN-12334,Mile End,Computing,547.88,BNPL (Creation Finance),Prime,0,0
+TXN-12335,Oxford Street,Vision/TV,1083.1,Debit/Credit Card,Prime,0,0
+TXN-12336,Mile End,Vision/TV,619.47,BNPL (Creation Finance),Prime,0,0
+TXN-12337,Mile End,Vision/TV,997.68,Debit/Credit Card,Prime,0,0
+TXN-12338,Old Kent Road,Computing,686.81,Debit/Credit Card,Prime,0,0
+TXN-12339,Mile End,Vision/TV,463.27,Store Finance 0%,Thin-File,0,0
+TXN-12340,Oxford Street,Home Appliances,524.81,Debit/Credit Card,Near-Prime,0,0
+TXN-12341,Mile End,Computing,934.75,Debit/Credit Card,Thin-File,0,0
+TXN-12342,Old Kent Road,Computing,492.38,Store Finance 0%,Near-Prime,1,0
+TXN-12343,Stratford,Vision/TV,658.37,Debit/Credit Card,Prime,0,0
+TXN-12344,Stratford,Mobile & Audio,163.57,Debit/Credit Card,Prime,0,0
+TXN-12345,Old Kent Road,Home Appliances,502.2,Debit/Credit Card,Prime,1,0
+TXN-12346,Oxford Street,Home Appliances,480.83,Debit/Credit Card,Prime,1,0
+TXN-12347,Oxford Street,Vision/TV,363.8,Debit/Credit Card,Near-Prime,0,0
+TXN-12348,Oxford Street,Vision/TV,800.42,BNPL (Creation Finance),Prime,0,0
+TXN-12349,Mile End,Computing,395.94,Debit/Credit Card,Prime,1,0
+TXN-12350,Stratford,Home Appliances,600.94,Debit/Credit Card,Prime,0,0
+TXN-12351,Oxford Street,Mobile & Audio,492.46,Store Finance 0%,Prime,0,0
+TXN-12352,Stratford,Home Appliances,431.85,Store Finance 0%,Prime,0,0
+TXN-12353,Old Kent Road,Mobile & Audio,397.44,Debit/Credit Card,Prime,0,0
+TXN-12354,Stratford,Home Appliances,410.13,Debit/Credit Card,Near-Prime,1,0
+TXN-12355,Oxford Street,Computing,1028.14,Debit/Credit Card,Prime,0,0
+TXN-12356,Stratford,Mobile & Audio,333.27,Debit/Credit Card,Near-Prime,0,0
+TXN-12357,Old Kent Road,Computing,705.96,Store Finance 0%,Prime,0,0
+TXN-12358,Stratford,Vision/TV,1188.01,Store Finance 0%,Prime,0,0
+TXN-12359,Mile End,Computing,756.4,Store Finance 0%,Near-Prime,0,0
+TXN-12360,Old Kent Road,Computing,1048.46,BNPL (Creation Finance),Near-Prime,1,0
+TXN-12361,Mile End,Vision/TV,829.28,Store Finance 0%,Prime,0,0
+TXN-12362,Mile End,Computing,612.25,Store Finance 0%,Thin-File,0,0
+TXN-12363,Oxford Street,Vision/TV,540.63,Debit/Credit Card,Prime,1,0
+TXN-12364,Oxford Street,Vision/TV,316.11,Debit/Credit Card,Prime,0,0
+TXN-12365,Old Kent Road,Computing,978.12,Debit/Credit Card,Near-Prime,1,0
+TXN-12366,Oxford Street,Computing,1153.88,Debit/Credit Card,Near-Prime,0,0
+TXN-12367,Stratford,Vision/TV,581.06,Store Finance 0%,Prime,0,0
+TXN-12368,Old Kent Road,Computing,929.9,Debit/Credit Card,Prime,0,0
+TXN-12369,Oxford Street,Home Appliances,406.64,Debit/Credit Card,Thin-File,0,0
+TXN-12370,Oxford Street,Home Appliances,369.57,Debit/Credit Card,Prime,0,0
+TXN-12371,Stratford,Mobile & Audio,143.59,Debit/Credit Card,Prime,0,0
+TXN-12372,Mile End,Home Appliances,521.33,Store Finance 0%,Prime,0,0
+TXN-12373,Stratford,Vision/TV,395.84,Debit/Credit Card,Thin-File,0,0
+TXN-12374,Mile End,Home Appliances,644.8,Debit/Credit Card,Prime,0,0
+TXN-12375,Oxford Street,Computing,890.72,BNPL (Creation Finance),Near-Prime,1,0
+TXN-12376,Mile End,Computing,326.05,Debit/Credit Card,Near-Prime,0,0
+TXN-12377,Mile End,Home Appliances,452.97,Debit/Credit Card,Prime,0,0
+TXN-12378,Oxford Street,Vision/TV,530.94,Store Finance 0%,Near-Prime,0,0
+TXN-12379,Old Kent Road,Home Appliances,460.86,BNPL (Creation Finance),Thin-File,0,1
+TXN-12380,Stratford,Mobile & Audio,404.47,Debit/Credit Card,Prime,1,0
+TXN-12381,Oxford Street,Mobile & Audio,262.1,BNPL (Creation Finance),Prime,0,0
+TXN-12382,Stratford,Mobile & Audio,327.86,Debit/Credit Card,Thin-File,0,0
+TXN-12383,Stratford,Vision/TV,799.28,Store Finance 0%,Near-Prime,0,0
+TXN-12384,Mile End,Computing,769.58,Debit/Credit Card,Prime,0,0
+TXN-12385,Oxford Street,Vision/TV,809.06,Debit/Credit Card,Near-Prime,0,0
+TXN-12386,Old Kent Road,Vision/TV,1322.48,Debit/Credit Card,Near-Prime,0,0
+TXN-12387,Stratford,Home Appliances,403.54,BNPL (Creation Finance),Near-Prime,0,0
+TXN-12388,Stratford,Home Appliances,495.47,Debit/Credit Card,Thin-File,0,0
+TXN-12389,Old Kent Road,Home Appliances,517.19,Debit/Credit Card,Prime,0,0
+TXN-12390,Stratford,Vision/TV,698.04,Debit/Credit Card,Prime,1,0
+TXN-12391,Oxford Street,Computing,411.96,Store Finance 0%,Near-Prime,1,0
+TXN-12392,Old Kent Road,Vision/TV,695.58,Debit/Credit Card,Prime,1,0
+TXN-12393,Oxford Street,Computing,937.49,Debit/Credit Card,Near-Prime,0,0
+TXN-12394,Old Kent Road,Mobile & Audio,293.9,Store Finance 0%,Prime,1,0
+TXN-12395,Stratford,Computing,708.71,Store Finance 0%,Prime,0,0
+TXN-12396,Old Kent Road,Computing,910.12,Debit/Credit Card,Prime,0,0
+TXN-12397,Oxford Street,Computing,929.65,BNPL (Creation Finance),Near-Prime,0,0
+TXN-12398,Old Kent Road,Home Appliances,649.35,Debit/Credit Card,Near-Prime,1,0
+TXN-12399,Stratford,Home Appliances,647.93,Debit/Credit Card,Prime,1,0
+TXN-12400,Mile End,Computing,840.85,BNPL (Creation Finance),Prime,1,0
+TXN-12401,Stratford,Computing,1043.01,BNPL (Creation Finance),Prime,0,0
+TXN-12402,Stratford,Vision/TV,687.12,BNPL (Creation Finance),Near-Prime,0,0
+TXN-12403,Mile End,Computing,1241.55,Debit/Credit Card,Prime,0,0
+TXN-12404,Old Kent Road,Home Appliances,404.77,Debit/Credit Card,Near-Prime,0,0
+TXN-12405,Stratford,Home Appliances,636.98,Debit/Credit Card,Prime,0,0
+TXN-12406,Mile End,Vision/TV,558.36,BNPL (Creation Finance),Prime,1,0
+TXN-12407,Oxford Street,Computing,829.12,Debit/Credit Card,Near-Prime,0,0
+TXN-12408,Mile End,Mobile & Audio,504.32,BNPL (Creation Finance),Prime,0,0
+TXN-12409,Stratford,Vision/TV,856.66,BNPL (Creation Finance),Prime,0,0
+TXN-12410,Oxford Street,Home Appliances,367.41,Debit/Credit Card,Prime,1,0
+TXN-12411,Stratford,Computing,809.77,Debit/Credit Card,Prime,0,0
+TXN-12412,Mile End,Vision/TV,353.19,Debit/Credit Card,Prime,1,0
+TXN-12413,Oxford Street,Computing,922.12,Debit/Credit Card,Prime,0,0
+TXN-12414,Stratford,Vision/TV,827.75,BNPL (Creation Finance),Near-Prime,0,0
+TXN-12415,Mile End,Mobile & Audio,286.42,Debit/Credit Card,Near-Prime,0,0
+TXN-12416,Oxford Street,Vision/TV,614.79,BNPL (Creation Finance),Near-Prime,0,0
+TXN-12417,Stratford,Computing,609.17,BNPL (Creation Finance),Prime,1,0
+TXN-12418,Mile End,Computing,814.57,Debit/Credit Card,Near-Prime,0,0
+TXN-12419,Stratford,Vision/TV,678.93,Debit/Credit Card,Near-Prime,1,0
+TXN-12420,Stratford,Computing,633.29,BNPL (Creation Finance),Prime,0,0
+TXN-12421,Stratford,Computing,823.54,BNPL (Creation Finance),Near-Prime,0,0
+TXN-12422,Old Kent Road,Home Appliances,348.76,Debit/Credit Card,Thin-File,0,0
+TXN-12423,Stratford,Vision/TV,486.28,Debit/Credit Card,Prime,0,0
+TXN-12424,Oxford Street,Computing,629.02,BNPL (Creation Finance),Thin-File,0,0
+TXN-12425,Mile End,Mobile & Audio,281.51,Debit/Credit Card,Prime,0,0
+TXN-12426,Mile End,Computing,812.08,BNPL (Creation Finance),Prime,1,0
+TXN-12427,Old Kent Road,Mobile & Audio,241.39,Debit/Credit Card,Prime,0,0
+TXN-12428,Old Kent Road,Computing,893.27,BNPL (Creation Finance),Near-Prime,0,0
+TXN-12429,Old Kent Road,Mobile & Audio,543.43,Debit/Credit Card,Prime,0,0
+TXN-12430,Stratford,Home Appliances,419.48,BNPL (Creation Finance),Thin-File,0,1
+TXN-12431,Stratford,Mobile & Audio,289.35,Debit/Credit Card,Near-Prime,0,0
+TXN-12432,Oxford Street,Mobile & Audio,277.38,Debit/Credit Card,Near-Prime,0,0
+TXN-12433,Mile End,Computing,481.35,Debit/Credit Card,Prime,1,0
+TXN-12434,Mile End,Mobile & Audio,283.56,BNPL (Creation Finance),Thin-File,0,0
+TXN-12435,Stratford,Vision/TV,408.59,Debit/Credit Card,Near-Prime,0,0
+TXN-12436,Mile End,Vision/TV,679.68,Debit/Credit Card,Prime,0,0
+TXN-12437,Stratford,Computing,987.41,Debit/Credit Card,Near-Prime,1,0
+TXN-12438,Old Kent Road,Vision/TV,926.7,Debit/Credit Card,Near-Prime,0,0
+TXN-12439,Stratford,Computing,1015.82,Debit/Credit Card,Near-Prime,1,0
+TXN-12440,Oxford Street,Vision/TV,795.61,Debit/Credit Card,Prime,0,0
+TXN-12441,Stratford,Vision/TV,573.45,Debit/Credit Card,Prime,1,0
+TXN-12442,Stratford,Home Appliances,537.29,Store Finance 0%,Prime,0,0
+TXN-12443,Mile End,Mobile & Audio,603.83,BNPL (Creation Finance),Prime,1,0
+TXN-12444,Stratford,Vision/TV,398.99,BNPL (Creation Finance),Near-Prime,1,0
+TXN-12445,Oxford Street,Computing,695.31,Debit/Credit Card,Thin-File,0,0
+TXN-12446,Stratford,Computing,899.0,Store Finance 0%,Thin-File,1,0
+TXN-12447,Stratford,Computing,972.76,Store Finance 0%,Near-Prime,1,0
+TXN-12448,Old Kent Road,Computing,632.96,Debit/Credit Card,Near-Prime,1,0
+TXN-12449,Stratford,Computing,766.56,Debit/Credit Card,Prime,0,0
+TXN-12450,Stratford,Computing,547.14,Debit/Credit Card,Near-Prime,0,0
+TXN-12451,Stratford,Mobile & Audio,241.06,Debit/Credit Card,Prime,1,0
+TXN-12452,Oxford Street,Vision/TV,957.2,Debit/Credit Card,Prime,0,0
+TXN-12453,Mile End,Computing,913.96,Store Finance 0%,Near-Prime,1,0
+TXN-12454,Old Kent Road,Vision/TV,417.9,Debit/Credit Card,Prime,0,0
+TXN-12455,Old Kent Road,Computing,351.1,Debit/Credit Card,Prime,0,0
+TXN-12456,Stratford,Vision/TV,1127.73,Debit/Credit Card,Near-Prime,0,0
+TXN-12457,Stratford,Home Appliances,415.01,Debit/Credit Card,Prime,0,0
+TXN-12458,Mile End,Vision/TV,754.34,Debit/Credit Card,Prime,0,0
+TXN-12459,Stratford,Vision/TV,532.29,Debit/Credit Card,Prime,0,0
+TXN-12460,Oxford Street,Mobile & Audio,334.73,BNPL (Creation Finance),Prime,0,0
+TXN-12461,Mile End,Mobile & Audio,252.71,BNPL (Creation Finance),Prime,1,0
+TXN-12462,Stratford,Home Appliances,571.63,Debit/Credit Card,Near-Prime,1,0
+TXN-12463,Mile End,Vision/TV,359.61,Debit/Credit Card,Prime,1,0
+TXN-12464,Old Kent Road,Home Appliances,313.09,BNPL (Creation Finance),Near-Prime,0,0
+TXN-12465,Stratford,Computing,594.25,Debit/Credit Card,Prime,0,0
+TXN-12466,Mile End,Vision/TV,673.18,Debit/Credit Card,Prime,1,0
+TXN-12467,Mile End,Computing,673.78,BNPL (Creation Finance),Near-Prime,1,0
+TXN-12468,Stratford,Vision/TV,494.41,Store Finance 0%,Near-Prime,0,1
+TXN-12469,Mile End,Vision/TV,903.29,Store Finance 0%,Near-Prime,1,0
+TXN-12470,Stratford,Computing,829.87,BNPL (Creation Finance),Thin-File,0,0
+TXN-12471,Stratford,Mobile & Audio,419.76,Debit/Credit Card,Prime,1,0
+TXN-12472,Oxford Street,Mobile & Audio,278.65,Debit/Credit Card,Prime,0,0
+TXN-12473,Oxford Street,Home Appliances,251.22,Store Finance 0%,Thin-File,0,1
+TXN-12474,Mile End,Vision/TV,1051.64,BNPL (Creation Finance),Prime,1,0
+TXN-12475,Mile End,Mobile & Audio,257.09,BNPL (Creation Finance),Prime,0,0
+TXN-12476,Mile End,Computing,705.07,Debit/Credit Card,Prime,0,0
+TXN-12477,Old Kent Road,Home Appliances,435.44,Debit/Credit Card,Near-Prime,0,0
+TXN-12478,Stratford,Computing,481.47,BNPL (Creation Finance),Prime,0,0
+TXN-12479,Stratford,Home Appliances,414.84,Debit/Credit Card,Prime,1,0
+TXN-12480,Old Kent Road,Computing,901.41,BNPL (Creation Finance),Prime,1,0
+TXN-12481,Old Kent Road,Mobile & Audio,370.55,Store Finance 0%,Near-Prime,1,0
+TXN-12482,Mile End,Mobile & Audio,541.96,BNPL (Creation Finance),Prime,1,0
+TXN-12483,Stratford,Computing,612.5,Store Finance 0%,Prime,0,0
+TXN-12484,Oxford Street,Vision/TV,230.37,Debit/Credit Card,Near-Prime,0,0
+TXN-12485,Oxford Street,Mobile & Audio,160.4,Debit/Credit Card,Thin-File,0,0
+TXN-12486,Old Kent Road,Vision/TV,598.05,Store Finance 0%,Near-Prime,0,0
+TXN-12487,Old Kent Road,Mobile & Audio,187.91,Store Finance 0%,Near-Prime,0,0
+TXN-12488,Stratford,Vision/TV,356.89,Debit/Credit Card,Prime,0,0
+TXN-12489,Stratford,Vision/TV,982.79,BNPL (Creation Finance),Prime,1,0
+TXN-12490,Oxford Street,Computing,1032.93,Debit/Credit Card,Prime,0,0
+TXN-12491,Stratford,Computing,845.25,Debit/Credit Card,Near-Prime,0,0
+TXN-12492,Mile End,Home Appliances,558.89,Debit/Credit Card,Prime,1,0
+TXN-12493,Old Kent Road,Vision/TV,251.43,Debit/Credit Card,Near-Prime,0,0
+TXN-12494,Oxford Street,Vision/TV,713.63,BNPL (Creation Finance),Thin-File,0,0
+TXN-12495,Oxford Street,Vision/TV,1141.52,Debit/Credit Card,Prime,0,0
+TXN-12496,Mile End,Vision/TV,1356.73,Debit/Credit Card,Prime,1,0
+TXN-12497,Stratford,Mobile & Audio,437.26,BNPL (Creation Finance),Prime,0,0
+TXN-12498,Stratford,Mobile & Audio,321.96,Debit/Credit Card,Prime,0,0
+TXN-12499,Old Kent Road,Vision/TV,748.02,Debit/Credit Card,Prime,0,0
